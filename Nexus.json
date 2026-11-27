@@ -114,117 +114,1049 @@
         "name": "assets/imagens/painel.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/imagens/fundo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/fundo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_evidencias.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_evidencias.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_terminal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_terminal.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_decifrador.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_decifrador.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_mensagens.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_mensagens.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_dossie.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_dossie.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_relatorio.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_relatorio.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/vermelho.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/vermelho.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/alarme.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/alarme.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/clique.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/clique.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/notebook.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/notebook.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/logo_nexus.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/logo_nexus.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/tecla.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/tecla.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/boot.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/boot.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/ambiente_loop.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/ambiente_loop.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/glitch.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/glitch.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/preto.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/preto.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
-  "objects": [],
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Fundo",
+      "persistentUuid": "6206e572-2490-4d7e-af99-36d295283880",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/fundo.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 720
+                      },
+                      {
+                        "x": 0,
+                        "y": 720
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "BarraTopo",
+      "persistentUuid": "fbdd5908-061a-40c0-9c56-c3cdd0ab2893",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "BarraLateral",
+      "persistentUuid": "3e5697ee-254c-45a8-9101-e5822f9c7d83",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Ic_Evid",
+      "persistentUuid": "903dc7ee-8fc0-4dcd-9616-10975ef63de7",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/ic_evidencias.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 8,
+                        "y": 12
+                      },
+                      {
+                        "x": 57,
+                        "y": 12
+                      },
+                      {
+                        "x": 57,
+                        "y": 53
+                      },
+                      {
+                        "x": 8,
+                        "y": 53
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Ic_Term",
+      "persistentUuid": "af8b62f6-ee95-417f-a480-92c2a4def831",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/ic_terminal.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 6,
+                        "y": 10
+                      },
+                      {
+                        "x": 59,
+                        "y": 10
+                      },
+                      {
+                        "x": 59,
+                        "y": 55
+                      },
+                      {
+                        "x": 6,
+                        "y": 55
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Ic_Dec",
+      "persistentUuid": "8bc74ef0-3b81-475a-95da-28ba4ce9d5bc",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/ic_decifrador.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 14,
+                        "y": 6
+                      },
+                      {
+                        "x": 51,
+                        "y": 6
+                      },
+                      {
+                        "x": 51,
+                        "y": 55
+                      },
+                      {
+                        "x": 14,
+                        "y": 55
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Ic_MSG",
+      "persistentUuid": "a2d8748d-a769-4826-b7e0-ad5187c9b451",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/ic_mensagens.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 5,
+                        "y": 13
+                      },
+                      {
+                        "x": 60,
+                        "y": 13
+                      },
+                      {
+                        "x": 60,
+                        "y": 51
+                      },
+                      {
+                        "x": 5,
+                        "y": 51
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Ic_Dos",
+      "persistentUuid": "38b9ce4c-a072-4d16-ba44-f324512f71b4",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/ic_dossie.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 14,
+                        "y": 6
+                      },
+                      {
+                        "x": 51,
+                        "y": 6
+                      },
+                      {
+                        "x": 51,
+                        "y": 59
+                      },
+                      {
+                        "x": 14,
+                        "y": 59
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Ic_Rel",
+      "persistentUuid": "ad3e3711-ede5-45ce-97c6-daf2f3ffddef",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/ic_relatorio.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 6
+                      },
+                      {
+                        "x": 49,
+                        "y": 6
+                      },
+                      {
+                        "x": 49,
+                        "y": 59
+                      },
+                      {
+                        "x": 12,
+                        "y": 59
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtTitulo",
+      "persistentUuid": "c95348fd-79c9-4ec4-ad6a-88d53f4603ce",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "NEXUS // ForensicOS",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "NEXUS // ForensicOS",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRelogio",
+      "persistentUuid": "b3e9c9d6-b8ca-41db-b988-de0329861bcc",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "PRAZO: 72h",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "PRAZO: 72h",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtTraceRotulo",
+      "persistentUuid": "3ea78fe5-6bf9-4e24-abe2-6a4c136cee46",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "TRACE",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "TRACE",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtDica",
+      "persistentUuid": "1b1ce3ea-e2e7-4e15-8115-29f7b829b3c7",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "TraceFundo",
+      "persistentUuid": "dac95038-79e9-4da9-9188-15137cbc561f",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "TraceBarra",
+      "persistentUuid": "95301091-163e-44c4-a99c-091ebd5171b4",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/vermelho.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 8,
+                        "y": 0
+                      },
+                      {
+                        "x": 8,
+                        "y": 8
+                      },
+                      {
+                        "x": 0,
+                        "y": 8
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "Fundo"
+      },
+      {
+        "objectName": "BarraTopo"
+      },
+      {
+        "objectName": "BarraLateral"
+      },
+      {
+        "objectName": "Ic_Evid"
+      },
+      {
+        "objectName": "Ic_Term"
+      },
+      {
+        "objectName": "Ic_Dec"
+      },
+      {
+        "objectName": "Ic_MSG"
+      },
+      {
+        "objectName": "Ic_Dos"
+      },
+      {
+        "objectName": "Ic_Rel"
+      },
+      {
+        "objectName": "TxtTitulo"
+      },
+      {
+        "objectName": "TxtRelogio"
+      },
+      {
+        "objectName": "TxtTraceRotulo"
+      },
+      {
+        "objectName": "TxtDica"
+      },
+      {
+        "objectName": "TraceFundo"
+      },
+      {
+        "objectName": "TraceBarra"
+      }
+    ]
   },
   "objectsGroups": [],
   "variables": [
     {
       "name": "trace",
+      "persistentUuid": "1acc8f40-d339-464c-93c5-85cd17dd8101",
       "type": "number",
       "value": 0
     },
     {
       "name": "maxtrace",
+      "persistentUuid": "bfbd0fa4-73d6-4685-9504-73d0fd6fb5a2",
       "type": "number",
       "value": 0
     },
     {
       "name": "fase",
+      "persistentUuid": "cae06f01-f12a-4d0b-96b9-ffd441b2cfc6",
       "type": "number",
       "value": 1
     },
     {
       "name": "horas",
+      "persistentUuid": "3912324e-9bed-4f31-83dd-a67b148c7aab",
       "type": "number",
       "value": 72
     },
     {
       "name": "logado",
+      "persistentUuid": "83cbd1cf-0ba1-41c0-ab54-562fa1263d0a",
       "type": "number",
       "value": 0
     },
     {
       "name": "p_cesar",
+      "persistentUuid": "065e6332-d6a3-4431-ade8-58fcb88db094",
       "type": "number",
       "value": 0
     },
     {
       "name": "p_b64",
+      "persistentUuid": "4596c70d-9c4b-4fb6-8e9c-b431810bde8e",
       "type": "number",
       "value": 0
     },
     {
       "name": "p_hex",
+      "persistentUuid": "4185e760-e4ff-444e-b983-af3dd5af53d5",
       "type": "number",
       "value": 0
     },
     {
       "name": "p_xor",
+      "persistentUuid": "129f3553-0e27-4930-aa55-24ba6fcde295",
       "type": "number",
       "value": 0
     },
     {
       "name": "p_steg",
+      "persistentUuid": "4a171890-3585-4e12-9b1d-995c350eea1a",
       "type": "number",
       "value": 0
     },
     {
       "name": "p_data",
+      "persistentUuid": "17cfdc67-04ea-440c-8241-605aa63b099b",
       "type": "number",
       "value": 0
     },
     {
       "name": "vaultAberto",
+      "persistentUuid": "127a31be-8c12-44f9-99f5-3b32d3b53cbb",
       "type": "number",
       "value": 0
     },
     {
       "name": "logOk",
+      "persistentUuid": "746117c3-30bb-4f09-9c11-ced506580ba7",
       "type": "number",
       "value": 0
     },
     {
       "name": "jaViuMoura",
+      "persistentUuid": "e05b187f-4351-47e5-a3a6-d721459d63d4",
       "type": "number",
       "value": 0
     },
     {
       "name": "dossieTexto",
+      "persistentUuid": "2ae0fa3d-e3c4-4482-a936-e4aabfbdfced",
       "type": "string",
       "value": ""
     },
     {
       "name": "decEntrada",
+      "persistentUuid": "b12fdef8-e55c-4988-9f3b-fe739422c5d5",
       "type": "string",
       "value": ""
     },
     {
       "name": "decModo",
+      "persistentUuid": "757d28d6-aaf2-4d5c-931c-6a3d548cf9f4",
       "type": "string",
       "value": "cesar"
     },
     {
       "name": "transTitulo",
+      "persistentUuid": "e5de2357-a9b2-4022-86ca-416cdae4d08b",
       "type": "string",
       "value": ""
     },
     {
       "name": "transSub",
+      "persistentUuid": "7ef8fee6-5e45-4505-8666-05856a244f47",
       "type": "string",
       "value": ""
     },
     {
       "name": "logFinal",
+      "persistentUuid": "263bc78b-4aa4-41c7-a5ef-9789d547892d",
       "type": "string",
       "value": ""
     },
     {
       "name": "final",
+      "persistentUuid": "2f1e8057-60fe-49a7-8964-4dcd65e42b96",
       "type": "string",
       "value": ""
     }
@@ -327,16 +1259,36 @@
       }
     ]
   },
-  "externalEvents": [],
+  "externalEvents": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/nav_barra"
+    }
+  ],
   "externalEventsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "itemName": "NAV_Barra"
+      }
+    ]
   },
   "testsFolderStructure": {
     "folderName": "__ROOT"
   },
   "eventsFunctionsExtensions": [],
-  "externalLayouts": [],
+  "externalLayouts": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/barranexus"
+    }
+  ],
   "externalLayoutsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "itemName": "BarraNexus"
+      }
+    ]
   }
 }

@@ -27,7 +27,20 @@
     "gameEditorMode": "instances-editor"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "cursor",
+      "persistentUuid": "efb1e510-5491-466f-bc72-0de727b3aaac",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "booting",
+      "persistentUuid": "5736defa-6892-4995-993a-961b374285ec",
+      "type": "number",
+      "value": 0
+    }
+  ],
   "instances": [
     {
       "angle": 0,
@@ -35,12 +48,12 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
-      "name": "TxtTitulo",
-      "persistentUuid": "8f488cf8-d678-4fa4-9cb1-fc17fce7e01f",
+      "name": "Fundo",
+      "persistentUuid": "ff73a0b3-6ec4-4dd7-81b5-b72a9ae5b6fa",
       "width": 0,
-      "x": 571,
-      "y": 246,
-      "zOrder": 1,
+      "x": 0,
+      "y": 0,
+      "zOrder": -10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -51,12 +64,76 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
-      "name": "CampoSenha",
-      "persistentUuid": "fea60ab4-6e15-42d2-a3ac-752a86a2e08d",
+      "name": "ImgNotebook",
+      "persistentUuid": "9fd01e7a-3bec-4252-8f8c-197c9464f3e4",
       "width": 0,
-      "x": 509,
-      "y": 557,
-      "zOrder": 2,
+      "x": 320,
+      "y": 150,
+      "zOrder": -9,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtCaso",
+      "persistentUuid": "a4091897-a829-491c-9140-5dc1d2b73fc0",
+      "width": 0,
+      "x": 250,
+      "y": 70,
+      "zOrder": -8,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnConectar",
+      "persistentUuid": "2be88002-7183-4d57-9936-95daaf4b49b4",
+      "width": 0,
+      "x": 380,
+      "y": 600,
+      "zOrder": -7,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "imgLogo",
+      "persistentUuid": "6cd85ce4-314f-4afd-b6d9-44b107c0a369",
+      "width": 0,
+      "x": 360,
+      "y": 260,
+      "zOrder": -6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtBoot",
+      "persistentUuid": "d4e7d0fe-07ca-4089-922a-b5ca931aab34",
+      "width": 0,
+      "x": 460,
+      "y": 420,
+      "zOrder": -5,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -64,54 +141,10 @@
   ],
   "objects": [
     {
-      "assetStoreId": "",
-      "bold": false,
-      "italic": false,
-      "name": "TxtTitulo",
-      "persistentUuid": "c1713147-41eb-4905-b58b-8134d38caf5d",
-      "smoothed": true,
-      "type": "TextObject::Text",
-      "underlined": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "string": "Text",
-      "font": "assets/fontes/ShareTechMono-Regular.ttf",
-      "textAlignment": "left",
-      "characterSize": 100,
-      "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
-      },
-      "content": {
-        "bold": false,
-        "isOutlineEnabled": false,
-        "isShadowEnabled": false,
-        "italic": false,
-        "outlineColor": "57;255;122",
-        "outlineThickness": 2,
-        "shadowAngle": 90,
-        "shadowBlurRadius": 2,
-        "shadowColor": "0;0;0",
-        "shadowDistance": 4,
-        "shadowOpacity": 127,
-        "smoothed": true,
-        "underlined": false,
-        "text": "Text",
-        "font": "assets/fontes/ShareTechMono-Regular.ttf",
-        "textAlignment": "left",
-        "verticalTextAlignment": "top",
-        "characterSize": 100,
-        "lineHeight": 0,
-        "color": "0;0;0"
-      }
-    },
-    {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "ImgFoto",
-      "persistentUuid": "8b40ad23-5368-4b30-a69f-5ee72cd37495",
+      "name": "ImgNotebook",
+      "persistentUuid": "87cf3e42-5057-460a-8ac6-8da60bb56891",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -128,7 +161,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/imagens/avatar_webcam.png",
+                  "image": "assets/imagens/notebook.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -144,20 +177,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 0,
-                        "y": 0
+                        "x": 20,
+                        "y": 20
                       },
                       {
-                        "x": 360,
-                        "y": 0
+                        "x": 621,
+                        "y": 20
                       },
                       {
-                        "x": 360,
-                        "y": 420
+                        "x": 621,
+                        "y": 409
                       },
                       {
-                        "x": 0,
-                        "y": 420
+                        "x": 20,
+                        "y": 409
                       }
                     ]
                   ]
@@ -170,48 +203,195 @@
     },
     {
       "assetStoreId": "",
-      "bottomMargin": 6,
-      "height": 32,
-      "leftMargin": 6,
-      "name": "JanLogin",
-      "persistentUuid": "9389e302-e7f2-4c32-88bf-036eba395518",
-      "rightMargin": 6,
-      "texture": "assets/imagens/painel.png",
-      "tiled": false,
-      "topMargin": 6,
-      "type": "PanelSpriteObject::PanelSprite",
-      "width": 32,
-      "variables": [],
-      "effects": [],
-      "behaviors": []
-    },
-    {
-      "assetStoreId": "",
-      "name": "CampoSenha",
-      "persistentUuid": "0a47f025-632b-4836-8a1d-a836b8fdc06e",
-      "type": "TextInput::TextInputObject",
+      "bold": false,
+      "italic": false,
+      "name": "TxtCaso",
+      "persistentUuid": "8dfdefcb-a1ae-4f10-9366-9745804b3789",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
       "variables": [],
       "effects": [],
       "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
       "content": {
-        "initialValue": "",
-        "placeholder": "dica cinza",
-        "fontResourceName": "assets/fontes/ShareTechMono-Regular.ttf",
-        "fontSize": 20,
-        "inputType": "password",
-        "textColor": "57;255;122",
-        "fillColor": "0;0;0",
-        "fillOpacity": 255,
-        "borderColor": "57;102;5",
-        "borderOpacity": 255,
-        "borderWidth": 1,
-        "readOnly": false,
-        "disabled": false,
-        "spellCheck": false,
-        "paddingX": 2,
-        "paddingY": 1,
-        "textAlign": "left",
-        "maxLength": "0"
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnConectar",
+      "persistentUuid": "7eb7cfad-2eac-4df6-ab48-c930dd23e016",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ CONECTAR EVIDÊNCIA ]",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 32,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ CONECTAR EVIDÊNCIA ]",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 32,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "imgLogo",
+      "persistentUuid": "51466f9c-5d61-413d-b2cb-f505a6852b1a",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/logo_nexus.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 18,
+                        "y": 31
+                      },
+                      {
+                        "x": 297,
+                        "y": 31
+                      },
+                      {
+                        "x": 297,
+                        "y": 108
+                      },
+                      {
+                        "x": 18,
+                        "y": 108
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtBoot",
+      "persistentUuid": "9f8aa176-69a4-4309-90c4-b4cb6d36c169",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
       }
     }
   ],
@@ -219,24 +399,603 @@
     "folderName": "__ROOT",
     "children": [
       {
-        "objectName": "TxtTitulo"
+        "objectName": "ImgNotebook"
       },
       {
-        "objectName": "ImgFoto"
+        "objectName": "TxtCaso"
       },
       {
-        "objectName": "JanLogin"
+        "objectName": "BtnConectar"
       },
       {
-        "objectName": "CampoSenha"
+        "objectName": "imgLogo"
+      },
+      {
+        "objectName": "TxtBoot"
       }
     ]
   },
   "events": [
     {
+      "type": "BuiltinCommonInstructions::JsCode",
+      "inlineCode": [
+        "if (gdjs.nexus) return;",
+        "// ============================================================",
+        "// NEXUS - biblioteca de criptografia (cole em UM evento JavaScript da cena Intro)",
+        "// Define gdjs.nexus com todas as funcoes usadas pelo jogo.",
+        "// ============================================================",
+        "gdjs.nexus = {",
+        "  // ---- Dados dos puzzles (ja validados) ----",
+        "  FP_ALVO: \"C73A\",              // impressao digital da chave HELI",
+        "  XOR_HEX: \"07 15 09 07\",            // \"OPEN\" XOR \"HELI\"",
+        "  RSA_N: 3233, RSA_E: 17,            // p=53, q=61, d=2753",
+        "  OTP_CHAVE: \"14032019\",",
+        "  LOG_ENC: [",
+        "    3123, 2680, 669, 921, 3000, 1486, 1307, 1877, 3123, 46, 1086, 921, 2718, 2933, 325, 1421,",
+        "    524, 3000, 1307, 2310, 180, 3165, 2825, 1577, 1853, 368, 501, 921, 2310, 28, 1853, 119,",
+        "    2933, 669, 28, 921, 669, 2680, 2310, 1877, 1853, 2933, 28, 2718, 325, 1307, 1853, 1859,",
+        "    2159, 1345, 1307, 501, 180, 1307, 1853, 1877, 2718, 28, 669, 1759, 1307, 28, 1307, 589,",
+        "    2933, 46, 325, 1345, 2933, 641, 1877, 1345, 1307, 2680, 2310, 2906, 180, 1906, 2933, 2726,",
+        "    325, 46, 2680, 3000, 180, 641, 1486, 1877, 3165, 28, 1992, 1759, 3165, 28, 99, 3199,",
+        "    2680, 1486, 1486, 1906, 624, 1992, 604, 1345, 1759, 1486, 1992, 2718, 641, 1307, 1853, 3165,",
+        "    1853, 28, 3165, 1759, 3165, 1486, 2159, 589, 524, 46, 325, 1859, 2159, 28, 1307, 2910,",
+        "    325, 538, 1992, 99, 2718, 641, 325, 3199, 325, 46, 1307, 921, 28, 1859, 1877, 1877,",
+        "    28, 2680, 1859, 921, 325, 2790, 1853, 604, 325, 2910, 2310, 1906, 624, 1992, 604, 1345,",
+        "    1759, 1486, 1992, 1759, 1859, 2790, 3000, 1345, 1906, 46, 2790, 921, 1859, 1859, 2933, 99,",
+        "    2680, 3123, 2790, 921, 1307, 28, 3165, 1345, 2680, 3123, 2790, 921, 1859, 2790, 2680, 1877,",
+        "    1853, 2159, 2790, 2310, 641, 1859, 1853, 1345, 1853, 2310, 2310, 3000, 180, 641, 2933, 604,",
+        "    2159, 1345, 1859, 1345, 597, 2310, 501, 3199, 325, 604, 2159, 1759, 180, 1486, 1307, 119,",
+        "    325, 604, 2159, 2726, 1486, 2790, 1759, 1877, 2933, 46, 325, 1859, 597, 1992, 2718, 1421,",
+        "    325, 2159, 2790, 2310, 641, 1759, 524, 3199, 2718, 2680, 1859, 921, 1345, 1307, 1759, 3165,",
+        "    1853, 2718, 28, 1906, 1307, 1307, 501",
+        "  ],",
+        "",
+        "  // ---- Utilidades ----",
+        "  limpa: function (s) { return String(s === undefined || s === null ? \"\" : s); },",
+        "",
+        "  caesar: function (texto, desloc) {",
+        "    desloc = ((Number(desloc) % 26) + 26) % 26;",
+        "    return this.limpa(texto).replace(/[A-Za-z]/g, function (ch) {",
+        "      var base = ch <= \"Z\" ? 65 : 97;",
+        "      return String.fromCharCode(((ch.charCodeAt(0) - base + desloc) % 26) + base);",
+        "    });",
+        "  },",
+        "",
+        "  base64: function (texto) {",
+        "    try { return atob(this.limpa(texto).trim()); }",
+        "    catch (e) { return \"[ERRO: Base64 invalido]\"; }",
+        "  },",
+        "",
+        "  hex: function (texto) {",
+        "    var h = this.limpa(texto).replace(/[^0-9A-Fa-f]/g, \"\");",
+        "    if (h.length === 0 || h.length % 2 !== 0) return \"[ERRO: hex invalido]\";",
+        "    var out = \"\";",
+        "    for (var i = 0; i < h.length; i += 2) out += String.fromCharCode(parseInt(h.substr(i, 2), 16));",
+        "    return out;",
+        "  },",
+        "",
+        "  // Impressao digital simples da chave (4 digitos hex)",
+        "  fingerprint: function (chave) {",
+        "    var s = this.limpa(chave).toUpperCase(), h = 0;",
+        "    for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 65536;",
+        "    var r = h.toString(16).toUpperCase();",
+        "    while (r.length < 4) r = \"0\" + r;",
+        "    return r;",
+        "  },",
+        "",
+        "  xor: function (hexTexto, chave) {",
+        "    var h = this.limpa(hexTexto).replace(/[^0-9A-Fa-f]/g, \"\");",
+        "    var k = this.limpa(chave);",
+        "    if (k.length === 0) return \"\";",
+        "    var out = \"\";",
+        "    for (var i = 0; i < h.length; i += 2) {",
+        "      var b = parseInt(h.substr(i, 2), 16);",
+        "      out += String.fromCharCode(b ^ k.charCodeAt((i / 2) % k.length));",
+        "    }",
+        "    return out;",
+        "  },",
+        "",
+        "  // Decifrador generico das fases 1 e 2",
+        "  decifrar: function (modo, entrada, chave) {",
+        "    if (modo === \"cesar\") return this.caesar(entrada, -Number(chave)); // desloca para tras (decifra)",
+        "    if (modo === \"base64\") return this.base64(entrada);",
+        "    if (modo === \"hex\") return this.hex(entrada);",
+        "    if (modo === \"xor\") return this.xor(entrada, String(chave).toUpperCase());",
+        "    return \"\";",
+        "  },",
+        "",
+        "  // ---- Fase 3: RSA + one-time pad ----",
+        "  modPow: function (b, e, m) {",
+        "    var r = 1; b = b % m;",
+        "    while (e > 0) { if (e & 1) r = (r * b) % m; b = (b * b) % m; e = e >> 1; }",
+        "    return r;",
+        "  },",
+        "",
+        "  // Retorna d se p*q == n e os primos forem validos; senao -1",
+        "  rsaPrivada: function (p, q) {",
+        "    p = Math.floor(Number(p)); q = Math.floor(Number(q));",
+        "    if (!(p > 1 && q > 1) || p * q !== this.RSA_N) return -1;",
+        "    var phi = (p - 1) * (q - 1);",
+        "    for (var d = 2; d < phi; d++) if ((d * this.RSA_E) % phi === 1) return d;",
+        "    return -1;",
+        "  },",
+        "",
+        "  // Etapa 1: RSA. Devolve o texto \"embaralhado\" pelo one-time pad",
+        "  rsaDecifrar: function (d) {",
+        "    var out = \"\";",
+        "    for (var i = 0; i < this.LOG_ENC.length; i++)",
+        "      out += String.fromCharCode(this.modPow(this.LOG_ENC[i], d, this.RSA_N));",
+        "    return out;",
+        "  },",
+        "",
+        "  // Etapa 2: one-time pad (chave numerica, ex.: 14032019)",
+        "  otp: function (texto, chave) {",
+        "    var k = this.limpa(chave).replace(/[^0-9]/g, \"\");",
+        "    if (k.length === 0) return texto;",
+        "    var out = \"\";",
+        "    for (var i = 0; i < texto.length; i++)",
+        "      out += String.fromCharCode(texto.charCodeAt(i) - parseInt(k[i % k.length], 10));",
+        "    return out;",
+        "  }",
+        "};",
+        ""
+      ],
+      "parameterObjects": "",
+      "useStrict": true,
+      "eventsSheetExpanded": false
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "trace",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "maxtrace",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "fase",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "logado",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "horas",
+            "=",
+            "72"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_cesar",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_b64",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_hex",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_xor",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_steg",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_data",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "vaultAberto",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "logOk",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "jaViuMoura",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "dossieTexto",
+            "=",
+            "\"CASO 0417 - Notebook apreendido (Nexus)\" + NewLine()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "decEntrada",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "decModo",
+            "=",
+            "\"cesar\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "imgLogo"
+          ]
+        },
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"tp\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/tecla.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"tp\"",
+            ">=",
+            "0.05"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "cursor",
+            "<=",
+            "49"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"tp\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "cursor",
+            "=",
+            "cursor + 1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/tecla.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [],
-      "actions": []
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtCaso",
+            "Text",
+            "=",
+            "SubStr(\"Caso 0417 - Evidencia unica - Origem desconhecida\", 0, Variable(cursor))"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnConectar",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "booting",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/boot.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlayMusicOnChannel"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ambiente_loop.wav",
+            "1",
+            "yes",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ImgNotebook"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnConectar"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtCaso"
+          ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "imgLogo",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtBoot",
+            "Text",
+            "=",
+            "\"Iniciando ForensicOS...\""
+          ]
+        },
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"boot\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "booting",
+            "=",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "booting",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"boot\"",
+            ">=",
+            "4"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Desktop\"",
+            ""
+          ]
+        }
+      ]
     }
   ],
   "layers": [
