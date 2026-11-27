@@ -1,5 +1,5 @@
 {
-  "firstLayout": "",
+  "firstLayout": "Intro",
   "gdVersion": {
     "build": 287,
     "major": 5,
@@ -91,25 +91,239 @@
     "currentPlatform": "GDevelop JS platform"
   },
   "resources": {
-    "resources": []
+    "resources": [
+      {
+        "file": "assets/fontes/ShareTechMono-Regular.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/fontes/ShareTechMono-Regular.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/avatar_webcam.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/avatar_webcam.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/painel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/painel.png",
+        "smoothed": true,
+        "userAdded": false
+      }
+    ]
   },
   "objects": [],
   "objectsFolderStructure": {
     "folderName": "__ROOT"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "trace",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "maxtrace",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "fase",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "horas",
+      "type": "number",
+      "value": 72
+    },
+    {
+      "name": "logado",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "p_cesar",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "p_b64",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "p_hex",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "p_xor",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "p_steg",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "p_data",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "vaultAberto",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "logOk",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "jaViuMoura",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "dossieTexto",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "decEntrada",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "decModo",
+      "type": "string",
+      "value": "cesar"
+    },
+    {
+      "name": "transTitulo",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "transSub",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "logFinal",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "final",
+      "type": "string",
+      "value": ""
+    }
+  ],
   "layouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/layouts/cena-sem-ttulo"
+      "referenceTo": "/layouts/intro"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/desktop"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/login"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/evidencias"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/decifrador"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/mensagens"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/dossie"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/transicao"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/cofre"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/lupa"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/rsa"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/revelacao"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/final"
     }
   ],
   "layoutsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
       {
-        "itemName": "Cena sem título"
+        "itemName": "Intro"
+      },
+      {
+        "itemName": "Desktop"
+      },
+      {
+        "itemName": "Login"
+      },
+      {
+        "itemName": "Evidencias"
+      },
+      {
+        "itemName": "Decifrador"
+      },
+      {
+        "itemName": "Mensagens"
+      },
+      {
+        "itemName": "Dossie"
+      },
+      {
+        "itemName": "Transicao"
+      },
+      {
+        "itemName": "Cofre"
+      },
+      {
+        "itemName": "Lupa"
+      },
+      {
+        "itemName": "RSA"
+      },
+      {
+        "itemName": "Revelacao"
+      },
+      {
+        "itemName": "Final"
       }
     ]
   },
