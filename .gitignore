@@ -1,0 +1,9 @@
+# GDevelop
+*.autosave
+Exports/
+exports/
+Build/
+dist/
+# Sistema
+.DS_Store
+Thumbs.db

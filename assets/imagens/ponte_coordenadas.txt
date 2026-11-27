@@ -1,0 +1,7 @@
+Posicao (x,y) de cada pixel oculto DENTRO da imagem ponte.png (canto superior esquerdo da mancha 10x10):
+H: (120, 205)
+E: (262, 172)
+L: (402, 128)
+I: (542, 178)
+O: (668, 214)
+S: (736, 288)
