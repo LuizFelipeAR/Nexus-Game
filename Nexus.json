@@ -262,6 +262,34 @@
         "name": "assets/imagens/preto.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/audio/ok.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/ok.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/erro.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/erro.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/foto_mesa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/foto_mesa.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
