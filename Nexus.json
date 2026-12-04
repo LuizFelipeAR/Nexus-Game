@@ -284,7 +284,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/imagens/foto_mesa.png",
+        "file": "foto_mesa.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/imagens/foto_mesa.png",
@@ -1187,6 +1187,16 @@
       "persistentUuid": "2f1e8057-60fe-49a7-8964-4dcd65e42b96",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "treino",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "treinoOk",
+      "type": "number",
+      "value": 0
     }
   ],
   "layouts": [

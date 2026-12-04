@@ -33,6 +33,18 @@
       "persistentUuid": "a2c38810-dc2b-4550-bf2a-048a16971030",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "senhaDig",
+      "persistentUuid": "98fe7b4f-eaad-48c9-9c20-68a49248688c",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "ok",
+      "persistentUuid": "e47f2e72-ffa9-4ca6-9795-5c9921644410",
+      "type": "number",
+      "value": 0
     }
   ],
   "instances": [
@@ -313,7 +325,7 @@
       "behaviors": [],
       "content": {
         "initialValue": "",
-        "placeholder": "Senha",
+        "placeholder": "Digite a Senha",
         "fontResourceName": "",
         "fontSize": 20,
         "inputType": "password",
@@ -388,7 +400,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Dica de senha",
+      "string": "Bilhete achado no notebook",
       "font": "",
       "textAlignment": "left",
       "characterSize": 14,
@@ -411,7 +423,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Dica de senha",
+        "text": "Bilhete achado no notebook",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -592,13 +604,25 @@
       "actions": [
         {
           "type": {
-            "value": "TextInput::TextInputObject::Focus"
+            "value": "SetStringVariable"
           },
           "parameters": [
-            "CampoSenha"
+            "senhaDig",
+            "=",
+            "CampoSenha.Text()"
           ]
         }
       ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::JsCode",
+      "inlineCode": [
+        "const v = runtimeScene.getVariables();",
+        "  v.get(\"ok\").setNumber(gdjs.nexus.senhaFase1(v.get(\"senhaDig\").getAsString()) ? 1 : 0);"
+      ],
+      "parameterObjects": "",
+      "useStrict": true,
+      "eventsSheetExpanded": false
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -633,7 +657,7 @@
             "TxtDicaCont",
             "Text",
             "=",
-            "\"Dica: WKLUWB WZR KRXUV\""
+            "\"Bilhete: MXQWH DV SDUWHV VHP HVSDFR\""
           ]
         },
         {
@@ -643,7 +667,7 @@
           "parameters": [
             "decEntrada",
             "=",
-            "\"WKLUWB WZR KRXUV\""
+            "\"MXQWH DV SDUWHV VHP HVSDFR\""
           ]
         },
         {
@@ -653,7 +677,7 @@
           "parameters": [
             "decModo",
             "=",
-            "\"cesar\""
+            "\"nenhum\""
           ]
         },
         {
@@ -664,7 +688,7 @@
             "TxtLoginMsg",
             "Text",
             "=",
-            "\"(Dica copiada para o Decifrador)\""
+            "\"(Bilhete copiado para o Decifrador)\""
           ]
         },
         {
@@ -706,12 +730,12 @@
         },
         {
           "type": {
-            "value": "BuiltinCommonInstructions::CompareStrings"
+            "value": "NumberVariable"
           },
           "parameters": [
-            "CampoSenha.Text()",
+            "ok",
             "=",
-            "\"32hours\""
+            "1"
           ]
         },
         {
@@ -814,12 +838,12 @@
         },
         {
           "type": {
-            "value": "BuiltinCommonInstructions::CompareStrings"
+            "value": "NumberVariable"
           },
           "parameters": [
-            "CampoSenha.Text()",
-            "!=",
-            "\"32hours\""
+            "ok",
+            "=",
+            "0"
           ]
         },
         {

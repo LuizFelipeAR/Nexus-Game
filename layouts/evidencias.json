@@ -1057,7 +1057,7 @@
             "TxtVisor",
             "Text",
             "=",
-            "\"VGhlIGRvb3IgaXMgb3Blbg==\""
+            "\"cGFydGUxPW5leHVz\" + NewLine() + NewLine() + \"Anotação do analista: texto sem espaços, só letras e números, sem sentido algum. Isso é criptografia ou outra coisa?\""
           ]
         }
       ]
@@ -1163,7 +1163,19 @@
           ]
         }
       ],
-      "actions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "BtnEnviar",
+            "Text",
+            "=",
+            "\"[ ANALISAR NO DECIFRADOR ]\""
+          ]
+        }
+      ],
       "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -1187,7 +1199,7 @@
               "parameters": [
                 "decEntrada",
                 "=",
-                "\"VGhlIGRvb3IgaXMgb3Blbg==\""
+                "\"cGFydGUxPW5leHVz\""
               ]
             },
             {
@@ -1197,7 +1209,7 @@
               "parameters": [
                 "decModo",
                 "=",
-                "\"base64\""
+                "\"nenhum\""
               ]
             },
             {
@@ -1234,7 +1246,7 @@
               "parameters": [
                 "decEntrada",
                 "=",
-                "\"32 68 6F 75 72 73\""
+                "\"70 61 72 74 65 32 3D 32 30 31 39\""
               ]
             },
             {
@@ -1244,7 +1256,7 @@
               "parameters": [
                 "decModo",
                 "=",
-                "\"hex\""
+                "\"nenhum\""
               ]
             },
             {

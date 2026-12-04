@@ -57,6 +57,36 @@
       "persistentUuid": "31a00d19-a55e-4bb3-b9f5-28a2226a4905",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "nivel",
+      "persistentUuid": "fbd5b200-146f-44b4-8a1e-a690b5206052",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "forca",
+      "persistentUuid": "ccd94bdc-5b94-4430-9da6-2660136d7bb1",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "etapaT",
+      "persistentUuid": "1611244c-af0b-4abb-b418-f007272aab99",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "roda",
+      "persistentUuid": "0c7b7a2e-2f6e-4136-bf84-28485b0e449a",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "lado",
+      "persistentUuid": "39f329aa-da53-41a7-8c00-133d90df4f88",
+      "type": "string",
+      "value": ""
     }
   ],
   "instances": [
@@ -180,7 +210,7 @@
       "layer": "",
       "name": "CampoEntrada",
       "persistentUuid": "e8a91184-af89-4a80-a51a-1d06088767ea",
-      "width": 1000,
+      "width": 740,
       "x": 136,
       "y": 215,
       "zOrder": 7,
@@ -294,7 +324,7 @@
       "persistentUuid": "8adb1912-f71e-4aca-a6bf-a5f9f03e4e16",
       "width": 0,
       "x": 136,
-      "y": 360,
+      "y": 400,
       "zOrder": 14,
       "numberProperties": [],
       "stringProperties": [],
@@ -308,9 +338,9 @@
       "layer": "",
       "name": "TxtSaida",
       "persistentUuid": "38f35897-b0f0-4719-a38a-354816e4cb93",
-      "width": 1000,
+      "width": 740,
       "x": 136,
-      "y": 380,
+      "y": 425,
       "zOrder": 1,
       "numberProperties": [],
       "stringProperties": [],
@@ -326,7 +356,7 @@
       "persistentUuid": "4a8cece7-3275-480f-be0a-6d9da9828243",
       "width": 0,
       "x": 136,
-      "y": 560,
+      "y": 575,
       "zOrder": 15,
       "numberProperties": [],
       "stringProperties": [],
@@ -342,8 +372,120 @@
       "persistentUuid": "ef463146-510b-4019-88e1-ce96eee195df",
       "width": 0,
       "x": 136,
-      "y": 620,
+      "y": 625,
       "zOrder": 16,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnManual",
+      "persistentUuid": "e7ca3b11-1ab3-4261-a003-e5d3b0e8391b",
+      "width": 0,
+      "x": 880,
+      "y": 84,
+      "zOrder": 17,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnMentor",
+      "persistentUuid": "1d845957-2375-4d7d-8654-f52c8a317a1f",
+      "width": 0,
+      "x": 1010,
+      "y": 84,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 14,
+      "layer": "",
+      "name": "TxtRoda",
+      "persistentUuid": "d56a70d4-f0fc-44a6-ac56-b6e4d97e5a9f",
+      "width": 740,
+      "x": 136,
+      "y": 322,
+      "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnForca",
+      "persistentUuid": "4a79f0c7-1b41-4357-b210-1dff0a5e323c",
+      "width": 0,
+      "x": 520,
+      "y": 284,
+      "zOrder": 20,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 14,
+      "layer": "",
+      "name": "TxtLado",
+      "persistentUuid": "6e561da3-bb39-4f63-83b4-24c68747e6d0",
+      "width": 340,
+      "x": 900,
+      "y": 130,
+      "zOrder": 21,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 18,
+      "layer": "",
+      "name": "TxtMentor",
+      "persistentUuid": "50eca9fb-858d-4d26-a583-67bc8bfc8908",
+      "width": 740,
+      "x": 136,
+      "y": 480,
+      "zOrder": 22,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnVoltaT",
+      "persistentUuid": "8b3cb8be-cf3d-4f46-9e1c-de2bda4b7253",
+      "width": 0,
+      "x": 600,
+      "y": 575,
+      "zOrder": 23,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -968,7 +1110,7 @@
       "string": "RESULTADO",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 28,
+      "characterSize": 26,
       "color": {
         "b": 255,
         "g": 255,
@@ -992,7 +1134,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 28,
+        "characterSize": 26,
         "lineHeight": 0,
         "color": "255;255;255"
       }
@@ -1009,7 +1151,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "[ SALVAR NO DOSSIÊ }",
+      "string": "[ SALVAR NO DOSSIÊ ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 24,
@@ -1032,7 +1174,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "[ SALVAR NO DOSSIÊ }",
+        "text": "[ SALVAR NO DOSSIÊ ]",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -1084,6 +1226,314 @@
         "lineHeight": 0,
         "color": "57;255;122"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnManual",
+      "persistentUuid": "4dd176e9-9dec-4d1d-ad5a-b6ae1d18ed18",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ MANUAL ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ MANUAL ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnMentor",
+      "persistentUuid": "18c1fe00-57b5-47d6-af13-79f1d4e89c32",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ PEDIR DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ PEDIR DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRoda",
+      "persistentUuid": "2adfea8d-4ed1-422f-8435-028eea5560c1",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 14,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 14,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnForca",
+      "persistentUuid": "7af7992a-7dc0-4eb3-8e4c-ddb039fa0595",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ TESTAR OS 25 DESLOCAMENTOS ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ TESTAR OS 25 DESLOCAMENTOS ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtLado",
+      "persistentUuid": "c00cd92b-0520-401f-904d-00fa39b5bb47",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 13,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 13,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtMentor",
+      "persistentUuid": "b17d45aa-3d1d-49a7-b5bf-27ea24c309a0",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 64,
+        "g": 214,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;214;64"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnVoltaT",
+      "persistentUuid": "651f1a36-8d42-4cec-8f3f-29b2bb984d5f",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ VOLTAR AO DESKTOP ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 24,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ VOLTAR AO DESKTOP ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 24,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -1097,6 +1547,12 @@
       },
       {
         "objectName": "BtnCesar"
+      },
+      {
+        "objectName": "BtnManual"
+      },
+      {
+        "objectName": "BtnMentor"
       },
       {
         "objectName": "BtnB64"
@@ -1120,7 +1576,19 @@
         "objectName": "BtnMenos"
       },
       {
+        "objectName": "BtnForca"
+      },
+      {
         "objectName": "TxtDesl"
+      },
+      {
+        "objectName": "TxtMentor"
+      },
+      {
+        "objectName": "TxtLado"
+      },
+      {
+        "objectName": "TxtRoda"
       },
       {
         "objectName": "BtnMais"
@@ -1139,6 +1607,9 @@
       },
       {
         "objectName": "BtnSalvar"
+      },
+      {
+        "objectName": "BtnVoltaT"
       },
       {
         "objectName": "TxtStatus"
@@ -1787,6 +2258,23 @@
       "eventsSheetExpanded": false
     },
     {
+      "type": "BuiltinCommonInstructions::JsCode",
+      "inlineCode": [
+        " const v = runtimeScene.getVariables();",
+        "  const n = gdjs.nexus;",
+        "  const modo = v.get(\"modo\").getAsString();",
+        "  const ent = v.get(\"entrada\").getAsString();",
+        "  v.get(\"roda\").setString(modo === \"cesar\" ? n.roda(v.get(\"desl\").getAsNumber()) : \"\");",
+        "  let lado = \"\";",
+        "  if (modo === \"hex\") lado = \"PASSO A PASSO (hex -> decimal -> letra)\\n\" + n.hexPassos(ent);",
+        "  if (modo === \"cesar\" && v.get(\"forca\").getAsNumber() === 1) lado = \"TODOS OS DESLOCAMENTOS\\n\" + n.forcaBruta(ent);",
+        "  v.get(\"lado\").setString(lado);"
+      ],
+      "parameterObjects": "",
+      "useStrict": true,
+      "eventsSheetExpanded": false
+    },
+    {
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [],
       "actions": [
@@ -2237,6 +2725,170 @@
             "Text",
             "=",
             "\"SALVO NO DOSSIÊ\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtRoda",
+            "Text",
+            "=",
+            "VariableString(roda)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtLado",
+            "Text",
+            "=",
+            "VariableString(lado)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnForca",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "forca",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "!=",
+            "\"cesar\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "forca",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnForca"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnForca",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnForca",
+            ""
           ]
         }
       ]
