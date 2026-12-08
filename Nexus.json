@@ -322,6 +322,22 @@
         "name": "assets/imagens/pixel_oculto.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_cadeado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_cadeado.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/verde.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/verde.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
