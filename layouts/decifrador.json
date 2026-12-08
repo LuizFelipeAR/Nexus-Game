@@ -24,7 +24,8 @@
     "zoomFactor": 0.546875,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor"
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
   },
   "objectsGroups": [],
   "variables": [
@@ -2699,7 +2700,7 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "p_hex",
+            "p_xor",
             "=",
             "1"
           ]
