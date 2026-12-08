@@ -10,14 +10,2661 @@
   "title": "",
   "v": 249,
   "uiSettings": {},
-  "objectsGroups": [],
-  "variables": [],
-  "instances": [],
-  "objects": [],
+  "objectsGroups": [
+    {
+      "name": "GrpChave",
+      "objects": [
+        {
+          "name": "ImgCadeado"
+        },
+        {
+          "name": "TxtCofreTitulo"
+        },
+        {
+          "name": "TxtCofreInfo"
+        },
+        {
+          "name": "CampoChaveVault"
+        },
+        {
+          "name": "BtnMeta"
+        },
+        {
+          "name": "TxtMeta"
+        },
+        {
+          "name": "TxtFp"
+        },
+        {
+          "name": "TxtXorTitulo"
+        },
+        {
+          "name": "TxtXorHex"
+        },
+        {
+          "name": "TxtXorTab"
+        },
+        {
+          "name": "BtnMentorC"
+        },
+        {
+          "name": "TxtMentorC"
+        },
+        {
+          "name": "BtnAbrir"
+        },
+        {
+          "name": "BarraProg"
+        },
+        {
+          "name": "TxtVaultMsg"
+        }
+      ]
+    },
+    {
+      "name": "GrpConteudo",
+      "objects": [
+        {
+          "name": "TxtC1"
+        },
+        {
+          "name": "TxtC2"
+        },
+        {
+          "name": "TxtC3"
+        },
+        {
+          "name": "TxtVisorCofre"
+        },
+        {
+          "name": "TxtBuscaDica"
+        },
+        {
+          "name": "CampoNome"
+        },
+        {
+          "name": "BtnBuscar"
+        },
+        {
+          "name": "TxtBusca"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "chaveDig",
+      "persistentUuid": "9c8147b9-8a95-4f23-a3be-7780f720109d",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "fp",
+      "persistentUuid": "7f60e831-bc7c-4fe3-8738-21f549d5e4db",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "xorOut",
+      "persistentUuid": "c07cbd56-e710-4052-bd4c-78cc6c4ac580",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "ok",
+      "persistentUuid": "fec18ef7-34fd-489a-aa9f-fa171647cee7",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "holding",
+      "persistentUuid": "59a20da7-901d-4046-aff3-1e85470ed605",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "xorTab",
+      "persistentUuid": "4d3604e0-4bbf-4a28-8b61-336a5d84b115",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "nivel",
+      "persistentUuid": "a0e756f5-56df-47e2-a483-b7f7fa843f01",
+      "type": "number",
+      "value": 0
+    }
+  ],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 640,
+      "layer": "",
+      "name": "JanCofre",
+      "persistentUuid": "b2a95833-919f-4613-a850-cee0abadd5ea",
+      "width": 1152,
+      "x": 112,
+      "y": 64,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "ImgCadeado",
+      "persistentUuid": "cdff605e-2ead-4215-bd74-957c561a636a",
+      "width": 0,
+      "x": 136,
+      "y": 84,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtCofreTitulo",
+      "persistentUuid": "0417f731-9698-4156-b9bc-7b5206bda07c",
+      "width": 0,
+      "x": 210,
+      "y": 90,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 100,
+      "layer": "",
+      "name": "TxtCofreInfo",
+      "persistentUuid": "323609bb-7f25-4315-a14b-7bd97ef93ac8",
+      "width": 520,
+      "x": 136,
+      "y": 150,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 40,
+      "layer": "",
+      "name": "CampoChaveVault",
+      "persistentUuid": "b7fa26c9-970a-436f-a95a-d118a5a76d9d",
+      "width": 200,
+      "x": 136,
+      "y": 260,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "BtnMeta",
+      "persistentUuid": "feda91ca-1e94-4c4a-aef6-068dc0e69052",
+      "width": 0,
+      "x": 136,
+      "y": 315,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 70,
+      "layer": "",
+      "name": "TxtMeta",
+      "persistentUuid": "8a23e0a6-67c1-4b46-b3b3-9ba98b1db03d",
+      "width": 520,
+      "x": 136,
+      "y": 350,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtFp",
+      "persistentUuid": "9a1db10c-f0fb-4dd6-b8e5-00d4771bcd3f",
+      "width": 0,
+      "x": 136,
+      "y": 425,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtXorTitulo",
+      "persistentUuid": "41776c6d-d494-4902-b8bb-cc939a71c96c",
+      "width": 0,
+      "x": 700,
+      "y": 150,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtXorHex",
+      "persistentUuid": "3ca6f482-96d1-47d3-b36d-b9ec51614d80",
+      "width": 0,
+      "x": 700,
+      "y": 190,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 200,
+      "layer": "",
+      "name": "TxtXorTab",
+      "persistentUuid": "a8b4d9c1-a87e-4d70-87db-3ce765dcbd39",
+      "width": 540,
+      "x": 700,
+      "y": 235,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "BtnMentorC",
+      "persistentUuid": "907de8a8-b4cc-49b9-8b24-a58f7f024bf9",
+      "width": 0,
+      "x": 700,
+      "y": 480,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 150,
+      "layer": "",
+      "name": "TxtMentorC",
+      "persistentUuid": "8f9ed165-334f-4ef1-97e0-5947ce6b36a0",
+      "width": 540,
+      "x": 700,
+      "y": 510,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "BtnAbrir",
+      "persistentUuid": "4565c14d-f59c-4754-b815-81ce93adc1e7",
+      "width": 0,
+      "x": 136,
+      "y": 470,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 14,
+      "layer": "",
+      "name": "BarraProg",
+      "persistentUuid": "a7633bf0-badd-4cb3-aa75-2385c0847807",
+      "width": 1,
+      "x": 136,
+      "y": 515,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 60,
+      "layer": "",
+      "name": "TxtVaultMsg",
+      "persistentUuid": "eaf1b6ca-4f23-43b0-b7d9-6d475aa1b054",
+      "width": 520,
+      "x": 136,
+      "y": 545,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtC1",
+      "persistentUuid": "d7aac8b6-1d8d-47fb-9f98-9e889bc72635",
+      "width": 0,
+      "x": 136,
+      "y": 100,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtC2",
+      "persistentUuid": "69db0fee-16c7-4a93-8156-70a8a1704a9f",
+      "width": 0,
+      "x": 136,
+      "y": 150,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "TxtC3",
+      "persistentUuid": "44d01367-a6bd-4732-832c-10179bb88ce7",
+      "width": 0,
+      "x": 136,
+      "y": 200,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 190,
+      "layer": "",
+      "name": "TxtVisorCofre",
+      "persistentUuid": "d32cf525-6d69-4f74-83a7-8f28135d5399",
+      "width": 700,
+      "x": 500,
+      "y": 100,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 80,
+      "layer": "",
+      "name": "TxtBuscaDica",
+      "persistentUuid": "d552139e-d670-489c-b2dd-984d878e7ae0",
+      "width": 560,
+      "x": 136,
+      "y": 300,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 40,
+      "layer": "",
+      "name": "CampoNome",
+      "persistentUuid": "87b1e1fd-3c9b-412f-b627-321146165a14",
+      "width": 300,
+      "x": 136,
+      "y": 400,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "layer": "",
+      "name": "BtnBuscar",
+      "persistentUuid": "b3815033-c5c5-44ab-9bd1-6b2a595d5db2",
+      "width": 0,
+      "x": 136,
+      "y": 455,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 80,
+      "layer": "",
+      "name": "TxtBusca",
+      "persistentUuid": "059deca9-dd84-4fe8-ba38-ea019b7820d5",
+      "width": 560,
+      "x": 136,
+      "y": 500,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
+  "objects": [
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "JanCofre",
+      "persistentUuid": "2d8d3829-ab9a-4840-b50f-0bebacc7673d",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ImgCadeado",
+      "persistentUuid": "37cc55ed-0175-4af5-bf08-8c6288adbf33",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "assets/imagens/ic_cadeado.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtCofreTitulo",
+      "persistentUuid": "b310d83c-109b-4e8c-83bc-088a4df3b253",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "aurora.vault",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "aurora.vault",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtCofreInfo",
+      "persistentUuid": "1f5708b0-531e-4291-a268-3a9936dc16e3",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "CHAVE DE 4 LETRAS. Ela foi escondida numa foto das Evidências. O cofre só guarda o CHECKSUM (impressão digital) da chave certa.",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "CHAVE DE 4 LETRAS. Ela foi escondida numa foto das Evidências. O cofre só guarda o CHECKSUM (impressão digital) da chave certa.",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoChaveVault",
+      "persistentUuid": "abf6b8c1-4176-43e8-bd5e-4976e32c6003",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "chave",
+        "fontResourceName": "",
+        "fontSize": 20,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": 4
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnMeta",
+      "persistentUuid": "c3781ff0-4279-42a3-8205-0367c5da91f3",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ VER METADADOS ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ VER METADADOS ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtMeta",
+      "persistentUuid": "7e35dede-606a-4008-a982-e9e650841ba8",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtFp",
+      "persistentUuid": "3ad42b68-ebe8-40aa-9563-9327a5a7c3a8",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Checksum da sua chave: ----",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Checksum da sua chave: ----",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtXorTitulo",
+      "persistentUuid": "6a7d1298-01ab-4922-a296-99f82261a831",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "AMOSTRA CIFRADA (XOR)",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "AMOSTRA CIFRADA (XOR)",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtXorHex",
+      "persistentUuid": "74b0938e-d80a-411f-aa57-9c6a12462824",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "07 15 09 07",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 30,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "07 15 09 07",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 30,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtXorTab",
+      "persistentUuid": "7df48e8e-5698-486d-bbc0-74f10bfa935b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 13,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 13,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnMentorC",
+      "persistentUuid": "c3f9fd62-18a8-4bb4-ab3e-6e88bf5097c8",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ PEDIR DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ PEDIR DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtMentorC",
+      "persistentUuid": "6296a326-070e-4cb3-bf5c-8cd402fa38cd",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 16,
+      "color": {
+        "b": 64,
+        "g": 214,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 16,
+        "lineHeight": 0,
+        "color": "255;214;64"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnAbrir",
+      "persistentUuid": "1cfb7d1c-c906-4556-96da-c40f32ded79b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ SEGURE PARA ABRIR ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ SEGURE PARA ABRIR ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "BarraProg",
+      "persistentUuid": "9327e1a5-ff4c-4cf7-be77-7ebb45766a30",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "assets/imagens/verde.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtVaultMsg",
+      "persistentUuid": "8d777601-dba6-42cd-b750-7455970e0520",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtC1",
+      "persistentUuid": "f27905d5-fca7-4412-bf01-aa52bb47f60b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "cidadaos.db",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "cidadaos.db",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtC2",
+      "persistentUuid": "4fe1465f-5246-44cf-8a42-0f87ee3fc20d",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "aurora_manual.pdf",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "aurora_manual.pdf",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtC3",
+      "persistentUuid": "42cb0b02-4d51-4d41-b0cd-8c92e00d496b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "ultimo_log.enc",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "ultimo_log.enc",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtVisorCofre",
+      "persistentUuid": "aa57d415-933b-4fe4-97b7-b7c336f64902",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtBuscaDica",
+      "persistentUuid": "3b6521e1-30f7-4a9f-b9f9-7eef40c1354a",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Você encontrou nomes de colegas seus no banco. Pesquise o seu nome (digite: Alex Reis).",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Você encontrou nomes de colegas seus no banco. Pesquise o seu nome (digite: Alex Reis).",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoNome",
+      "persistentUuid": "1fd36ab0-0730-4e74-b4e2-b21f06b21c01",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "nome completo",
+        "fontResourceName": "",
+        "fontSize": 20,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": 0
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnBuscar",
+      "persistentUuid": "6daff270-0928-4c22-8524-9e84c2cb6b7f",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ PESQUISAR NOME ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ PESQUISAR NOME ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtBusca",
+      "persistentUuid": "58618ed4-55cc-4c23-88ef-0856ade4815e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 122,
+        "g": 255,
+        "r": 57
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    }
+  ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "JanCofre"
+      },
+      {
+        "objectName": "ImgCadeado"
+      },
+      {
+        "objectName": "TxtCofreTitulo"
+      },
+      {
+        "objectName": "TxtCofreInfo"
+      },
+      {
+        "objectName": "CampoChaveVault"
+      },
+      {
+        "objectName": "BtnMeta"
+      },
+      {
+        "objectName": "TxtMeta"
+      },
+      {
+        "objectName": "TxtFp"
+      },
+      {
+        "objectName": "TxtXorTitulo"
+      },
+      {
+        "objectName": "TxtXorHex"
+      },
+      {
+        "objectName": "TxtXorTab"
+      },
+      {
+        "objectName": "BtnMentorC"
+      },
+      {
+        "objectName": "TxtMentorC"
+      },
+      {
+        "objectName": "BtnAbrir"
+      },
+      {
+        "objectName": "BarraProg"
+      },
+      {
+        "objectName": "TxtVaultMsg"
+      },
+      {
+        "objectName": "TxtC1"
+      },
+      {
+        "objectName": "TxtC2"
+      },
+      {
+        "objectName": "TxtC3"
+      },
+      {
+        "objectName": "TxtVisorCofre"
+      },
+      {
+        "objectName": "TxtBuscaDica"
+      },
+      {
+        "objectName": "CampoNome"
+      },
+      {
+        "objectName": "BtnBuscar"
+      },
+      {
+        "objectName": "TxtBusca"
+      }
+    ]
   },
-  "events": [],
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"BarraNexus\"",
+            "0",
+            "0",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "--- COFRE: checksum + XOR (guia C2 + G2.4) ---",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "vaultAberto",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "GrpChave",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "GrpConteudo"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "vaultAberto",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "GrpChave"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "GrpConteudo",
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "chaveDig",
+            "=",
+            "CampoChaveVault.Text()"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::JsCode",
+      "inlineCode": [
+        "const v = runtimeScene.getVariables();",
+        "const n = gdjs.nexus;",
+        "const k = v.get(\"chaveDig\").getAsString();",
+        "v.get(\"fp\").setString(k.length ? n.fingerprint(k) : \"----\");",
+        "v.get(\"xorOut\").setString(k.length ? n.xor(n.XOR_HEX, k.toUpperCase()) : \"\");",
+        "v.get(\"xorTab\").setString(n.xorTabela(n.XOR_HEX, k, 4));",
+        "v.get(\"ok\").setNumber(n.fingerprint(k) === n.FP_ALVO ? 1 : 0);",
+        ""
+      ],
+      "parameterObjects": "",
+      "useStrict": true,
+      "eventsSheetExpanded": false
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtFp",
+            "Text",
+            "=",
+            "\"Checksum da sua chave: \" + VariableString(fp)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtXorTab",
+            "Text",
+            "=",
+            "VariableString(xorTab)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnMeta",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMeta",
+            "Text",
+            "=",
+            "\"Checksum da chave correta: ACA7\" + NewLine() + \"Se o checksum da sua chave for igual, a chave está certa.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "Segurar o clique por 3 segundos",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "holding",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "MouseButtonFromTextPressed"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnAbrir",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "ok",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "vaultAberto",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "holding",
+            "=",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "holding",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"hold\""
+          ]
+        },
+        {
+          "type": {
+            "value": "ResizableCapability::ResizableBehavior::SetWidth"
+          },
+          "parameters": [
+            "BarraProg",
+            "Resizable",
+            "=",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "holding",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "ResizableCapability::ResizableBehavior::SetWidth"
+          },
+          "parameters": [
+            "BarraProg",
+            "Resizable",
+            "=",
+            "TimerElapsedTime(\"hold\") * 133 + 1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "holding",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"hold\"",
+            ">=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "vaultAberto",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "dossieTexto",
+            "+",
+            "\"- Cofre aberto com a chave HELI (nome do que nunca dorme: HELIOS)\" + NewLine()"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtVisorCofre",
+            "Text",
+            "=",
+            "\"Cofre aberto. Selecione um arquivo.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "Chave errada (penalidade)",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnAbrir",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "ok",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareStrings"
+          },
+          "parameters": [
+            "VariableString(fp)",
+            "!=",
+            "\"----\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "trace",
+            "+",
+            "10"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/erro.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtVaultMsg",
+            "Text",
+            "=",
+            "\"CHAVE INCORRETA. TRACE +10%\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "Dentro do cofre",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "TxtC1",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtVisorCofre",
+            "Text",
+            "=",
+            "\"cidadaos.db      (48.211 registros)\" + NewLine() + NewLine() + \"Ana Souza ........ previsibilidade 71%\" + NewLine() + \"Carlos Mendes .... previsibilidade 88%\" + NewLine() + \"Debora Lima ...... previsibilidade 64%\" + NewLine() + \"Paulo Neves ...... previsibilidade 93%\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "TxtC2",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtVisorCofre",
+            "Text",
+            "=",
+            "\"PROTOCOLO AURORA\" + NewLine() + NewLine() + \"1. Coletar padrões de comportamento.\" + NewLine() + \"2. Prever decisões com 90% de acerto.\" + NewLine() + \"3. Induzir escolhas com mensagens sob medida.\" + NewLine() + NewLine() + \"Aprovado: N-0\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "TxtC3: o evento da fase 3 vem ANTES do da fase 2, senão o jogo pula a Transição",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "TxtC3",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "fase",
+            "=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"RSA\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "TxtC3",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "fase",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtVisorCofre",
+            "Text",
+            "=",
+            "\"ultimo_log.enc: criptografado com RSA. Abrindo o arquivo...\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "fase",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "horas",
+            "=",
+            "24"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "trace",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "transTitulo",
+            "=",
+            "\"FASE 2 CONCLUIDA\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "transSub",
+            "=",
+            "\"Prazo restante: 24h. ultimo_log.enc está nas Evidências.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Transicao\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnBuscar",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareStrings"
+          },
+          "parameters": [
+            "CampoNome.Text()",
+            "=",
+            "\"Alex Reis\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtBusca",
+            "Text",
+            "=",
+            "\"SEM REGISTRO. O banco tem 48.211 nomes, mas não este. Estranho...\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/glitch.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnBuscar",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareStrings"
+          },
+          "parameters": [
+            "CampoNome.Text()",
+            "!=",
+            "\"Alex Reis\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtBusca",
+            "Text",
+            "=",
+            "\"Nome não encontrado.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "--- Mentor Moura (3 níveis) ---",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnMentorC",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "<",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "+",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentorC",
+            "Text",
+            "=",
+            "\"Moura: a chave tem 4 letras e foi escondida numa foto, nas Evidências. Esconder uma mensagem dentro de outra coisa se chama ESTEGANOGRAFIA.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentorC",
+            "Text",
+            "=",
+            "\"Moura: o cofre guarda só o CHECKSUM da chave certa (ACA7). Troque uma letra da sua chave e veja o checksum mudar por completo: assim dá para conferir sem guardar a chave.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentorC",
+            "Text",
+            "=",
+            "\"Moura: com a chave certa, a TABELA DE BITS mostra uma palavra legível. A chave está na foto da ponte (Evidências > ponte.png).\""
+          ]
+        }
+      ]
+    }
+  ],
   "layers": [
     {
       "ambientLightColorB": 200,

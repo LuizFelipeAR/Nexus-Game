@@ -2781,7 +2781,7 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "p_hex",
+            "p_xor",
             "=",
             "1"
           ]

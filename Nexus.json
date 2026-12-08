@@ -290,6 +290,54 @@
         "name": "assets/imagens/foto_mesa.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_lupa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_lupa.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ponte.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ponte.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ponte_diferenca.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ponte_diferenca.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/pixel_oculto.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/pixel_oculto.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/ic_cadeado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/ic_cadeado.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/imagens/verde.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/imagens/verde.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
