@@ -27,8 +27,81 @@
     "gameEditorMode": "instances-editor",
     "editorMode": "2d-editor"
   },
-  "objectsGroups": [],
-  "variables": [],
+  "objectsGroups": [
+    {
+      "name": "GrpMarks",
+      "objects": [
+        {
+          "name": "Mark1"
+        },
+        {
+          "name": "Mark2"
+        },
+        {
+          "name": "Mark3"
+        },
+        {
+          "name": "Mark4"
+        },
+        {
+          "name": "Mark5"
+        },
+        {
+          "name": "Mark6"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "lupa",
+      "persistentUuid": "494be360-fcf8-4a2a-92bf-ce7f283584ec",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "L1",
+      "persistentUuid": "c74efeb9-6bbf-4d9a-a78d-8f36cc630c98",
+      "type": "string",
+      "value": "_"
+    },
+    {
+      "name": "L2",
+      "persistentUuid": "d37dfa0b-2751-4ce7-866d-3fc6b10369df",
+      "type": "string",
+      "value": "_"
+    },
+    {
+      "name": "L3",
+      "persistentUuid": "4ef1228e-097f-48c5-b5b4-6ccfadf4e1e9",
+      "type": "string",
+      "value": "_"
+    },
+    {
+      "name": "L4",
+      "persistentUuid": "9ca232d2-25e5-434c-8022-8f0e26c162ef",
+      "type": "string",
+      "value": "_"
+    },
+    {
+      "name": "L5",
+      "persistentUuid": "2dd38956-c557-4da6-839c-18f8ba95437e",
+      "type": "string",
+      "value": "_"
+    },
+    {
+      "name": "L6",
+      "persistentUuid": "99870016-e3d0-40ca-9fb9-e51d06fc0b4d",
+      "type": "string",
+      "value": "_"
+    },
+    {
+      "name": "nivel",
+      "persistentUuid": "4f70d3d1-e713-45a4-a66c-3b2df00018d8",
+      "type": "number",
+      "value": 0
+    }
+  ],
   "instances": [
     {
       "angle": 0,
@@ -73,7 +146,7 @@
       "width": 0,
       "x": 136,
       "y": 130,
-      "zOrder": 10,
+      "zOrder": 6,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -82,7 +155,7 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 40,
+      "height": 80,
       "layer": "",
       "name": "TxtLupaDica",
       "persistentUuid": "7d94a65d-6da8-45c9-83ae-04e7ceaf2409",
@@ -100,11 +173,11 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
-      "name": "BtnMentorL_",
+      "name": "BtnMentorL",
       "persistentUuid": "b85ca5ee-9e12-41e4-b4cb-4d7ccbf31dad",
       "width": 0,
       "x": 136,
-      "y": 290,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -114,13 +187,13 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 16,
+      "height": 200,
       "layer": "",
       "name": "TxtMentorL",
       "persistentUuid": "8af39e3b-7e28-4b4e-bce4-d279c9911e4a",
       "width": 170,
       "x": 136,
-      "y": 320,
+      "y": 340,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -136,7 +209,7 @@
       "persistentUuid": "e6993a32-bb19-498e-b053-bef113ab837a",
       "width": 0,
       "x": 312,
-      "y": 1550,
+      "y": 150,
       "zOrder": 1,
       "numberProperties": [],
       "stringProperties": [],
@@ -181,22 +254,6 @@
       "keepRatio": true,
       "layer": "",
       "name": "TxtAmp",
-      "persistentUuid": "4e9cd31b-e8ce-46f8-8f06-8c97dccd355d",
-      "width": 0,
-      "x": 227,
-      "y": 422,
-      "zOrder": 11,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "",
-      "name": "TxtAmp",
       "persistentUuid": "a529b8d9-b6fe-41e1-9f2d-a5ba904653ab",
       "width": 0,
       "x": 312,
@@ -228,7 +285,7 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
-      "name": "BtnSalvarSteg_",
+      "name": "BtnSalvarSteg",
       "persistentUuid": "bde864ab-eee9-4a1c-9fc5-33dbd3e9f890",
       "width": 0,
       "x": 900,
@@ -244,7 +301,7 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
-      "name": "TxtLupaStatus_",
+      "name": "TxtLupaStatus",
       "persistentUuid": "8aa262f4-0d50-4623-9711-41d10d0c2986",
       "width": 0,
       "x": 900,
@@ -392,9 +449,9 @@
       "textAlignment": "left",
       "characterSize": 26,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -416,7 +473,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 26,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
@@ -492,14 +549,14 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Clique na lupa para AMPLIFICAR\nas diferenças da imagem.",
+      "string": "Clique na lupa para AMPLIFICAR as diferenças da imagem.",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -515,20 +572,20 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Clique na lupa para AMPLIFICAR\nas diferenças da imagem.",
+        "text": "Clique na lupa para AMPLIFICAR as diferenças da imagem.",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 18,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "BtnMentorL_",
+      "name": "BtnMentorL",
       "persistentUuid": "99b6ff8d-0dda-4473-aabb-8053f255147a",
       "smoothed": true,
       "type": "TextObject::Text",
@@ -541,9 +598,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -565,7 +622,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 18,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
@@ -585,9 +642,9 @@
       "textAlignment": "left",
       "characterSize": 14,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 64,
+        "g": 214,
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -609,7 +666,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 14,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "255;214;64"
       }
     },
     {
@@ -746,14 +803,14 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": " _ _ _ _ _\n_",
+      "string": "_ _ _ _ _ _",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 32,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 255,
+        "g": 255,
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -769,13 +826,13 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": " _ _ _ _ _\n_",
+        "text": "_ _ _ _ _ _",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 32,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "255;255;255"
       }
     },
     {
@@ -795,9 +852,9 @@
       "textAlignment": "left",
       "characterSize": 14,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -819,7 +876,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 14,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
@@ -834,14 +891,14 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Metadados:\ncapturada em 14/03/2019 22:47 |\nGPS: removido",
+      "string": "Metadados: capturada em 14/03/2019 22:47 | GPS: removido",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -857,20 +914,20 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Metadados:\ncapturada em 14/03/2019 22:47 |\nGPS: removido",
+        "text": "Metadados: capturada em 14/03/2019 22:47 | GPS: removido",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 16,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "BtnSalvarSteg_",
+      "name": "BtnSalvarSteg",
       "persistentUuid": "83608b65-9621-4eaa-982d-ce13f4a198a1",
       "smoothed": true,
       "type": "TextObject::Text",
@@ -878,14 +935,14 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "[ SALVAR NO DOSSIÊ\n]\n",
+      "string": "[ SALVAR NO DOSSIÊ ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -901,20 +958,20 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "[ SALVAR NO DOSSIÊ\n]\n",
+        "text": "[ SALVAR NO DOSSIÊ ]",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 22,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "TxtLupaStatus_",
+      "name": "TxtLupaStatus",
       "persistentUuid": "5787527e-f059-42f0-872f-32dd7039d0ee",
       "smoothed": true,
       "type": "TextObject::Text",
@@ -927,9 +984,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "b": 0,
-        "g": 0,
-        "r": 0
+        "b": 122,
+        "g": 255,
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -951,7 +1008,7 @@
         "verticalTextAlignment": "top",
         "characterSize": 18,
         "lineHeight": 0,
-        "color": "0;0;0"
+        "color": "57;255;122"
       }
     },
     {
@@ -1337,7 +1394,7 @@
         "objectName": "TxtLupaDica"
       },
       {
-        "objectName": "BtnMentorL_"
+        "objectName": "BtnMentorL"
       },
       {
         "objectName": "TxtMentorL"
@@ -1358,10 +1415,10 @@
         "objectName": "TxtPonteMeta"
       },
       {
-        "objectName": "BtnSalvarSteg_"
+        "objectName": "BtnSalvarSteg"
       },
       {
-        "objectName": "TxtLupaStatus_"
+        "objectName": "TxtLupaStatus"
       },
       {
         "objectName": "Mark1"
@@ -1417,6 +1474,964 @@
         "includeConfig": 0
       },
       "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "--- LUPA: esteganografia na ponte (guia C3 + G2.5) ---",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Opacity"
+          },
+          "parameters": [
+            "GrpMarks",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ImgPonteDiff"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "p_data",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "dossieTexto",
+                "+",
+                "\"- ponte.png: metadado de captura 14/03/2019 22:47\" + NewLine()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "p_data",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "p_steg",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtLupaStatus",
+                "Text",
+                "=",
+                "\"SALVO NO DOSSIÊ\""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnLupa",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1 - Variable(lupa)"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ImgPonteDiff",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtAmp",
+            "Text",
+            "=",
+            "\"FILTRO: o que difere do pixel vizinho fica verde. O olho não via isso.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ImgPonteDiff"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtAmp",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Mark1",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "L1",
+            "=",
+            "\"H\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Mark2",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "L2",
+            "=",
+            "\"E\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Mark3",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "L3",
+            "=",
+            "\"L\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Mark4",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "L4",
+            "=",
+            "\"I\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Mark5",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "L5",
+            "=",
+            "\"O\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Mark6",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "lupa",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "L6",
+            "=",
+            "\"S\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtBits",
+            "Text",
+            "=",
+            "VariableString(L1) + \" \" + VariableString(L2) + \" \" + VariableString(L3) + \" \" + VariableString(L4) + \" \" + VariableString(L5) + \" \" + VariableString(L6)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnSalvarSteg",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareStrings"
+          },
+          "parameters": [
+            "VariableString(L1)+VariableString(L2)+VariableString(L3)+VariableString(L4)+VariableString(L5)+VariableString(L6)",
+            "!=",
+            "\"HELIOS\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtLupaStatus",
+            "Text",
+            "=",
+            "\"Encontre as 6 letras primeiro.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnSalvarSteg",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareStrings"
+          },
+          "parameters": [
+            "VariableString(L1)+VariableString(L2)+VariableString(L3)+VariableString(L4)+VariableString(L5)+VariableString(L6)",
+            "=",
+            "\"HELIOS\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "p_steg",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtLupaStatus",
+            "Text",
+            "=",
+            "\"JÁ ESTÁ NO DOSSIÊ\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnSalvarSteg",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareStrings"
+          },
+          "parameters": [
+            "VariableString(L1)+VariableString(L2)+VariableString(L3)+VariableString(L4)+VariableString(L5)+VariableString(L6)",
+            "=",
+            "\"HELIOS\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "p_steg",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "dossieTexto",
+            "+",
+            "\"- ponte.png (esteganografia): HELIOS\" + NewLine()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "p_steg",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtLupaStatus",
+            "Text",
+            "=",
+            "\"SALVO NO DOSSIÊ\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "--- Mentor Moura (3 níveis) ---",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnMentorL",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "<",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "+",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentorL",
+            "Text",
+            "=",
+            "\"Moura: esteganografia é esconder uma mensagem dentro de outra coisa. Aqui, numa foto. A diferença é pequena demais para o olho.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentorL",
+            "Text",
+            "=",
+            "\"Moura: clique na lupa para AMPLIFICAR o que está diferente do resto.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentorL",
+            "Text",
+            "=",
+            "\"Moura: clique em cada quadrado verde. Cada um guarda uma letra. A chave do cofre usa só as 4 primeiras.\""
+          ]
+        }
+      ]
     }
   ],
   "layers": [
