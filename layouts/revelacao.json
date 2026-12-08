@@ -11,13 +11,829 @@
   "v": 249,
   "uiSettings": {},
   "objectsGroups": [],
-  "variables": [],
-  "instances": [],
-  "objects": [],
+  "variables": [
+    {
+      "name": "fimRevelacao",
+      "persistentUuid": "8acfe1b8-3fa1-47fc-b9a6-0f8cd7453fd7",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "glitchPlayed",
+      "persistentUuid": "99c8ec98-eb07-41e7-9a71-f970be306cfe",
+      "type": "number",
+      "value": 0
+    }
+  ],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": false,
+      "layer": "",
+      "name": "Fundo",
+      "persistentUuid": "08c89b7e-ef09-4182-a0bf-db5a9585b402",
+      "width": 0,
+      "x": 0,
+      "y": 0,
+      "zOrder": "-10",
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 440,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtTerm",
+      "persistentUuid": "d7b6caaf-4df5-4378-a493-145d679cc821",
+      "width": 1040,
+      "x": 120,
+      "y": 90,
+      "zOrder": 5,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 360,
+      "keepRatio": false,
+      "layer": "",
+      "name": "ImgAvatar",
+      "persistentUuid": "a4faa1c6-75e1-42cd-82ca-de151bd0eb35",
+      "width": 360,
+      "x": 80,
+      "y": 110,
+      "zOrder": 6,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtRev1",
+      "persistentUuid": "0e4358c5-d5b0-4bc0-9635-4cb4c42540b6",
+      "width": 700,
+      "x": 480,
+      "y": 130,
+      "zOrder": 7,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtRev2",
+      "persistentUuid": "500d307f-7470-45c9-a7ad-0b89bbdf1ea5",
+      "width": 700,
+      "x": 480,
+      "y": 230,
+      "zOrder": 7,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtRev3",
+      "persistentUuid": "30f6d4ce-a86c-477a-ba34-051c237fbf1a",
+      "width": 700,
+      "x": 480,
+      "y": 330,
+      "zOrder": 7,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 76,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtRev4",
+      "persistentUuid": "08a70444-0511-4caf-a643-3d9fc273e719",
+      "width": 700,
+      "x": 480,
+      "y": 430,
+      "zOrder": 7,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 42,
+      "keepRatio": false,
+      "layer": "",
+      "name": "BtnFinal",
+      "persistentUuid": "6cc1915b-c220-4404-8434-e23129662b29",
+      "width": 420,
+      "x": 480,
+      "y": 600,
+      "zOrder": 8,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
+  "objects": [
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtTerm",
+      "persistentUuid": "601e5691-dd80-4b98-99fb-7832d89ce933",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ImgAvatar",
+      "persistentUuid": "09d66e84-dd66-4d7b-ab71-76cc74d9ef25",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/imagens/avatar_webcam.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 18,
+                        "y": 31
+                      },
+                      {
+                        "x": 297,
+                        "y": 31
+                      },
+                      {
+                        "x": 297,
+                        "y": 108
+                      },
+                      {
+                        "x": 18,
+                        "y": 108
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRev1",
+      "persistentUuid": "98cdb4b6-4d3b-43c3-a5b9-4bef87e39441",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "O e-mail de N-0 era seu. O \"eu antigo\" avisou: não confie nem em você mesmo.",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 21,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "O e-mail de N-0 era seu. O \"eu antigo\" avisou: não confie nem em você mesmo.",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 21,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRev2",
+      "persistentUuid": "25c4b140-2827-496b-ab5c-58111bf76eee",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Seu nome nunca entrou no banco: o criador não faz parte da lista.",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 21,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Seu nome nunca entrou no banco: o criador não faz parte da lista.",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 21,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRev3",
+      "persistentUuid": "09c22de8-10c0-42d1-8c10-b87ec34e7ef8",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "O \"delegado Moura\" é uma voz que você mesmo programou para te guiar.",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 21,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "O \"delegado Moura\" é uma voz que você mesmo programou para te guiar.",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 21,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRev4",
+      "persistentUuid": "abebc3cd-2547-4c2e-89f8-9c921742640c",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "O prazo de 72 horas começou quando você apagou a própria memória.",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 21,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "O prazo de 72 horas começou quando você apagou a própria memória.",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 21,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnFinal",
+      "persistentUuid": "c5be345c-760c-4f2d-ad1a-74014922a915",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ CONTINUAR ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ CONTINUAR ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    }
+  ],
   "objectsFolderStructure": {
     "folderName": "__ROOT"
   },
-  "events": [],
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "glitchPlayed",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ImgAvatar"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtRev1"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtRev2"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtRev3"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtRev4"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnFinal"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtTerm",
+            "Text",
+            "=",
+            "SubStr(GlobalVariableString(logFinal), 0, Floor(TimerElapsedTime(\"r\") * 30))"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\"",
+            ">=",
+            "11"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "glitchPlayed",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "glitchPlayed",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtTerm"
+          ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ImgAvatar",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/glitch.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\"",
+            ">=",
+            "13.5"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "TxtRev1",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\"",
+            ">=",
+            "16"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "TxtRev2",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\"",
+            ">=",
+            "18.5"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "TxtRev3",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\"",
+            ">=",
+            "21"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "TxtRev4",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"r\"",
+            ">=",
+            "22"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnFinal",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnFinal",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Final\"",
+            ""
+          ]
+        }
+      ],
+      "events": []
+    }
+  ],
   "layers": [
     {
       "ambientLightColorB": 200,
