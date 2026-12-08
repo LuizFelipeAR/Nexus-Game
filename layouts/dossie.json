@@ -40,7 +40,7 @@
       "width": 1152,
       "x": 112,
       "y": 64,
-      "zOrder": 1,
+      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -56,7 +56,7 @@
       "width": 0,
       "x": 136,
       "y": 80,
-      "zOrder": 2,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -72,7 +72,7 @@
       "width": 0,
       "x": 138,
       "y": 130,
-      "zOrder": 3,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -87,8 +87,40 @@
       "persistentUuid": "3aba0f7d-2769-445a-ac9a-f89f8c2ed1ef",
       "width": 1090,
       "x": 136,
-      "y": 180,
-      "zOrder": 4,
+      "y": 235,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 28,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtPistas2",
+      "persistentUuid": "903147b2-9453-4b51-bd2e-be1db5216e6a",
+      "width": 1000,
+      "x": 136,
+      "y": 155,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 30,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtPistas3",
+      "persistentUuid": "29b0bfff-f40c-4629-81a9-ef9760d6bf86",
+      "width": 1000,
+      "x": 136,
+      "y": 185,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -243,6 +275,94 @@
         "lineHeight": 0,
         "color": "57;255;122"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtPistas2",
+      "persistentUuid": "597d42a7-22f8-48f8-bc98-39462db3a7aa",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtPistas3",
+      "persistentUuid": "c260b6ca-9930-42f8-873f-618ae427a9e1",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 214,
+        "b": 64
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;214;64"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -259,6 +379,12 @@
       },
       {
         "objectName": "TxtDossie"
+      },
+      {
+        "objectName": "TxtPistas2"
+      },
+      {
+        "objectName": "TxtPistas3"
       }
     ]
   },
@@ -321,6 +447,45 @@
             "Text",
             "=",
             "\"PISTAS DA FASE 1: \" + ToString(GlobalVariable(p_cesar) + GlobalVariable(p_b64) + GlobalVariable(p_hex)) + \"/3\""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtPistas2",
+            "Text",
+            "=",
+            "\"PISTAS DA FASE 2: \" + ToString(GlobalVariable(p_xor) + GlobalVariable(p_steg) + GlobalVariable(p_data)) + \"/3\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(p_cesar) + GlobalVariable(p_b64) + GlobalVariable(p_hex)",
+            "=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtPistas3",
+            "Text",
+            "=",
+            "\"Três anotações decifradas. Releia o que cada uma pede para fazer e o que elas têm em comum.\""
           ]
         }
       ]

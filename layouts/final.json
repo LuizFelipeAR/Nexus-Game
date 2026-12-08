@@ -124,6 +124,22 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnRelatorio",
+      "persistentUuid": "0a7c989a-1c22-4bdb-971c-fc36288d8531",
+      "width": 0,
+      "x": 120,
+      "y": 620,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "objects": [
@@ -390,10 +406,59 @@
         "lineHeight": 0,
         "color": "57;255;122"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnRelatorio",
+      "persistentUuid": "710e3aed-5261-45b8-9981-b869f567af41",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ VER RELATÓRIO ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 26,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ VER RELATÓRIO ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 26,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
     }
   ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "BtnRelatorio"
+      }
+    ]
   },
   "events": [
     {
@@ -424,6 +489,14 @@
           "parameters": [
             "BtnReiniciar"
           ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnRelatorio"
+          ]
         }
       ],
       "events": [
@@ -432,10 +505,10 @@
           "conditions": [
             {
               "type": {
-                "value": "GlobalVariable"
+                "value": "BuiltinCommonInstructions::CompareNumbers"
               },
               "parameters": [
-                "maxtrace",
+                "GlobalVariable(maxTrace)",
                 ">",
                 "50"
               ]
@@ -562,6 +635,15 @@
             "",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnRelatorio",
+            ""
+          ]
         }
       ],
       "events": []
@@ -671,6 +753,15 @@
             "assets/audio/hd_parando.wav",
             "",
             "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnRelatorio",
             ""
           ]
         }
@@ -784,6 +875,15 @@
             "",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnRelatorio",
+            ""
+          ]
         }
       ],
       "events": []
@@ -825,6 +925,43 @@
         }
       ],
       "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnRelatorio",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Relatorio\"",
+            ""
+          ]
+        }
+      ]
     }
   ],
   "layers": [

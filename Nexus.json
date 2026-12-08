@@ -1056,6 +1056,155 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "JanAprendeu",
+      "persistentUuid": "4991245c-5d17-45a1-9d75-d9f4a6416ec2",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtAprendeuTitulo",
+      "persistentUuid": "f1fe9596-747c-49ad-b605-68352b910212",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "O QUE VOCÊ APRENDEU",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "O QUE VOCÊ APRENDEU",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtAprendeu",
+      "persistentUuid": "de15c795-742d-4b62-a925-e4b3b0fc2f03",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnFechaAprendeu",
+      "persistentUuid": "92a2177c-690b-4d95-8a86-715b6c8ee549",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ ENTENDI ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ ENTENDI ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -1105,6 +1254,18 @@
       },
       {
         "objectName": "TraceBarra"
+      },
+      {
+        "objectName": "JanAprendeu"
+      },
+      {
+        "objectName": "TxtAprendeuTitulo"
+      },
+      {
+        "objectName": "TxtAprendeu"
+      },
+      {
+        "objectName": "BtnFechaAprendeu"
       }
     ]
   },
@@ -1117,7 +1278,7 @@
       "value": 0
     },
     {
-      "name": "maxtrace",
+      "name": "maxTrace",
       "persistentUuid": "bfbd0fa4-73d6-4685-9504-73d0fd6fb5a2",
       "type": "number",
       "value": 0
@@ -1245,6 +1406,30 @@
       "name": "treinoOk",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "popupAtivo",
+      "persistentUuid": "9ebbcc6c-0f18-4942-9ac3-fdf430be256a",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "popupTitulo",
+      "persistentUuid": "9b5f6ec2-e522-41c2-be7f-c20402b46bce",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "popupTexto",
+      "persistentUuid": "378c6401-1692-4fcf-9cf4-197f81ebf496",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "licoes",
+      "persistentUuid": "f57a2ce5-1401-4f90-a901-707ed58a69f9",
+      "type": "string",
+      "value": ""
     }
   ],
   "layouts": [
@@ -1303,6 +1488,14 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/manual"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/relatorio"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/terminal"
     }
   ],
   "layoutsFolderStructure": {
@@ -1349,6 +1542,12 @@
       },
       {
         "itemName": "Manual"
+      },
+      {
+        "itemName": "Relatorio"
+      },
+      {
+        "itemName": "Terminal"
       }
     ]
   },
@@ -1356,6 +1555,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/nav_barra"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/nav_popup"
     }
   ],
   "externalEventsFolderStructure": {
@@ -1363,6 +1566,9 @@
     "children": [
       {
         "itemName": "NAV_Barra"
+      },
+      {
+        "itemName": "NAV_Popup"
       }
     ]
   },
@@ -1374,6 +1580,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/barranexus"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/popupaprende"
     }
   ],
   "externalLayoutsFolderStructure": {
@@ -1381,6 +1591,9 @@
     "children": [
       {
         "itemName": "BarraNexus"
+      },
+      {
+        "itemName": "PopupAprende"
       }
     ]
   }

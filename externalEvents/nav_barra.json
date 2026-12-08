@@ -46,7 +46,7 @@
           "parameters": [
             "trace",
             ">",
-            "maxtrace"
+            "maxTrace"
           ]
         }
       ],
@@ -56,7 +56,7 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "maxtrace",
+            "maxTrace",
             "=",
             "GlobalVariable(trace)"
           ]
@@ -367,6 +367,16 @@
             "",
             "\"Left\""
           ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(logOk)",
+            "=",
+            "1"
+          ]
         }
       ],
       "actions": [
@@ -384,13 +394,12 @@
         },
         {
           "type": {
-            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+            "value": "Scene"
           },
           "parameters": [
-            "TxtDica",
-            "Text",
-            "=",
-            "\"Relatório: disponível ao concluir o caso.\"\n"
+            "",
+            "\"Relatorio\"",
+            ""
           ]
         }
       ]
@@ -602,6 +611,80 @@
             "",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(logOk)",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Relatorio\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Ic_Rel",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(logOk)",
+            "=",
+            "0"
+          ]
         }
       ],
       "actions": [
@@ -613,15 +696,59 @@
             "TxtDica",
             "Text",
             "=",
-            "\"Relatório\""
+            "\"Relatório: disponível ao concluir o caso.\""
           ]
         }
       ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [],
-      "actions": []
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "Ic_Term",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Terminal\"",
+            ""
+          ]
+        }
+      ]
     }
   ]
 }

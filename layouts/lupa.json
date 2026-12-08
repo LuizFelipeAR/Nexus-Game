@@ -146,7 +146,7 @@
       "width": 0,
       "x": 136,
       "y": 130,
-      "zOrder": 6,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -1465,6 +1465,18 @@
             "0",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"PopupAprende\"",
+            "0",
+            "0",
+            ""
+          ]
         }
       ]
     },
@@ -1474,6 +1486,13 @@
         "includeConfig": 0
       },
       "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Popup"
     },
     {
       "type": "BuiltinCommonInstructions::Comment",
@@ -2273,6 +2292,46 @@
             "Text",
             "=",
             "\"SALVO NO DOSSIÊ\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTitulo",
+            "=",
+            "\"Esteganografia\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTexto",
+            "=",
+            "\"Esconde a EXISTÊNCIA da mensagem (aqui, em pixels da imagem). Criptografia esconde o CONTEÚDO. O ideal é combinar as duas.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- Esteganografia\" + NewLine()"
           ]
         }
       ]

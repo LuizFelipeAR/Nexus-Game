@@ -581,7 +581,7 @@
             "TxtTerm",
             "Text",
             "=",
-            "SubStr(GlobalVariableString(logFinal), 0, Floor(TimerElapsedTime(\"r\") * 30))"
+            "SubStr(GlobalVariableString(logFinal), 0, floor(TimerElapsedTime(\"r\") * 30))"
           ]
         }
       ],

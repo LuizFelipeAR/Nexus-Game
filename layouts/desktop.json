@@ -128,14 +128,30 @@
     {
       "angle": 0,
       "customSize": true,
-      "height": 40,
+      "height": 42,
       "keepRatio": false,
       "layer": "",
-      "name": "BtnTreinoRSA",
-      "persistentUuid": "eb44d618-965d-4c93-8784-85a9abe89598",
-      "width": 500,
-      "x": 670,
-      "y": 590,
+      "name": "BtnTreino",
+      "persistentUuid": "e6da8843-1101-4174-8317-e865674d68d1",
+      "width": 520,
+      "x": 200,
+      "y": 410,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 42,
+      "keepRatio": false,
+      "layer": "",
+      "name": "BtnManualD",
+      "persistentUuid": "60cd2fd5-9722-42ce-8421-0ef22490177b",
+      "width": 520,
+      "x": 200,
+      "y": 540,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -401,15 +417,15 @@
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "BtnTreinoRSA",
-      "persistentUuid": "0826eed7-7715-4e31-8557-92b3eb1093d2",
+      "name": "BtnTreino",
+      "persistentUuid": "26d65c9d-aff2-4a6e-86bc-47040c1e0a23",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "[ MISSÃO 3.0: RSA EM MINIATURA ]",
+      "string": "[ MISSÃO 0: TREINAMENTO ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 20,
@@ -432,11 +448,55 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "[ MISSÃO 3.0: RSA EM MINIATURA ]",
+        "text": "[ MISSÃO 0: TREINAMENTO ]",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnManualD",
+      "persistentUuid": "ff262166-a421-4394-9d60-863efd1094d9",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ MANUAL DO ANALISTA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 24,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ MANUAL DO ANALISTA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 24,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -462,6 +522,12 @@
       },
       {
         "objectName": "ImgLogoMini"
+      },
+      {
+        "objectName": "BtnTreino"
+      },
+      {
+        "objectName": "BtnManualD"
       }
     ]
   },
@@ -499,6 +565,92 @@
             "treino",
             "=",
             "0"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnTreino",
+                "Text",
+                "=",
+                "\"[ MISSÃO 0: TREINAMENTO ]\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnTreino",
+                "Text",
+                "=",
+                "\"[ MISSÃO 2.0: XOR ]\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnTreino",
+                "Text",
+                "=",
+                "\"[ MISSÃO 3.0: RSA EM MINIATURA ]\""
+              ]
+            }
           ]
         }
       ]
@@ -588,7 +740,7 @@
                 "txtobjetivo",
                 "Text",
                 "=",
-                "\"OBJETIVO: entrar na conta do notebook apreendido e ler o primeiro e-mail da Nexus. Comece abrindo a pasta EVIDÊNCIAS (primeiro ícone, à esquerda).\""
+                "\"OBJETIVO: 1) Faça o TREINAMENTO para aprender a decifrar. 2) Analise as EVIDÊNCIAS (cada mensagem usa um método diferente). 3) Descubra a senha e abra o notebook.\""
               ]
             }
           ]
@@ -797,7 +949,7 @@
             "value": "IsCursorOnObject"
           },
           "parameters": [
-            "BtnTreinoRSA",
+            "BtnTreino",
             "",
             "",
             ""
@@ -810,6 +962,214 @@
           "parameters": [
             "",
             "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(fase)",
+            "<=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treino",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treinoOk",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "decEntrada",
+            "=",
+            "\"CFN WJOEP\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "decModo",
+            "=",
+            "\"nenhum\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Decifrador\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnTreino",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(fase)",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treino",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treinoOk",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "decEntrada",
+            "=",
+            "\"07 1E 0A\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "decModo",
+            "=",
+            "\"nenhum\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Decifrador\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnTreino",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(fase)",
+            "=",
+            "3"
           ]
         }
       ],
@@ -856,8 +1216,56 @@
             ""
           ]
         }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnManualD",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        }
       ],
-      "events": []
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Manual\"",
+            ""
+          ]
+        }
+      ]
     }
   ],
   "layers": [

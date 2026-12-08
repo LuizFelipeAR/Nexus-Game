@@ -88,6 +88,12 @@
       "persistentUuid": "39f329aa-da53-41a7-8c00-133d90df4f88",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "aprendeFechado",
+      "persistentUuid": "0fdc7600-c69c-4e08-b6aa-e3aad4e82764",
+      "type": "number",
+      "value": 0
     }
   ],
   "instances": [
@@ -118,7 +124,7 @@
       "width": 0,
       "x": 136,
       "y": 80,
-      "zOrder": 1,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -134,7 +140,7 @@
       "width": 0,
       "x": 136,
       "y": 130,
-      "zOrder": 2,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -150,7 +156,7 @@
       "width": 0,
       "x": 290,
       "y": 130,
-      "zOrder": 3,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -166,7 +172,7 @@
       "width": 0,
       "x": 450,
       "y": 130,
-      "zOrder": 4,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -182,7 +188,7 @@
       "width": 0,
       "x": 570,
       "y": 130,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -197,8 +203,8 @@
       "persistentUuid": "cea478ef-ea09-4556-b06e-e03e1ac1b7ed",
       "width": 0,
       "x": 136,
-      "y": 190,
-      "zOrder": 6,
+      "y": 238,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -213,8 +219,8 @@
       "persistentUuid": "e8a91184-af89-4a80-a51a-1d06088767ea",
       "width": 740,
       "x": 136,
-      "y": 215,
-      "zOrder": 7,
+      "y": 262,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -229,8 +235,8 @@
       "persistentUuid": "41df5abb-aae1-4eb7-b318-a0255a8194b9",
       "width": 0,
       "x": 136,
-      "y": 285,
-      "zOrder": 8,
+      "y": 330,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -245,8 +251,8 @@
       "persistentUuid": "d2c023d9-b74e-4814-a0b5-a17eb4e3875b",
       "width": 0,
       "x": 340,
-      "y": 280,
-      "zOrder": 9,
+      "y": 325,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -261,7 +267,7 @@
       "persistentUuid": "51e18c9a-6310-45f8-a980-62305592be6d",
       "width": 0,
       "x": 420,
-      "y": 280,
+      "y": 325,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -277,8 +283,8 @@
       "persistentUuid": "b13c5d78-12a9-4fcf-8810-1b8f9d536e5e",
       "width": 0,
       "x": 470,
-      "y": 280,
-      "zOrder": 11,
+      "y": 325,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -293,8 +299,8 @@
       "persistentUuid": "bb3851b9-ab38-48c2-902d-1fa29a9414c7",
       "width": 0,
       "x": 136,
-      "y": 285,
-      "zOrder": 12,
+      "y": 330,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -309,8 +315,8 @@
       "persistentUuid": "f1d8ec9f-a324-488d-8c3f-663f6f16da2c",
       "width": 220,
       "x": 230,
-      "y": 278,
-      "zOrder": 13,
+      "y": 323,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -325,8 +331,8 @@
       "persistentUuid": "8adb1912-f71e-4aca-a6bf-a5f9f03e4e16",
       "width": 0,
       "x": 136,
-      "y": 400,
-      "zOrder": 14,
+      "y": 420,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -335,14 +341,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 27,
+      "height": 38,
       "layer": "",
       "name": "TxtSaida",
       "persistentUuid": "38f35897-b0f0-4719-a38a-354816e4cb93",
       "width": 740,
       "x": 136,
-      "y": 425,
-      "zOrder": 1,
+      "y": 445,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -357,8 +363,8 @@
       "persistentUuid": "4a8cece7-3275-480f-be0a-6d9da9828243",
       "width": 0,
       "x": 136,
-      "y": 575,
-      "zOrder": 15,
+      "y": 600,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -373,8 +379,8 @@
       "persistentUuid": "ef463146-510b-4019-88e1-ce96eee195df",
       "width": 0,
       "x": 136,
-      "y": 625,
-      "zOrder": 16,
+      "y": 650,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -390,7 +396,7 @@
       "width": 0,
       "x": 880,
       "y": 84,
-      "zOrder": 17,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -406,7 +412,7 @@
       "width": 0,
       "x": 1010,
       "y": 84,
-      "zOrder": 18,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -421,8 +427,8 @@
       "persistentUuid": "d56a70d4-f0fc-44a6-ac56-b6e4d97e5a9f",
       "width": 740,
       "x": 136,
-      "y": 322,
-      "zOrder": 19,
+      "y": 365,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -437,8 +443,8 @@
       "persistentUuid": "4a79f0c7-1b41-4357-b210-1dff0a5e323c",
       "width": 0,
       "x": 520,
-      "y": 284,
-      "zOrder": 20,
+      "y": 325,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -454,7 +460,7 @@
       "width": 340,
       "x": 900,
       "y": 130,
-      "zOrder": 21,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -463,14 +469,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 18,
+      "height": 68,
       "layer": "",
       "name": "TxtMentor",
       "persistentUuid": "50eca9fb-858d-4d26-a583-67bc8bfc8908",
       "width": 740,
       "x": 136,
-      "y": 480,
-      "zOrder": 22,
+      "y": 500,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -485,8 +491,24 @@
       "persistentUuid": "8b3cb8be-cf3d-4f46-9e1c-de2bda4b7253",
       "width": 0,
       "x": 600,
-      "y": 575,
-      "zOrder": 23,
+      "y": 600,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "height": 64,
+      "keepRatio": false,
+      "layer": "",
+      "name": "TxtConceito",
+      "persistentUuid": "3161e125-5461-4960-8038-b0c249e8fe5f",
+      "width": 1000,
+      "x": 136,
+      "y": 162,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -1535,6 +1557,50 @@
         "lineHeight": 0,
         "color": "57;255;122"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtConceito",
+      "persistentUuid": "66029547-1127-41bd-96f7-c9205b4def12",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 14,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "57;255;122",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 14,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -1614,6 +1680,9 @@
       },
       {
         "objectName": "TxtStatus"
+      },
+      {
+        "objectName": "TxtConceito"
       }
     ]
   },
@@ -1642,6 +1711,72 @@
             "0",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"PopupAprende\"",
+            "0",
+            "0",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnVoltaT"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "aprendeFechado",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "JanAprendeu",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtAprendeuTitulo",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtAprendeu",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnFechaAprendeu",
+            ""
+          ]
         }
       ]
     },
@@ -1651,6 +1786,13 @@
         "includeConfig": 0
       },
       "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Popup"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -1786,6 +1928,16 @@
             "=",
             "\"\""
           ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "forca",
+            "=",
+            "0"
+          ]
         }
       ]
     },
@@ -1839,7 +1991,7 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "nivel",
+            "forca",
             "=",
             "0"
           ]
@@ -1896,7 +2048,7 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "nivel",
+            "forca",
             "=",
             "0"
           ]
@@ -1963,7 +2115,7 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "nivel",
+            "forca",
             "=",
             "0"
           ]
@@ -2342,15 +2494,18 @@
     {
       "type": "BuiltinCommonInstructions::JsCode",
       "inlineCode": [
-        " const v = runtimeScene.getVariables();",
-        "  const n = gdjs.nexus;",
-        "  const modo = v.get(\"modo\").getAsString();",
-        "  const ent = v.get(\"entrada\").getAsString();",
-        "  v.get(\"roda\").setString(modo === \"cesar\" ? n.roda(v.get(\"desl\").getAsNumber()) : \"\");",
-        "  let lado = \"\";",
-        "  if (modo === \"hex\") lado = \"PASSO A PASSO (hex -> decimal -> letra)\\n\" + n.hexPassos(ent);",
-        "  if (modo === \"cesar\" && v.get(\"forca\").getAsNumber() === 1) lado = \"TODOS OS DESLOCAMENTOS\\n\" + n.forcaBruta(ent);",
-        "  v.get(\"lado\").setString(lado);"
+        "const v = runtimeScene.getVariables();",
+        "const n = gdjs.nexus;",
+        "const modo = v.get(\"modo\").getAsString();",
+        "const ent = v.get(\"entrada\").getAsString();",
+        "const chave = v.get(\"chave\").getAsString();",
+        "const forca = v.get(\"forca\").getAsNumber() === 1;",
+        "v.get(\"roda\").setString(modo === \"cesar\" ? n.roda(v.get(\"desl\").getAsNumber()) : \"\");",
+        "let lado = \"\";",
+        "if (modo === \"hex\") lado = \"PASSO A PASSO (hex -> decimal -> letra)\\n\" + n.hexPassos(ent);",
+        "if (modo === \"cesar\" && forca) lado = \"TODOS OS DESLOCAMENTOS\\n\" + n.forcaBruta(ent);",
+        "if (modo === \"xor\") lado = forca ? \"TODAS AS CHAVES DE 1 LETRA\\n\" + n.xorForca(ent) : \"TABELA DE BITS\\n\" + n.xorTabela(ent, chave, 4);",
+        "v.get(\"lado\").setString(lado);"
       ],
       "parameterObjects": "",
       "useStrict": true,
@@ -2446,22 +2601,22 @@
         },
         {
           "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "saida",
-            "=",
-            "\"THIRTY TWO HOURS\""
-          ]
-        },
-        {
-          "type": {
             "value": "NumberVariable"
           },
           "parameters": [
             "p_cesar",
             "=",
             "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"JUNTE AS PARTES SEM ESPACO\""
           ]
         }
       ],
@@ -2473,7 +2628,7 @@
           "parameters": [
             "dossieTexto",
             "+",
-            "\"- Dica de senha (Cesar +3): THIRTY TWO HOURS\" + NewLine()  "
+            "\"- Bilhete do notebook (Cesar, chave 3): JUNTE AS PARTES SEM ESPACO\" + NewLine()"
           ]
         },
         {
@@ -2507,6 +2662,46 @@
             "Text",
             "=",
             "\"SALVO NO DOSSIÊ\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTitulo",
+            "=",
+            "\"César: cifra de substituição\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTexto",
+            "=",
+            "\"Cada letra anda k posições no alfabeto: c = (m + k) mod 26. Como só existem 25 chaves, dá para quebrar testando todas (força bruta).\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- César: cifra de substituição\" + NewLine()"
           ]
         }
       ]
@@ -2546,22 +2741,22 @@
         },
         {
           "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "saida",
-            "=",
-            "\"The door is open\""
-          ]
-        },
-        {
-          "type": {
             "value": "NumberVariable"
           },
           "parameters": [
             "p_b64",
             "=",
             "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"parte1=nexus\""
           ]
         }
       ],
@@ -2573,7 +2768,7 @@
           "parameters": [
             "dossieTexto",
             "+",
-            "\"- lembrete.txt (Base64): The door is open\" + NewLine()"
+            "\"- lembrete.txt (Base64): parte1=nexus\" + NewLine()"
           ]
         },
         {
@@ -2607,6 +2802,46 @@
             "Text",
             "=",
             "\"SALVO NO DOSSIÊ\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTitulo",
+            "=",
+            "\"Base64 não é criptografia\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTexto",
+            "=",
+            "\"Base64 é uma codificação: troca bytes por 64 símbolos para transportar dados. Não tem chave, então qualquer pessoa desfaz.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- Base64 não é criptografia\" + NewLine()"
           ]
         }
       ]
@@ -2646,22 +2881,22 @@
         },
         {
           "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "saida",
-            "=",
-            "\"2hours\""
-          ]
-        },
-        {
-          "type": {
             "value": "NumberVariable"
           },
           "parameters": [
             "p_hex",
             "=",
             "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"parte2=2019\""
           ]
         }
       ],
@@ -2673,7 +2908,7 @@
           "parameters": [
             "dossieTexto",
             "+",
-            "\"- foto_mesa.png (hex): 2hours\" + NewLine()"
+            "\"- foto_mesa.png (hex): parte2=2019\" + NewLine()"
           ]
         },
         {
@@ -2707,6 +2942,46 @@
             "Text",
             "=",
             "\"SALVO NO DOSSIÊ\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTitulo",
+            "=",
+            "\"Hexadecimal (base 16)\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTexto",
+            "=",
+            "\"Hexadecimal é só outra forma de escrever números e bytes. Ex.: 0x32 = 50 = o caractere 2. Também não protege nada.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- Hexadecimal (base 16)\" + NewLine()"
           ]
         }
       ]
@@ -2746,22 +3021,22 @@
         },
         {
           "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "saida",
-            "=",
-            "\"OPEN\""
-          ]
-        },
-        {
-          "type": {
             "value": "NumberVariable"
           },
           "parameters": [
             "p_xor",
             "=",
             "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"OPEN\""
           ]
         }
       ],
@@ -2807,6 +3082,46 @@
             "Text",
             "=",
             "\"SALVO NO DOSSIÊ\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTitulo",
+            "=",
+            "\"XOR e chave simétrica\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTexto",
+            "=",
+            "\"XOR dá 1 quando os bits são diferentes. (A XOR K) XOR K = A: a mesma chave cifra e decifra. É a base das cifras de fluxo.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- XOR e chave simétrica\" + NewLine()"
           ]
         }
       ]
@@ -2883,67 +3198,6 @@
             "assets/audio/clique.wav",
             "",
             "",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "modo",
-            "!=",
-            "\"cesar\""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "forca",
-            "=",
-            "0"
-          ]
-        },
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "BtnForca"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "modo",
-            "=",
-            "\"cesar\""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Show"
-          },
-          "parameters": [
-            "BtnForca",
             ""
           ]
         }
@@ -3053,6 +3307,1965 @@
             "",
             "",
             ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnForca",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "BtnForca",
+            "Text",
+            "=",
+            "\"[ TESTAR OS 25 DESLOCAMENTOS ]\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"xor\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnForca",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "BtnForca",
+            "Text",
+            "=",
+            "\"[ TESTAR AS 26 LETRAS ]\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "!=",
+            "\"cesar\""
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "!=",
+            "\"xor\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnForca"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "forca",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"nenhum\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtConceito",
+            "Text",
+            "=",
+            "\"Escolha o método de decifragem acima. Cada um serve para um tipo de texto. Na dúvida, abra o [ MANUAL ].\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtConceito",
+            "Text",
+            "=",
+            "\"CÉSAR: cifra de substituição. Cada letra anda k posições: c = (m + k) mod 26. Só há 25 chaves, então dá para quebrar testando todas (força bruta).\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"base64\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtConceito",
+            "Text",
+            "=",
+            "\"BASE64 NÃO É CRIPTOGRAFIA: é uma codificação (bytes viram 64 símbolos). Não tem chave, então qualquer pessoa desfaz.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"hex\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtConceito",
+            "Text",
+            "=",
+            "\"HEXADECIMAL (base 16): outra forma de escrever bytes. Ex.: 0x32 = 50 = o caractere 2. Também não protege nada.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"xor\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtConceito",
+            "Text",
+            "=",
+            "\"XOR: compara bit a bit (1 se forem diferentes). (A XOR K) XOR K = A: a mesma chave cifra e decifra. É a base das cifras de fluxo.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "StrFind(VariableString(saida), \"[ERRO\")",
+            ">=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtStatus",
+            "Text",
+            "=",
+            "\"Esse método não serve para este texto. Compare com o MANUAL ou peça uma dica.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"nenhum\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: olhe o texto. É uma frase embaralhada? São pares de dígitos? Letras e números sem espaços? Cada método serve para um tipo. O MANUAL mostra como reconhecer.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"nenhum\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: compare a forma do texto com os exemplos no MANUAL antes de escolher uma ferramenta.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"nenhum\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: escolha uma aba e observe como cada ferramenta transforma a entrada.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"hex\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: pares de dígitos com 0-9 e A-F são HEXADECIMAL. Cada par é o código de 1 caractere.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"hex\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: olhe o PASSO A PASSO à direita: par -> número -> letra.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"hex\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: leia as letras na ordem. Depois salve no Dossiê e pense no que vem depois do sinal =.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"base64\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: texto longo, sem espaços, misturando maiúsculas, minúsculas e números: pode ser BASE64, uma codificação.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"base64\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: Base64 não tem chave. Não é segredo, é só outra forma de escrever.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"base64\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: o resultado tem um rótulo e um valor depois do =. Salve no Dossiê.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: frase com espaços, só letras e sem sentido: as letras foram trocadas por outras. Pode ser a CIFRA DE CÉSAR.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: César anda K letras no alfabeto. Use a RODA ou [ TESTAR OS 25 DESLOCAMENTOS ] e procure a linha que vira português.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: a linha que faz sentido tem um número: é a CHAVE. Ajuste o deslocamento com [ + ] até o resultado aparecer.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"xor\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: o XOR precisa de uma CHAVE. Sem ela os bytes não viram palavra. Olhe a TABELA DE BITS para entender a operação.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"xor\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: quando a chave certa é digitada, o resultado vira uma palavra legível.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"xor\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"Moura: a chave do cofre está escondida numa foto (ponte.png, nas Evidências). Traga as 4 primeiras letras.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            ">=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnMentor"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "BtnSalvar"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO 1/4 - Moura: isto é um TEXTO CIFRADO: embaralhado de propósito. Decifrar é desfazer o embaralhamento. Quem cifra usa uma CHAVE (um segredo). Escolha a aba CESAR.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"cesar\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO 2/4 - Moura: a cifra de César troca cada letra pela que está K casas à frente no alfabeto. Esse K é a CHAVE. Veja a RODA: com K=1, a letra C de cima vira B embaixo. Ajuste o deslocamento para 1 e leia o resultado.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"BEM VINDO\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoEntrada",
+            "Text",
+            "=",
+            "\"WIKVIHS JSVIRWI\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "desl",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO 3/4 - Moura: funcionou! Agora sem a chave: este texto usou outro K, que você não conhece. Só há 25 possibilidades. Clique em [ TESTAR OS 25 DESLOCAMENTOS ], ache a linha que vira português e ajuste o deslocamento. Isso se chama FORÇA BRUTA.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"SEGREDO FORENSE\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "4"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treinoOk",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "4"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO 4/4 - Moura: missão cumprida! Você aprendeu: texto cifrado, chave, deslocamento e força bruta. Agora aplique isso nas evidências.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnVoltaT",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnVoltaT",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treino",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Desktop\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO XOR 1/4 - Moura: computadores guardam letras como bits (0 e 1). O XOR compara dois bits: dá 1 se forem DIFERENTES e 0 se forem iguais. Escolha a aba XOR e leia a tabela de bits.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "modo",
+            "=",
+            "\"xor\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO XOR 2/4 - Moura: a chave desta mensagem é a letra K. Digite K no campo CHAVE. A tabela mostra, byte a byte, como a letra e a chave se combinam. Leia o resultado.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"LUA\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoEntrada",
+            "Text",
+            "=",
+            "\"02 1D 00 06 13 1D\""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoChave",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "3"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO XOR 3/4 - Moura: olhe a última coluna: (A XOR K) XOR K volta ao byte original. Por isso a MESMA chave cifra e decifra. Agora a chave é uma letra que você não sabe. Clique em [ TESTAR AS 26 LETRAS ], ache a que dá português e digite essa letra no campo CHAVE.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "saida",
+            "=",
+            "\"PORTAO\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "4"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treinoOk",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "4"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"TREINO XOR 4/4 - Moura: com UMA letra são só 26 tentativas. Com 4 letras seriam 456.976; com 8, mais de 208 bilhões. Quanto maior a chave, mais seguro. No caso real, você terá de descobrir a chave em outro lugar.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "BtnVoltaT",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnVoltaT",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "treino",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Desktop\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "forca",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::CompareNumbers"
+          },
+          "parameters": [
+            "GlobalVariable(treino)",
+            "=",
+            "2"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "etapaT",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "forca",
+            "=",
+            "0"
           ]
         }
       ]

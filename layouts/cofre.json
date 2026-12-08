@@ -1620,6 +1620,18 @@
             "0",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"PopupAprende\"",
+            "0",
+            "0",
+            ""
+          ]
         }
       ]
     },
@@ -1629,6 +1641,13 @@
         "includeConfig": 0
       },
       "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Popup"
     },
     {
       "type": "BuiltinCommonInstructions::Comment",
@@ -2046,6 +2065,46 @@
             "Text",
             "=",
             "\"Cofre aberto. Selecione um arquivo.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTitulo",
+            "=",
+            "\"Checksum / hash\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "popupTexto",
+            "=",
+            "\"Um hash transforma qualquer entrada numa impressão digital curta: mesma entrada, mesma saída; fácil de calcular, muito difícil de reverter. O nosso é de brinquedo; na vida real se usa SHA-256.\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- Checksum / hash\" + NewLine()"
           ]
         }
       ]

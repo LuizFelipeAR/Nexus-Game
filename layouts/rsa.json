@@ -547,9 +547,9 @@
       "name": "TxtLicaoTit",
       "persistentUuid": "39f130ea-69eb-495c-a54f-70c21c42b008",
       "width": 640,
-      "x": 320,
+      "x": 420,
       "y": 230,
-      "zOrder": 20,
+      "zOrder": 101,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -563,9 +563,9 @@
       "name": "TxtLicao",
       "persistentUuid": "31a34914-ab01-486d-a7eb-530791a7de74",
       "width": 640,
-      "x": 320,
+      "x": 420,
       "y": 280,
-      "zOrder": 20,
+      "zOrder": 101,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -579,9 +579,9 @@
       "name": "BtnFecharLicao",
       "persistentUuid": "9943999b-519e-4263-9cce-b2e269c8f1da",
       "width": 280,
-      "x": 500,
+      "x": 600,
       "y": 500,
-      "zOrder": 20,
+      "zOrder": 101,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -659,9 +659,9 @@
       "name": "JanLicao",
       "persistentUuid": "26463952-c057-4805-86e2-deb20ebec186",
       "width": 720,
-      "x": 280,
+      "x": 390,
       "y": 195,
-      "zOrder": 15,
+      "zOrder": 100,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -2251,10 +2251,10 @@
           "conditions": [
             {
               "type": {
-                "value": "GlobalVariable"
+                "value": "BuiltinCommonInstructions::CompareNumbers"
               },
               "parameters": [
-                "treino",
+                "GlobalVariable(treino)",
                 "=",
                 "3"
               ]
@@ -2340,10 +2340,10 @@
           "conditions": [
             {
               "type": {
-                "value": "GlobalVariable"
+                "value": "BuiltinCommonInstructions::CompareNumbers"
               },
               "parameters": [
-                "treino",
+                "GlobalVariable(treino)",
                 "!=",
                 "3"
               ]
@@ -2757,10 +2757,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "!=",
             "3"
           ]
@@ -2838,10 +2838,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "=",
             "3"
           ]
@@ -3113,6 +3113,27 @@
             "=",
             "\"RSA publica n = p × q e e. A chave privada d depende de φ(n) = (p−1)(q−1). Com números pequenos, fatorar n é viável; em chaves reais grandes, esse cálculo fica impraticável com os recursos atuais.\""
           ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- RSA: chaves pública e privada\" + NewLine()"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtRsaMsg",
+            "Text",
+            "=",
+            "\"Primeiro bloco decifrado. Continue com a mensagem.\""
+          ]
         }
       ],
       "events": []
@@ -3132,10 +3153,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "!=",
             "3"
           ]
@@ -3188,10 +3209,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "=",
             "3"
           ]
@@ -3404,10 +3425,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "!=",
             "3"
           ]
@@ -3548,7 +3569,7 @@
             "TxtContagem",
             "Text",
             "=",
-            "\"TEMPO: \" + ToString(60 - Floor(TimerElapsedTime(\"t60\")))"
+            "\"TEMPO: \" + ToString(60 - floor(TimerElapsedTime(\"t60\")))"
           ]
         },
         {
@@ -3590,10 +3611,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "logOk",
+            "GlobalVariable(logOk)",
             "=",
             "0"
           ]
@@ -3845,6 +3866,16 @@
             "BtnFecharLicao",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "licoes",
+            "+",
+            "\"- Chave repetida (não é OTP)\" + NewLine()"
+          ]
         }
       ],
       "events": []
@@ -3936,10 +3967,10 @@
       "conditions": [
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "logOk",
+            "GlobalVariable(logOk)",
             "=",
             "1"
           ]
@@ -4055,10 +4086,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "=",
             "3"
           ]
@@ -4094,10 +4125,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "!=",
             "3"
           ]
@@ -4133,10 +4164,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "=",
             "3"
           ]
@@ -4172,10 +4203,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "!=",
             "3"
           ]
@@ -4211,10 +4242,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "=",
             "3"
           ]
@@ -4250,10 +4281,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "treino",
+            "GlobalVariable(treino)",
             "!=",
             "3"
           ]
@@ -4269,6 +4300,55 @@
             "Text",
             "=",
             "\"Moura: depois do RSA, o texto continua cifrado por uma chave numérica repetida. Releia a nota do operador: há uma data.\""
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "d",
+            ">",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "b1Ok",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtRsaMsg",
+            "Text",
+            "=",
+            "\"Chave privada calculada. Agora decifre o primeiro bloco.\""
           ]
         }
       ],

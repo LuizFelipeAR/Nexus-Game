@@ -79,7 +79,7 @@
       "width": 0,
       "x": 136,
       "y": 100,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -95,7 +95,7 @@
       "width": 0,
       "x": 136,
       "y": 150,
-      "zOrder": 2,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -111,7 +111,7 @@
       "width": 0,
       "x": 136,
       "y": 200,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -127,7 +127,7 @@
       "width": 0,
       "x": 136,
       "y": 250,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -143,7 +143,7 @@
       "width": 0,
       "x": 136,
       "y": 300,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -159,7 +159,7 @@
       "width": 0,
       "x": 136,
       "y": 350,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -207,7 +207,7 @@
       "width": 0,
       "x": 512,
       "y": 140,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -689,7 +689,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "[ ENVIAR PARA O DECIFRADOR ]",
+      "string": "[ ANALISAR NO DECIFRADOR ]",
       "font": "",
       "textAlignment": "left",
       "characterSize": 24,
@@ -712,7 +712,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "[ ENVIAR PARA O DECIFRADOR ]",
+        "text": "[ ANALISAR NO DECIFRADOR ]",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -1372,10 +1372,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "p_data",
+            "GlobalVariable(p_data)",
             "=",
             "0"
           ]
@@ -1430,10 +1430,10 @@
         },
         {
           "type": {
-            "value": "GlobalVariable"
+            "value": "BuiltinCommonInstructions::CompareNumbers"
           },
           "parameters": [
-            "p_data",
+            "GlobalVariable(p_data)",
             "=",
             "0"
           ]

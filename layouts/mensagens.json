@@ -40,7 +40,7 @@
       "width": 360,
       "x": 112,
       "y": 64,
-      "zOrder": 1,
+      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -56,7 +56,7 @@
       "width": 776,
       "x": 488,
       "y": 64,
-      "zOrder": 2,
+      "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -72,7 +72,7 @@
       "width": 320,
       "x": 136,
       "y": 100,
-      "zOrder": 3,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -88,7 +88,7 @@
       "width": 320,
       "x": 136,
       "y": 170,
-      "zOrder": 4,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -104,7 +104,7 @@
       "width": 720,
       "x": 512,
       "y": 100,
-      "zOrder": 5,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -120,7 +120,7 @@
       "width": 0,
       "x": 512,
       "y": 640,
-      "zOrder": 6,
+      "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -665,7 +665,7 @@
             "TxtLeitor",
             "Text",
             "=",
-            "\"N-0: A chave é o nome do que nunca dorme.\" + NewLine() + NewLine() + \"operador_n7: Entendido. Vou esconder o resto na foto.\""
+            "\"N-0: Onde você escondeu a chave do cofre?\" + NewLine() + NewLine() + \"operador_n7: Na foto da ponte. O olho não vê, mas os pixels contam. Só as 4 primeiras letras do nome importam.\" + NewLine() + NewLine() + \"N-0: E a segunda chave, a do arquivo final?\" + NewLine() + NewLine() + \"operador_n7: A data em que tudo começou. Oito dígitos: dia, mês e ano.\""
           ]
         }
       ]
