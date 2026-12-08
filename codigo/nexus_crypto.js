@@ -82,7 +82,7 @@ gdjs.nexus = {
     return "";
   },
 
-  // ---- Fase 3: RSA + one-time pad ----
+  // ---- Fase 3: RSA + cifra didatica de chave repetida (nao e one-time pad) ----
   modPow: function (b, e, m) {
     var r = 1; b = b % m;
     while (e > 0) { if (e & 1) r = (r * b) % m; b = (b * b) % m; e = e >> 1; }
@@ -98,7 +98,7 @@ gdjs.nexus = {
     return -1;
   },
 
-  // Etapa 1: RSA. Devolve o texto "embaralhado" pelo one-time pad
+  // Etapa 1: RSA. Devolve o texto cifrado pela etapa de chave numerica repetida.
   rsaDecifrar: function (d) {
     var out = "";
     for (var i = 0; i < this.LOG_ENC.length; i++)
@@ -106,7 +106,7 @@ gdjs.nexus = {
     return out;
   },
 
-  // Etapa 2: one-time pad (chave numerica, ex.: 14032019)
+  // Etapa 2: cifra didatica que repete digitos numericos; um OTP verdadeiro nao reutiliza a chave.
   otp: function (texto, chave) {
     var k = this.limpa(chave).replace(/[^0-9]/g, "");
     if (k.length === 0) return texto;
@@ -116,3 +116,5 @@ gdjs.nexus = {
     return out;
   }
 };
+
+
