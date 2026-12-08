@@ -21,10 +21,11 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.546875,
+    "zoomFactor": 0.44819780454103597,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor"
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
   },
   "objectsGroups": [],
   "variables": [
@@ -1764,6 +1765,27 @@
             "=",
             "\"cesar\""
           ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtMentor",
+            "Text",
+            "=",
+            "\"\""
+          ]
         }
       ]
     },
@@ -1801,6 +1823,26 @@
             "=",
             "\"base64\""
           ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
+          ]
         }
       ]
     },
@@ -1837,6 +1879,26 @@
             "modo",
             "=",
             "\"hex\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
           ]
         }
       ]
@@ -1884,6 +1946,26 @@
             "modo",
             "=",
             "\"xor\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "=",
+            "0"
           ]
         }
       ]
@@ -2872,22 +2954,104 @@
       "conditions": [
         {
           "type": {
-            "value": "StringVariable"
+            "value": "IsCursorOnObject"
           },
           "parameters": [
-            "modo",
-            "=",
-            "\"cesar\""
+            "BtnManual",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
           ]
         }
       ],
       "actions": [
         {
           "type": {
-            "value": "Show"
+            "value": "Scene"
           },
           "parameters": [
-            "BtnForca",
+            "",
+            "\"Manual\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnMentor",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "<",
+            "3"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "treino",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "nivel",
+            "+",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
             ""
           ]
         }
