@@ -646,7 +646,7 @@
                 "BtnTreino",
                 "Text",
                 "=",
-                "\"[ MISSÃO 3.0: RSA EM MINIATURA ]\""
+                "\"[ MISSÃO 3: AULA DE DIFFIE-HELLMAN (ÍRIS) ]\""
               ]
             }
           ]
@@ -881,7 +881,7 @@
                 "txtobjetivo",
                 "Text",
                 "=",
-                "\"OBJETIVO:\" + NewLine() + \"1) Decifre ultimo_log.enc (EVIDÊNCIAS).\" + NewLine() + \"2) Cuidado com o TRACE.\""
+                "\"OBJETIVO:\" + NewLine() + \"1) Aprenda Diffie-Hellman com a ÍRIS no DECIFRADOR.\" + NewLine() + \"2) Leia o chat do N-0 em MENSAGENS.\" + NewLine() + \"3) Quebre a chave e decifre ultimo_log.enc (EVIDÊNCIAS).\""
               ]
             },
             {
@@ -989,6 +989,102 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "JanMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TxtMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtMoura",
+                "Text",
+                "=",
+                "\"ÍRIS: \\\"O cofre abriu e só falta ultimo_log.enc. A chave dele foi combinada em público, com a troca de chaves Diffie-Hellman. Missão 3: aprender potência mod p e logaritmo discreto para quebrá-la.\\\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                "Text",
+                "=",
+                "\"[ COMEÇAR MISSÃO 3 ]\""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "dhEtapa",
+                    ">=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "BtnOkMoura",
+                    "Text",
+                    "=",
+                    "\"[ CONTINUAR MISSÃO 3 ]\""
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1059,7 +1155,7 @@
               "parameters": [
                 "fase",
                 ">=",
-                "3"
+                "4"
               ]
             }
           ],
@@ -1159,6 +1255,43 @@
               "parameters": [
                 "",
                 "\"LabXor\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "labAlvo",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"LabDH\"",
                 ""
               ]
             }
@@ -1405,19 +1538,9 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "treino",
+            "labAlvo",
             "=",
-            "3"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "treinoOk",
-            "=",
-            "0"
+            "-1"
           ]
         },
         {
@@ -1426,7 +1549,7 @@
           },
           "parameters": [
             "",
-            "\"RSA\"",
+            "\"LabDH\"",
             ""
           ]
         }

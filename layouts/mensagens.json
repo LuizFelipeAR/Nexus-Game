@@ -666,7 +666,7 @@
             "TxtLeitor",
             "Text",
             "=",
-            "\"N-0: Onde você escondeu a chave do cofre?\" + NewLine() + NewLine() + \"operador_n7: Na foto da ponte. O olho não vê, mas os pixels contam. Só as 4 primeiras letras do nome importam.\" + NewLine() + NewLine() + \"N-0: E a segunda chave, a do arquivo final?\" + NewLine() + NewLine() + \"operador_n7: A data em que tudo começou. Oito dígitos: dia, mês e ano.\""
+            "\"N-0: Onde você escondeu a chave do cofre?\" + NewLine() + NewLine() + \"operador_n7: Na foto da ponte. O olho não vê, mas os pixels contam. Só as 4 primeiras letras do nome importam.\" + NewLine() + NewLine() + \"N-0: E a chave do arquivo final? Combinamos pelo protocolo de sempre. Público: p = 23, g = 5. Eu enviei A = 4.\" + NewLine() + NewLine() + \"operador_n7: Eu enviei B = 11. Ninguém calcula a chave sem os nossos segredos.\""
           ]
         }
       ]

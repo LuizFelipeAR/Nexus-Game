@@ -3741,11 +3741,21 @@
       "actions": [
         {
           "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "labAlvo",
+            "=",
+            "5"
+          ]
+        },
+        {
+          "type": {
             "value": "Scene"
           },
           "parameters": [
             "",
-            "\"RSA\"",
+            "\"LabDH\"",
             ""
           ]
         }
@@ -3794,7 +3804,7 @@
             "TxtVisorCofre",
             "Text",
             "=",
-            "\"ultimo_log.enc: criptografado com RSA. Abrindo o arquivo...\""
+            "\"ultimo_log.enc: a chave foi combinada por Diffie-Hellman. Abrindo o laboratório...\""
           ]
         },
         {

@@ -1,0 +1,2942 @@
+{
+  "b": 255,
+  "disableInputWhenNotFocused": true,
+  "mangledName": "LabDH",
+  "name": "LabDH",
+  "r": 247,
+  "renderer3DWorldScale": 100,
+  "standardSortMethod": true,
+  "stopSoundsOnStartup": true,
+  "title": "",
+  "v": 249,
+  "uiSettings": {
+    "grid": false,
+    "gridType": "rectangular",
+    "gridWidth": 32,
+    "gridHeight": 32,
+    "gridDepth": 32,
+    "gridOffsetX": 0,
+    "gridOffsetY": 0,
+    "gridOffsetZ": 0,
+    "gridColor": 10401023,
+    "gridAlpha": 0.8,
+    "snap": false,
+    "zoomFactor": 0.44819780454103597,
+    "windowMask": false,
+    "selectedLayer": "",
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
+  },
+  "objectsGroups": [],
+  "variables": [
+    {
+      "name": "etapa",
+      "persistentUuid": "d1224ea9-b5fc-419b-a244-04e26882ef97",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "nivel",
+      "persistentUuid": "ced38530-01f1-4935-bea4-9d8c69baf0eb",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "iniciado",
+      "persistentUuid": "e2dcf89c-7e8f-46f6-b6a3-235ddfd2a582",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "limpar",
+      "persistentUuid": "309a6557-9849-49a6-ac77-3a4c2a10d813",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "acao",
+      "persistentUuid": "107876be-c3bc-4e04-b60f-f3d00d150bc6",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "som",
+      "persistentUuid": "f99b3505-0766-4b91-8efd-3b5eb9913498",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "resposta",
+      "persistentUuid": "7edd9fce-598d-4b47-94ce-cc2dd17d2fd8",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "campoX",
+      "persistentUuid": "57a720d4-defe-4e6d-841f-c881a5fdd980",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "campoM1",
+      "persistentUuid": "861e6faf-0f44-47dd-9b24-38141044ca0d",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "campoM2",
+      "persistentUuid": "5d44f271-7346-4eab-a4a1-afeb5887d4df",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "feedback",
+      "persistentUuid": "09dc9ce1-d069-4a90-91da-5968da690370",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tIris",
+      "persistentUuid": "397957b5-9761-4207-8e0d-d9bb609b63a3",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tEtapa",
+      "persistentUuid": "d357d77f-aa51-4130-a076-d9365d13eb1b",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tDados",
+      "persistentUuid": "b382c936-e861-4b4a-bf04-0a09c097de17",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tTool1",
+      "persistentUuid": "f8b408dc-f1b5-4821-9fdb-1ce847f2919d",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tTool2",
+      "persistentUuid": "134e9ef1-5019-4039-a6f7-e1e4af12013f",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tRoda",
+      "persistentUuid": "aa0f4a36-307b-4448-9f2e-5554218813cb",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tDica",
+      "persistentUuid": "c9020503-8e9c-4228-aa17-7d3ec8ae0936",
+      "type": "string",
+      "value": ""
+    }
+  ],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 640,
+      "keepRatio": true,
+      "layer": "",
+      "name": "JanLab",
+      "persistentUuid": "b01aa72a-3e2f-4f13-87a8-c56dc1028a87",
+      "width": 1152,
+      "x": 112,
+      "y": 64,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtLabTitulo",
+      "persistentUuid": "e54bcc1f-f61c-421d-a92f-e17213a3ddb9",
+      "width": 0,
+      "x": 136,
+      "y": 78,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtEtapa",
+      "persistentUuid": "4f36bf7e-3a5b-43c5-8323-cca0249c4e28",
+      "width": 0,
+      "x": 1000,
+      "y": 86,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 180,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtIris",
+      "persistentUuid": "1e93b814-4e2c-47fc-9046-67ee153b68cf",
+      "width": 1110,
+      "x": 136,
+      "y": 124,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnAnterior",
+      "persistentUuid": "fadb698d-ad6b-4300-9ba5-3711ba6f8881",
+      "width": 0,
+      "x": 136,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnProximo",
+      "persistentUuid": "6f905b41-39a4-479f-8bca-b79b05b0f199",
+      "width": 0,
+      "x": 340,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnEvid",
+      "persistentUuid": "578a3109-5142-4ff3-8666-72512c90e52b",
+      "width": 0,
+      "x": 560,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnRever",
+      "persistentUuid": "b5774942-3c58-46e1-9c06-ca7851743968",
+      "width": 0,
+      "x": 880,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnDica",
+      "persistentUuid": "e5347253-9d10-4c48-8122-e1b282fd207a",
+      "width": 0,
+      "x": 1060,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnDicaAnt",
+      "persistentUuid": "19d21062-638f-407f-9bc6-be1e3c011b94",
+      "width": 0,
+      "x": 880,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnRevelar",
+      "persistentUuid": "75aceb14-d97e-4a93-9eec-639d55c2dbfd",
+      "width": 0,
+      "x": 560,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 60,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtDados",
+      "persistentUuid": "e867d90c-9cf2-4f23-bc0a-cab41f7d5d6e",
+      "width": 1100,
+      "x": 136,
+      "y": 352,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotX",
+      "persistentUuid": "934f5dd4-217e-4080-a650-96de61dec08c",
+      "width": 0,
+      "x": 136,
+      "y": 418,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 44,
+      "keepRatio": true,
+      "layer": "",
+      "name": "CampoX",
+      "persistentUuid": "38bdb297-c3b9-4f21-9a77-feef25afbada",
+      "width": 100,
+      "x": 360,
+      "y": 410,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 50,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtTool1",
+      "persistentUuid": "e4b00ec9-21e1-4ef9-95c4-a59b21d18681",
+      "width": 760,
+      "x": 490,
+      "y": 410,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotM",
+      "persistentUuid": "89728f05-fedf-438c-b267-a557c2f37cf4",
+      "width": 0,
+      "x": 136,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 44,
+      "keepRatio": true,
+      "layer": "",
+      "name": "CampoM1",
+      "persistentUuid": "6d9d6c39-427c-4a10-8813-a3a705fb5fe5",
+      "width": 100,
+      "x": 360,
+      "y": 476,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtVezes",
+      "persistentUuid": "3f5b25b3-4a22-4d12-8a70-fa55c4b56377",
+      "width": 0,
+      "x": 470,
+      "y": 482,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 44,
+      "keepRatio": true,
+      "layer": "",
+      "name": "CampoM2",
+      "persistentUuid": "9e5d386f-33eb-47f8-9d46-487d205b7f69",
+      "width": 100,
+      "x": 500,
+      "y": 476,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 50,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtTool2",
+      "persistentUuid": "eece8e04-d1eb-4fd1-82d4-61f6bf930aab",
+      "width": 630,
+      "x": 620,
+      "y": 476,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 90,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRoda",
+      "persistentUuid": "c274d2c9-1f1b-4e45-89ad-5dd0ffd32adb",
+      "width": 1000,
+      "x": 136,
+      "y": 418,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotResp",
+      "persistentUuid": "02ff6589-62d7-440c-875a-0fafe69efdf3",
+      "width": 0,
+      "x": 136,
+      "y": 536,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 44,
+      "keepRatio": true,
+      "layer": "",
+      "name": "CampoResposta",
+      "persistentUuid": "23f7ca5f-4ead-4d72-8e9f-84cdda3379e2",
+      "width": 460,
+      "x": 136,
+      "y": 560,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnConferir",
+      "persistentUuid": "c560242d-06c2-4005-a873-b3caf8b133e7",
+      "width": 0,
+      "x": 620,
+      "y": 566,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 80,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtFeedback",
+      "persistentUuid": "190c1bf4-92a9-4fb9-861a-cf6d39888ec2",
+      "width": 700,
+      "x": 136,
+      "y": 614,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 150,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtDicaIris",
+      "persistentUuid": "8065ca5e-4eb2-4c25-81ee-3af5933fdb2d",
+      "width": 390,
+      "x": 860,
+      "y": 536,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
+  "objects": [
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "JanLab",
+      "persistentUuid": "48dcdfa1-bab3-4403-beab-ce56b4fb5b77",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtLabTitulo",
+      "persistentUuid": "e03b2af3-2214-4906-8bb1-0ed2219fb5d2",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "DECIFRADOR  |  LABORATÓRIO DIFFIE-HELLMAN",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 26,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "DECIFRADOR  |  LABORATÓRIO DIFFIE-HELLMAN",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 26,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtEtapa",
+      "persistentUuid": "d1ba74fb-46f5-4083-a93d-9277b034aa7d",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtIris",
+      "persistentUuid": "6dc544fa-0297-4bfb-83c0-44e800e0d75a",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnAnterior",
+      "persistentUuid": "b3344241-392f-447c-8110-fe1a92230059",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ < ANTERIOR ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ < ANTERIOR ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnProximo",
+      "persistentUuid": "82400a8d-b27a-4813-9838-768dde7d713f",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ PRÓXIMO > ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ PRÓXIMO > ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnEvid",
+      "persistentUuid": "6770b7c8-2723-439c-8df6-303787a1941e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ IR PARA EVIDÊNCIAS ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ IR PARA EVIDÊNCIAS ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnRever",
+      "persistentUuid": "89f29b84-1a41-4fb2-b6fc-fbe9d5bee2f6",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ REVER AULA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ REVER AULA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnDica",
+      "persistentUuid": "fca370ad-f511-462a-b6e7-e59867fdcbdf",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnDicaAnt",
+      "persistentUuid": "3b0f133c-c602-4f1f-9bd5-98d93645379c",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ < DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ < DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnRevelar",
+      "persistentUuid": "4c709e41-0ed3-44e5-a1ee-104557e96f7e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ LER O LOG COMPLETO ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ LER O LOG COMPLETO ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtDados",
+      "persistentUuid": "b8f28495-c466-4aa7-8eb1-ab877d0d9512",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotX",
+      "persistentUuid": "b720b862-fc29-459a-a9f6-a44d29daab1a",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "TESTAR EXPOENTE  x =",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 17,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "TESTAR EXPOENTE  x =",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 17,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoX",
+      "persistentUuid": "90d55694-f604-42da-8b23-f8a89d0498fc",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "x",
+        "fontResourceName": "",
+        "fontSize": 22,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": "3"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtTool1",
+      "persistentUuid": "bb62c719-733b-4b73-967d-10eea4b023b2",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 15,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 15,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotM",
+      "persistentUuid": "34c55eb4-984b-4cff-8562-1037889305c4",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "MULTIPLICAR mod p:",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 17,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "MULTIPLICAR mod p:",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 17,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoM1",
+      "persistentUuid": "56033264-1593-49f5-aae0-3e751e393024",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "x",
+        "fontResourceName": "",
+        "fontSize": 22,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": "4"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtVezes",
+      "persistentUuid": "5b025d81-e98f-42b1-9ba0-8d1e26911639",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "×",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "×",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoM2",
+      "persistentUuid": "7bedbfbb-6ce1-4d34-bef0-774c5ac806ab",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "y",
+        "fontResourceName": "",
+        "fontSize": 22,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": "4"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtTool2",
+      "persistentUuid": "a1295080-449a-4db4-97c0-c1a07fc53319",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 15,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 15,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRoda",
+      "persistentUuid": "d34d5ba9-b054-4b11-b334-87fc2e364e3a",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotResp",
+      "persistentUuid": "53dfd05f-d076-4216-b673-1c62e640e297",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "SUA RESPOSTA (letra):",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "SUA RESPOSTA (letra):",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoResposta",
+      "persistentUuid": "1dc46b1f-779c-4687-bead-5c929eddd801",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "resposta",
+        "fontResourceName": "",
+        "fontSize": 22,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": "30"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnConferir",
+      "persistentUuid": "155530a0-6477-41ee-b7ce-fa0903c9a9e8",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ CONFERIR ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 24,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ CONFERIR ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 24,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtFeedback",
+      "persistentUuid": "ceba6cd5-de5b-484c-a916-de59465bfc4e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtDicaIris",
+      "persistentUuid": "212bf425-e4fd-4de9-87d3-63236173e963",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 17,
+      "color": {
+        "r": 255,
+        "g": 210,
+        "b": 80
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 17,
+        "lineHeight": 0,
+        "color": "255;210;80"
+      }
+    }
+  ],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "JanLab"
+      },
+      {
+        "objectName": "TxtLabTitulo"
+      },
+      {
+        "objectName": "TxtEtapa"
+      },
+      {
+        "objectName": "TxtIris"
+      },
+      {
+        "objectName": "BtnAnterior"
+      },
+      {
+        "objectName": "BtnProximo"
+      },
+      {
+        "objectName": "BtnEvid"
+      },
+      {
+        "objectName": "BtnRever"
+      },
+      {
+        "objectName": "BtnDica"
+      },
+      {
+        "objectName": "BtnDicaAnt"
+      },
+      {
+        "objectName": "BtnRevelar"
+      },
+      {
+        "objectName": "TxtDados"
+      },
+      {
+        "objectName": "TxtRotX"
+      },
+      {
+        "objectName": "CampoX"
+      },
+      {
+        "objectName": "TxtTool1"
+      },
+      {
+        "objectName": "TxtRotM"
+      },
+      {
+        "objectName": "CampoM1"
+      },
+      {
+        "objectName": "TxtVezes"
+      },
+      {
+        "objectName": "CampoM2"
+      },
+      {
+        "objectName": "TxtTool2"
+      },
+      {
+        "objectName": "TxtRoda"
+      },
+      {
+        "objectName": "TxtRotResp"
+      },
+      {
+        "objectName": "CampoResposta"
+      },
+      {
+        "objectName": "BtnConferir"
+      },
+      {
+        "objectName": "TxtFeedback"
+      },
+      {
+        "objectName": "TxtDicaIris"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "LABORATÓRIO DIFFIE-HELLMAN (Fase 3 nova): aula -> teste das ferramentas -> 2 práticas -> ultimo_log.enc (achar a, calcular K, César com K). Lógica no JavaScript abaixo.",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"BarraNexus\"",
+            "0",
+            "0",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"PopupAprende\"",
+            "0",
+            "0",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "iniciado",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Popup"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "resposta",
+            "=",
+            "CampoResposta.Text()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "campoX",
+            "=",
+            "CampoX.Text()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "campoM1",
+            "=",
+            "CampoM1.Text()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "campoM2",
+            "=",
+            "CampoM2.Text()"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "Cliques: cada botão só avisa a ação; o JavaScript decide o que fazer",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnProximo",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnProximo"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"prox\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnAnterior",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnAnterior"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"ant\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnConferir",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnConferir"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"conferir\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnDica",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnDica"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"dica\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnDicaAnt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnDicaAnt"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"dicaAnt\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnRever",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnRever"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"rever\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnEvid",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnEvid"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Evidencias\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnRevelar",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnRevelar"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Revelacao\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "KeyFromTextJustPressed"
+          },
+          "parameters": [
+            "",
+            "\"Return\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "CampoResposta"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"conferir\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::JsCode",
+      "inlineCode": [
+        "const v = runtimeScene.getVariables();",
+        "const gv = runtimeScene.getGame().getVariables();",
+        "const S = (n) => v.get(n).getAsString();",
+        "const N = (n) => v.get(n).getAsNumber();",
+        "const GN = (n) => gv.get(n).getAsNumber();",
+        "const A26 = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\";",
+        "const mod = (a, m) => ((a % m) + m) % m;",
+        "const powmod = (b, e, m) => { let r = 1; for (let i = 0; i < e; i++) r = (r * b) % m; return r; };",
+        "const num = (s) => { const t = String(s).replace(/[^0-9]/g, \"\"); return t.length ? parseInt(t, 10) : NaN; };",
+        "const vis = (nome, on) => runtimeScene.getObjects(nome).forEach((o) => o.hide(!on));",
+        "const irPara = (e) => { v.get(\"etapa\").setNumber(e); v.get(\"nivel\").setNumber(0); v.get(\"limpar\").setNumber(1); };",
+        "const avanca = (e) => { if (GN(\"dhEtapa\") < e) gv.get(\"dhEtapa\").setNumber(e); };",
+        "",
+        "// Dados de cada etapa: p, g, A, B publicos",
+        "const TREINO = { p: 11, g: 2, A: 8, B: 5 };   // a = 3, b = 4, K = 4",
+        "const REAL = { p: 23, g: 5, A: 4, B: 11 };    // a = 4, b = 9, K = 13",
+        "const CLARO = \"VOCE E O CRIADOR\";",
+        "const LOG = \"LOG FINAL - OPERADOR N-7 // SE VOCE ESTA LENDO ISTO, O APAGAMENTO FUNCIONOU. VOCE SE CHAMA ALEX REIS. VOCE NAO E ANALISTA FORENSE. VOCE E O CRIADOR DA NEXUS. VOCE APAGOU A PROPRIA MEMORIA PARA PARAR O QUE CONSTRUIU. ESTA INVESTIGACAO FOI PREPARADA POR VOCE MESMO.\";",
+        "const cesar = (t, k) => t.replace(/[A-Z]/g, (ch) => A26[mod(A26.indexOf(ch) + k, 26)]);",
+        "const dados = (e) => (e >= 7 && e <= 10 ? REAL : TREINO);",
+        "",
+        "// ---------- inicio ----------",
+        "if (N(\"iniciado\") === 0) {",
+        "  v.get(\"iniciado\").setNumber(1);",
+        "  if (GN(\"dhEtapa\") < 1) gv.get(\"dhEtapa\").setNumber(1);",
+        "  const alvo = GN(\"labAlvo\");",
+        "  const treinoOk = GN(\"dhEtapa\") >= 7;",
+        "  const passoLog = GN(\"logEtapa\");",
+        "  let e;",
+        "  if (alvo === -1) e = 1;",
+        "  else if (alvo === 5 && !treinoOk) { e = GN(\"dhEtapa\"); v.get(\"feedback\").setString(\"ÍRIS: antes de atacar o log, termine a aula e as práticas.\"); }",
+        "  else if (treinoOk) e = alvo === 5 || passoLog > 0 ? 6 + Math.max(1, passoLog) : 11;",
+        "  else e = GN(\"dhEtapa\");",
+        "  gv.get(\"labAlvo\").setNumber(0);",
+        "  irPara(e);",
+        "}",
+        "",
+        "let etapa = N(\"etapa\");",
+        "const acao = S(\"acao\");",
+        "v.get(\"acao\").setString(\"\");",
+        "let temDesafio = [5, 6, 7, 8, 9].includes(etapa);",
+        "",
+        "if (acao === \"prox\" && etapa >= 1 && etapa <= 4) {",
+        "  let e = etapa + 1;",
+        "  if (etapa === 4 && GN(\"dhEtapa\") >= 7) e = 11;",
+        "  avanca(Math.min(e, 5)); irPara(e); v.get(\"feedback\").setString(\"\"); v.get(\"som\").setString(\"clique\");",
+        "}",
+        "if (acao === \"ant\" && etapa >= 2 && etapa <= 4) { irPara(etapa - 1); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"rever\" && (etapa === 11 || etapa === 10)) { irPara(1); v.get(\"feedback\").setString(\"\"); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"dica\" && temDesafio && N(\"nivel\") < 3) { v.get(\"nivel\").setNumber(N(\"nivel\") + 1); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"dicaAnt\" && N(\"nivel\") > 1) { v.get(\"nivel\").setNumber(N(\"nivel\") - 1); v.get(\"som\").setString(\"clique\"); }",
+        "",
+        "// ---------- conferir ----------",
+        "if (acao === \"conferir\" && temDesafio) {",
+        "  const d = dados(etapa);",
+        "  const desafio = etapa >= 7;",
+        "  const resp = S(\"resposta\");",
+        "  let certo = false, vazio = false, msgErro = \"\";",
+        "  if (etapa === 5 || etapa === 7) {",
+        "    const a = num(resp); vazio = isNaN(a);",
+        "    const alvo = etapa === 5 ? 3 : 4;",
+        "    certo = a === alvo;",
+        "    if (!vazio && !certo) msgErro = d.g + \"^\" + a + \" mod \" + d.p + \" = \" + powmod(d.g, a, d.p) + \", e não \" + d.A + \". Teste outro expoente.\";",
+        "  } else if (etapa === 6 || etapa === 8) {",
+        "    const k = num(resp); vazio = isNaN(k);",
+        "    const alvo = etapa === 6 ? 4 : 13;",
+        "    certo = k === alvo;",
+        "    if (!vazio && !certo) msgErro = \"Ainda não. K = B^a mod p: multiplique B por ele mesmo a vezes, tirando o mod \" + d.p + \" a cada passo.\";",
+        "  } else if (etapa === 9) {",
+        "    const r = String(resp).toUpperCase().normalize(\"NFD\").replace(/[̀-ͯ]/g, \"\").replace(/[^A-Z]/g, \"\");",
+        "    const c = CLARO.replace(/ /g, \"\");",
+        "    vazio = r.length === 0; certo = r === c;",
+        "    if (!vazio && !certo) { let ok = 0; for (let i = 0; i < Math.min(r.length, c.length); i++) if (r[i] === c[i]) ok++; msgErro = ok + \" de \" + c.length + \" letras certas. Use o disco com k = 13.\"; }",
+        "  }",
+        "  if (vazio) v.get(\"feedback\").setString(\"Escreva a resposta no campo RESPOSTA antes de conferir.\");",
+        "  else if (certo) {",
+        "    v.get(\"som\").setString(\"ok\");",
+        "    if (etapa === 5) { v.get(\"feedback\").setString(\"CORRETO! 2^3 = 8, então o segredo do N-0 era a = 3.\"); avanca(6); irPara(6); }",
+        "    else if (etapa === 6) {",
+        "      v.get(\"feedback\").setString(\"CORRETO! 5 × 5 = 25 mod 11 = 3; 3 × 5 = 15 mod 11 = 4. K = 4. Treino concluído!\");",
+        "      gv.get(\"popupTitulo\").setString(\"Diffie-Hellman\");",
+        "      gv.get(\"popupTexto\").setString(\"Os dois lados chegam à mesma chave K = g^(a·b) mod p sem nunca enviá-la. A segurança vem do LOGARITMO DISCRETO: achar a a partir de g^a mod p. Com p pequeno basta testar; com p de centenas de dígitos é impossível.\");",
+        "      gv.get(\"popupAtivo\").setNumber(1);",
+        "      gv.get(\"licoes\").setString(gv.get(\"licoes\").getAsString() + \"- Diffie-Hellman: potência mod p e logaritmo discreto\\n\");",
+        "      avanca(7); irPara(11);",
+        "    }",
+        "    else if (etapa === 7) { v.get(\"feedback\").setString(\"CORRETO! 5^4 mod 23 = 4: o segredo do N-0 é a = 4.\"); gv.get(\"logEtapa\").setNumber(2); irPara(8); }",
+        "    else if (etapa === 8) { v.get(\"feedback\").setString(\"CORRETO! 11² = 121 mod 23 = 6; 6² = 36 mod 23 = 13. A chave é K = 13.\"); gv.get(\"logEtapa\").setNumber(3); irPara(9); }",
+        "    else if (etapa === 9) {",
+        "      v.get(\"feedback\").setString(\"CORRETO! A ÍRIS aplicou K = 13 no resto do log.\");",
+        "      gv.get(\"logEtapa\").setNumber(4); gv.get(\"logOk\").setNumber(1); gv.get(\"logFinal\").setString(LOG);",
+        "      gv.get(\"dossieTexto\").setString(gv.get(\"dossieTexto\").getAsString() + \"- ultimo_log.enc (Diffie-Hellman p=23, a=4, K=13 + César): VOCE E O CRIADOR\\n\");",
+        "      irPara(10);",
+        "    }",
+        "  } else {",
+        "    v.get(\"som\").setString(\"erro\");",
+        "    if (desafio) { gv.get(\"trace\").setNumber(GN(\"trace\") + 5); msgErro += \" TRACE +5%.\"; }",
+        "    v.get(\"feedback\").setString(msgErro);",
+        "  }",
+        "}",
+        "etapa = N(\"etapa\");",
+        "temDesafio = [5, 6, 7, 8, 9].includes(etapa);",
+        "const d = dados(etapa);",
+        "",
+        "// ---------- ferramentas ----------",
+        "const x = num(S(\"campoX\"));",
+        "if (!isNaN(x) && x >= 1 && x <= d.p - 1) {",
+        "  const passos = []; let r = 1;",
+        "  for (let i = 1; i <= x; i++) { const ant = r; r = (r * d.g) % d.p; if (i > x - 3) passos.push(ant + \" × \" + d.g + \" = \" + (ant * d.g) + \" mod \" + d.p + \" = \" + r); }",
+        "  if (x > 3) passos.unshift(\"...\");",
+        "  v.get(\"tTool1\").setString(d.g + \"^\" + x + \" mod \" + d.p + \" = \" + r + \"\\n\" + passos.join(\"  ->  \"));",
+        "} else v.get(\"tTool1\").setString(\"Digite um expoente x de 1 a \" + (d.p - 1) + \". Cada passo multiplica por \" + d.g + \" e tira o mod \" + d.p + \".\");",
+        "const m1 = num(S(\"campoM1\")), m2 = num(S(\"campoM2\"));",
+        "if (!isNaN(m1) && !isNaN(m2)) {",
+        "  const pr = m1 * m2;",
+        "  v.get(\"tTool2\").setString(m1 + \" × \" + m2 + \" = \" + pr + \"\\n\" + pr + \" = \" + Math.floor(pr / d.p) + \" × \" + d.p + \" + \" + mod(pr, d.p) + \"   ->   resto \" + mod(pr, d.p));",
+        "} else v.get(\"tTool2\").setString(\"Digite dois números para ver x × y mod \" + d.p + \".\");",
+        "",
+        "// ---------- textos ----------",
+        "const T = {",
+        "  1: [\"AULA 1/4\", \"ÍRIS: Missão 3. O último log foi cifrado com uma chave que N-0 e o operador COMBINARAM falando em público. Como, se todo mundo podia ouvir?\\nCom a troca de chaves DIFFIE-HELLMAN. Os dois concordam em dois números públicos: um primo p e uma base g.\\nQualquer um pode ver p e g. O truque está no que cada um guarda em segredo.\"],",
+        "  2: [\"AULA 2/4\", \"ÍRIS: cada lado escolhe um SEGREDO e publica uma potência dele:\\n   N-0 guarda a e envia A = g^a mod p.      O operador guarda b e envia B = g^b mod p.\\nA chave é K = B^a mod p = A^b mod p, porque as duas contas viram g^(a·b) mod p.\\nExemplo com p = 11, g = 2, a = 3, b = 4:   A = 2^3 = 8   e   B = 2^4 = 16 mod 11 = 5.\\nChave: K = 5^3 mod 11 = 4   e também   K = 8^4 mod 11 = 4. Os dois chegam ao mesmo K.\"],",
+        "  3: [\"AULA 3/4\", \"ÍRIS: como calcular uma potência mod p sem números gigantes? Multiplique um passo de cada vez e tire o mod a cada passo.\\nExemplo: 5^3 mod 11   ->   5 × 5 = 25 mod 11 = 3   ->   3 × 5 = 15 mod 11 = 4.\\nAtaque: quem vê só A precisa achar a tal que g^a mod p = A. Isso é o LOGARITMO DISCRETO. Com p = 11 dá para testar todos os expoentes; com p de 600 dígitos, nenhum computador consegue.\"],",
+        "  4: [\"AULA 4/4\", \"ÍRIS: teste as duas ferramentas abaixo (aqui p = 11 e g = 2).\\nTESTAR EXPOENTE mostra g^x mod p, passo a passo. MULTIPLICAR mostra x × y e o resto da divisão por p.\\nQuando estiver pronto, clique em PRÓXIMO para praticar.\"],",
+        "  5: [\"PRÁTICA 1/2\", \"ÍRIS: você interceptou A = 8 (com p = 11 e g = 2). Descubra o segredo a do N-0: qual expoente faz 2^a mod 11 = 8?\\nUse TESTAR EXPOENTE e escreva a. Na prática, errar NÃO custa TRACE.\"],",
+        "  6: [\"PRÁTICA 2/2\", \"ÍRIS: agora você sabe a = 3 e interceptou B = 5. Calcule a chave K = 5^3 mod 11.\\nUse MULTIPLICAR: 5 × 5, tire o mod e multiplique o resultado por 5 de novo. Na prática, errar NÃO custa TRACE.\"],",
+        "  7: [\"LOG 1/3\", \"ÍRIS: o cabeçalho de ultimo_log.enc revela a troca de chaves. Primeiro passo: descubra o segredo a do N-0, o expoente que faz 5^a mod 23 = 4.\\nAgora vale TRACE: cada resposta errada soma +5%.\"],",
+        "  8: [\"LOG 2/3\", \"ÍRIS: com a = 4 e B = 11, calcule a chave K = 11^4 mod 23.\\nDica de ouro: 11^4 = 11^2 × 11^2. Use MULTIPLICAR e tire o mod a cada passo.\"],",
+        "  9: [\"LOG 3/3\", \"ÍRIS: a chave K virou o k de uma cifra de CÉSAR, a mesma da Fase 1. O disco abaixo já está em k = 13.\\nAche cada letra da LINHA CIFRADA na fileira CIFRADA, leia a letra de baixo e escreva a primeira linha do log.\"],",
+        "  10: [\"LOG ABERTO\", \"ÍRIS: log decifrado! Você quebrou a troca de chaves achando o segredo a (logaritmo discreto), calculou K e usou K no César.\\nClique em LER O LOG COMPLETO.\"],",
+        "  11: [\"PAINEL\", \"ÍRIS: treino de Diffie-Hellman concluído!\\nPRÓXIMO PASSO: leia o chat do N-0 em MENSAGENS e abra EVIDÊNCIAS > ultimo_log.enc.\"]",
+        "};",
+        "if (T[etapa]) { v.get(\"tEtapa\").setString(T[etapa][0]); v.get(\"tIris\").setString(T[etapa][1]); }",
+        "let dadosTxt = \"\";",
+        "if (etapa >= 4 && etapa <= 6) dadosTxt = \"PÚBLICO:   p = 11    g = 2\" + (etapa >= 5 ? \"    A = 8\" : \"\") + (etapa === 6 ? \"    B = 5      (segredo achado: a = 3)\" : \"\");",
+        "if (etapa >= 7 && etapa <= 9) dadosTxt = \"ultimo_log.enc  ->  PÚBLICO:   p = 23    g = 5    A = 4    B = 11\" + (etapa >= 8 ? \"      a = 4\" : \"\") + (etapa === 9 ? \"    K = 13\" : \"\");",
+        "if (etapa === 9) dadosTxt += \"\\nLINHA CIFRADA:   \" + cesar(CLARO, 13);",
+        "v.get(\"tDados\").setString(dadosTxt);",
+        "",
+        "// disco de César (etapa 9), fixo em k = 13",
+        "let l0 = \"Nº      \", l1 = \"CIFRADA \", l2 = \"CLARA   \";",
+        "for (let i = 0; i < 26; i++) { l0 += (i < 10 ? \"  \" : \" \") + i; l1 += \"  \" + A26[i]; l2 += \"  \" + A26[mod(i - 13, 26)]; }",
+        "v.get(\"tRoda\").setString(l0 + \"\\n\" + l1 + \"\\n\" + l2);",
+        "",
+        "const DICA = {",
+        "  5: [\"Comece por x = 1, 2, 3... na ferramenta TESTAR EXPOENTE.\", \"Procure o x em que o resultado é 8.\", \"2 × 2 × 2 = 8. Quantas vezes multiplicou?\"],",
+        "  6: [\"Primeiro: 5 × 5 = 25. Qual o resto de 25 por 11?\", \"25 mod 11 = 3. Agora multiplique 3 × 5.\", \"15 mod 11 = ? Esse resto é K.\"],",
+        "  7: [\"Teste x = 1, 2, 3, 4... em TESTAR EXPOENTE.\", \"Você procura o resultado 4.\", \"5^2 mod 23 = 2. Continue a partir daí.\"],",
+        "  8: [\"11^4 = 11^2 × 11^2. Calcule 11 × 11 mod 23.\", \"121 mod 23 = 6. Agora 6 × 6 mod 23.\", \"36 = 1 × 23 + 13. Qual é o resto?\"],",
+        "  9: [\"Ache I em CIFRADA: a letra de baixo é a primeira letra clara.\", \"A primeira palavra tem 4 letras.\", \"A frase tem 4 palavras e fala de quem criou a Nexus.\"]",
+        "};",
+        "const wrapD = (t, n) => { const out = []; let cur = \"\"; String(t).split(\" \").forEach((w) => { if (cur.length && (cur + \" \" + w).length > n) { out.push(cur); cur = w; } else cur = cur.length ? cur + \" \" + w : w; }); out.push(cur); return out.join(\"\\n\"); };",
+        "const nv = N(\"nivel\");",
+        "v.get(\"tDica\").setString(temDesafio && nv > 0 ? \"DICA \" + nv + \" de 3\\n\" + wrapD(DICA[etapa][nv - 1], 38) : \"\");",
+        "",
+        "// ---------- visibilidade ----------",
+        "const aula = etapa >= 1 && etapa <= 4;",
+        "const tool1 = etapa === 4 || etapa === 5 || etapa === 7;",
+        "const tool2 = etapa === 4 || etapa === 6 || etapa === 8;",
+        "vis(\"BtnAnterior\", etapa >= 2 && etapa <= 4);",
+        "vis(\"BtnProximo\", aula);",
+        "vis(\"BtnEvid\", etapa === 11);",
+        "vis(\"BtnRever\", etapa === 11 || etapa === 10);",
+        "vis(\"BtnRevelar\", etapa === 10);",
+        "vis(\"BtnDica\", temDesafio && nv < 3);",
+        "vis(\"BtnDicaAnt\", temDesafio && nv > 1);",
+        "runtimeScene.getObjects(\"BtnDica\").forEach((o) => o.setString(nv === 0 ? \"[ DICA ]\" : \"[ DICA > ]\"));",
+        "vis(\"TxtDicaIris\", temDesafio);",
+        "vis(\"TxtDados\", dadosTxt.length > 0);",
+        "[\"TxtRotX\", \"CampoX\", \"TxtTool1\"].forEach((n) => vis(n, tool1));",
+        "[\"TxtRotM\", \"CampoM1\", \"TxtVezes\", \"CampoM2\", \"TxtTool2\"].forEach((n) => vis(n, tool2));",
+        "vis(\"TxtRoda\", etapa === 9);",
+        "[\"TxtRotResp\", \"CampoResposta\", \"BtnConferir\"].forEach((n) => vis(n, temDesafio));",
+        "runtimeScene.getObjects(\"TxtRotResp\").forEach((o) => o.setString(etapa === 9 ? \"SUA RESPOSTA (texto claro):\" : etapa === 6 || etapa === 8 ? \"SUA RESPOSTA (K):\" : \"SUA RESPOSTA (a):\"));",
+        "",
+        "// ---------- quebra de linha ----------",
+        "const wrap = (t, n) => String(t).split(\"\\n\").map((l) => wrapD(l, n)).join(\"\\n\");",
+        "v.get(\"tIris\").setString(wrap(S(\"tIris\"), 88));",
+        "v.get(\"feedback\").setString(wrap(S(\"feedback\"), 70));",
+        ""
+      ],
+      "parameterObjects": "",
+      "useStrict": true,
+      "eventsSheetExpanded": false
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtIris",
+            "Text",
+            "=",
+            "VariableString(tIris)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtEtapa",
+            "Text",
+            "=",
+            "VariableString(tEtapa)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtDados",
+            "Text",
+            "=",
+            "VariableString(tDados)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtTool1",
+            "Text",
+            "=",
+            "VariableString(tTool1)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtTool2",
+            "Text",
+            "=",
+            "VariableString(tTool2)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtRoda",
+            "Text",
+            "=",
+            "VariableString(tRoda)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtFeedback",
+            "Text",
+            "=",
+            "VariableString(feedback)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtDicaIris",
+            "Text",
+            "=",
+            "VariableString(tDica)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "limpar",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoResposta",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoX",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoM1",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoM2",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "limpar",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"clique\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"ok\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"erro\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/erro.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "ambientLightColorB": 200,
+      "ambientLightColorG": 200,
+      "ambientLightColorR": 200,
+      "camera2DPlaneMaxDrawingDistance": 5000,
+      "camera3DFarPlaneDistance": 10000,
+      "camera3DFieldOfView": 45,
+      "camera3DNearPlaneDistance": 3,
+      "cameraType": "",
+      "followBaseLayerCamera": false,
+      "isLightingLayer": false,
+      "isLocked": false,
+      "name": "",
+      "renderingType": "",
+      "visibility": true,
+      "cameras": [
+        {
+          "defaultSize": true,
+          "defaultViewport": true,
+          "height": 0,
+          "viewportBottom": 1,
+          "viewportLeft": 0,
+          "viewportRight": 1,
+          "viewportTop": 0,
+          "width": 0
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "Scene3D::HemisphereLight",
+          "name": "3D Ambient Hemisphere Light",
+          "doubleParameters": {
+            "elevation": 40,
+            "intensity": 0.33,
+            "rotation": 300
+          },
+          "stringParameters": {
+            "groundColor": "127;127;127",
+            "skyColor": "255;255;255",
+            "top": "Z+"
+          },
+          "booleanParameters": {}
+        },
+        {
+          "effectType": "Scene3D::DirectionalLight",
+          "name": "3D Sun Light",
+          "doubleParameters": {
+            "distanceFromCamera": 1500,
+            "elevation": 40,
+            "frustumSize": 4000,
+            "intensity": 0.75,
+            "minimumShadowBias": 0,
+            "rotation": 300,
+            "shadowDistance": 2000,
+            "shadowNormalBias": 1
+          },
+          "stringParameters": {
+            "color": "255;255;255",
+            "shadowQuality": "medium",
+            "shadowRenderingMode": "fittedToCameraView",
+            "top": "Z+"
+          },
+          "booleanParameters": {
+            "isCastingShadow": true
+          }
+        }
+      ]
+    }
+  ],
+  "behaviorsSharedData": [
+    {
+      "name": "Animation",
+      "type": "AnimatableCapability::AnimatableBehavior"
+    },
+    {
+      "name": "Effect",
+      "type": "EffectCapability::EffectBehavior"
+    },
+    {
+      "name": "Flippable",
+      "type": "FlippableCapability::FlippableBehavior"
+    },
+    {
+      "name": "Opacity",
+      "type": "OpacityCapability::OpacityBehavior"
+    },
+    {
+      "name": "Resizable",
+      "type": "ResizableCapability::ResizableBehavior"
+    },
+    {
+      "name": "Scale",
+      "type": "ScalableCapability::ScalableBehavior"
+    },
+    {
+      "name": "Text",
+      "type": "TextContainerCapability::TextContainerBehavior"
+    }
+  ]
+}

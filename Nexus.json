@@ -1450,6 +1450,18 @@
       "value": 0
     },
     {
+      "name": "dhEtapa",
+      "persistentUuid": "5b7d6e1a-b43f-4869-b1e0-f4d49cedc899",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "logEtapa",
+      "persistentUuid": "96f292fe-9513-426a-aa8f-c6ac8dc9b226",
+      "type": "number",
+      "value": 0
+    },
+    {
       "name": "lupaBytes",
       "persistentUuid": "e445926c-9ede-4c3d-8a28-b1c1ad90d313",
       "type": "string",
@@ -1484,6 +1496,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/labxor"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/labdh"
     },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1553,6 +1569,9 @@
       },
       {
         "itemName": "LabXor"
+      },
+      {
+        "itemName": "LabDH"
       },
       {
         "itemName": "Mensagens"

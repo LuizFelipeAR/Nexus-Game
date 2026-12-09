@@ -230,11 +230,21 @@
         },
         {
           "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "labAlvo",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
             "value": "Scene"
           },
           "parameters": [
             "",
-            "\"Decifrador\"",
+            "\"LabDH\"",
             ""
           ]
         }
