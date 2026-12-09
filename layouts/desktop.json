@@ -49,7 +49,7 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 25,
+      "height": 70,
       "layer": "",
       "name": "TxtMoura",
       "persistentUuid": "6ad23651-6e9f-41ae-b200-8c5ed373197a",
@@ -81,13 +81,13 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 32,
+      "height": 150,
       "layer": "",
       "name": "txtobjetivo",
       "persistentUuid": "384a52dd-6a0f-4e46-b6cf-b827b44f163a",
       "width": 880,
       "x": 200,
-      "y": 300,
+      "y": 250,
       "zOrder": 3,
       "numberProperties": [],
       "stringProperties": [],
@@ -590,7 +590,7 @@
                 "BtnTreino",
                 "Text",
                 "=",
-                "\"[ MISSÃO 0: TREINAMENTO ]\""
+                "\"[ MISSÃO 1: AULA DE CÉSAR (ÍRIS) ]\""
               ]
             }
           ]
@@ -618,7 +618,7 @@
                 "BtnTreino",
                 "Text",
                 "=",
-                "\"[ MISSÃO 2.0: XOR ]\""
+                "\"[ MISSÃO 2: AULA DE XOR (ÍRIS) ]\""
               ]
             }
           ]
@@ -646,7 +646,7 @@
                 "BtnTreino",
                 "Text",
                 "=",
-                "\"[ MISSÃO 3.0: RSA EM MINIATURA ]\""
+                "\"[ MISSÃO 3: AULA DE DIFFIE-HELLMAN (ÍRIS) ]\""
               ]
             }
           ]
@@ -738,7 +738,86 @@
                 "txtobjetivo",
                 "Text",
                 "=",
-                "\"OBJETIVO: 1) Faça o TREINAMENTO para aprender a decifrar. 2) Analise as EVIDÊNCIAS (cada mensagem usa um método diferente). 3) Descubra a senha e abra o notebook.\""
+                "\"OBJETIVO:\" + NewLine() + \"1) Aprenda a cifra de César com a ÍRIS no DECIFRADOR.\" + NewLine() + \"2) Decifre o bilhete, o lembrete e as notas.\" + NewLine() + \"3) Junte as partes e abra o notebook.\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtMoura",
+                "Text",
+                "=",
+                "\"ÍRIS (IA forense): \\\"Olá, analista. Sou a ÍRIS e vou te guiar no caso. Missão 1: aprender a cifra de César e decifrar as pistas do notebook.\\\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                "Text",
+                "=",
+                "\"[ COMEÇAR MISSÃO 1 ]\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "JanMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TxtMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                ""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cesarEtapa",
+                    ">=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "BtnOkMoura",
+                    "Text",
+                    "=",
+                    "\"[ CONTINUAR MISSÃO 1 ]\""
+                  ]
+                }
               ]
             }
           ]
@@ -766,7 +845,7 @@
                 "txtobjetivo",
                 "Text",
                 "=",
-                "\"OBJETIVO: abrir o cofre aurora.vault. Procure a chave nas EVIDÊNCIAS e nas MENSAGENS.\""
+                "\"OBJETIVO:\" + NewLine() + \"1) Aprenda XOR com a ÍRIS no DECIFRADOR.\" + NewLine() + \"2) Ache a chave escondida em ponte.png (Lupa).\" + NewLine() + \"3) Abra o cofre aurora.vault decifrando a amostra.\""
               ]
             },
             {
@@ -802,7 +881,7 @@
                 "txtobjetivo",
                 "Text",
                 "=",
-                "\"OBJETIVO: decifrar ultimo_log.enc (EVIDÊNCIAS). Cuidado com o TRACE.\""
+                "\"OBJETIVO:\" + NewLine() + \"1) Aprenda Diffie-Hellman com a ÍRIS no DECIFRADOR.\" + NewLine() + \"2) Leia o chat do N-0 em MENSAGENS.\" + NewLine() + \"3) Quebre a chave e decifre ultimo_log.enc (EVIDÊNCIAS).\""
               ]
             },
             {
@@ -811,6 +890,198 @@
               },
               "parameters": [
                 "BtnNotebook"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "JanMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TxtMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtMoura",
+                "Text",
+                "=",
+                "\"ÍRIS: \\\"Você entrou no notebook! Agora o cofre aurora.vault. Ele usa XOR, uma cifra de bits. Missão 2: aprender XOR antes de tentar abrir.\\\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                "Text",
+                "=",
+                "\"[ COMEÇAR MISSÃO 2 ]\""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "xorEtapa",
+                    ">=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "BtnOkMoura",
+                    "Text",
+                    "=",
+                    "\"[ CONTINUAR MISSÃO 2 ]\""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "JanMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TxtMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtMoura",
+                "Text",
+                "=",
+                "\"ÍRIS: \\\"O cofre abriu e só falta ultimo_log.enc. A chave dele foi combinada em público, com a troca de chaves Diffie-Hellman. Missão 3: aprender potência mod p e logaritmo discreto para quebrá-la.\\\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                "Text",
+                "=",
+                "\"[ COMEÇAR MISSÃO 3 ]\""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "dhEtapa",
+                    ">=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "BtnOkMoura",
+                    "Text",
+                    "=",
+                    "\"[ CONTINUAR MISSÃO 3 ]\""
+                  ]
+                }
               ]
             }
           ]
@@ -839,6 +1110,14 @@
             "",
             "\"Left\""
           ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnOkMoura"
+          ]
         }
       ],
       "actions": [
@@ -854,30 +1133,6 @@
         },
         {
           "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "JanMoura"
-          ]
-        },
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "TxtMoura"
-          ]
-        },
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "BtnOkMoura"
-          ]
-        },
-        {
-          "type": {
             "value": "PlaySound"
           },
           "parameters": [
@@ -886,6 +1141,160 @@
             "",
             "",
             ""
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                ">=",
+                "4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "JanMoura"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TxtMoura"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "BtnOkMoura"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "labAlvo",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"DecifradorCesar\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "labAlvo",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"LabXor\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "labAlvo",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"LabDH\"",
+                ""
+              ]
+            }
           ]
         }
       ]
@@ -991,39 +1400,9 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "treino",
+            "labAlvo",
             "=",
-            "1"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "treinoOk",
-            "=",
-            "0"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decEntrada",
-            "=",
-            "\"CFN WJOEP\""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decModo",
-            "=",
-            "\"nenhum\""
+            "-1"
           ]
         },
         {
@@ -1032,7 +1411,7 @@
           },
           "parameters": [
             "",
-            "\"Decifrador\"",
+            "\"DecifradorCesar\"",
             ""
           ]
         }
@@ -1090,39 +1469,9 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "treino",
+            "labAlvo",
             "=",
-            "2"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "treinoOk",
-            "=",
-            "0"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decEntrada",
-            "=",
-            "\"07 1E 0A\""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decModo",
-            "=",
-            "\"nenhum\""
+            "-1"
           ]
         },
         {
@@ -1131,7 +1480,7 @@
           },
           "parameters": [
             "",
-            "\"Decifrador\"",
+            "\"LabXor\"",
             ""
           ]
         }
@@ -1189,19 +1538,9 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "treino",
+            "labAlvo",
             "=",
-            "3"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "treinoOk",
-            "=",
-            "0"
+            "-1"
           ]
         },
         {
@@ -1210,7 +1549,7 @@
           },
           "parameters": [
             "",
-            "\"RSA\"",
+            "\"LabDH\"",
             ""
           ]
         }

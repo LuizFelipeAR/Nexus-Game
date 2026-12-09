@@ -44,24 +44,8 @@
       "layer": "",
       "name": "JanLista",
       "persistentUuid": "8f7fddf3-338b-4487-a52a-ba0a4a95ff16",
-      "width": 360,
+      "width": 1152,
       "x": 112,
-      "y": 64,
-      "zOrder": 0,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 0,
-      "height": 640,
-      "layer": "",
-      "name": "JanVisor",
-      "persistentUuid": "876dbb31-d46d-4f02-968e-b3a7e9db73a1",
-      "width": 776,
-      "x": 488,
       "y": 64,
       "zOrder": 0,
       "numberProperties": [],
@@ -846,7 +830,15 @@
             "TxtVisor",
             "Text",
             "=",
-            "\"Selecione um arquivo na lista.\""
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtArq3"
           ]
         }
       ],
@@ -908,6 +900,48 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "p_steg",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TxtArq4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "inlineCode": [
+            "// Uma janela só: os arquivos visíveis ficam em lista, sem buracos",
+            "let y = 100;",
+            "[\"TxtArq1\", \"TxtArq2\", \"TxtArq3\", \"TxtArq5\", \"TxtArq4\", \"TxtArq6\"].forEach((nome) => {",
+            "  runtimeScene.getObjects(nome).forEach((o) => {",
+            "    if (!o.isVisible()) { o.setPosition(-2000, -2000); return; }  // escondido: tira da tela para não receber clique",
+            "    o.setPosition(136, y);",
+            "    y += 50;",
+            "  });",
+            "});"
+          ],
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": false
         }
       ]
     },
@@ -956,10 +990,11 @@
         },
         {
           "type": {
-            "value": "Hide"
+            "value": "Show"
           },
           "parameters": [
-            "BtnEnviar"
+            "BtnEnviar",
+            ""
           ]
         },
         {
@@ -981,7 +1016,7 @@
             "TxtVisor",
             "Text",
             "=",
-            "\"Leite, pão, café, ovos.\" + NewLine() + \"Pagar a luz até dia 10.\" + NewLine() + \"Terça: dentista 14h.\""
+            "\"ITKMX WHBL TNKHKT\" + NewLine() + NewLine() + \"Rodapé do arquivo: k = (3 - 10) mod 26\" + NewLine() + NewLine() + \"ÍRIS: mais uma mensagem em César, com outra chave. Leve ao DECIFRADOR.\""
           ]
         }
       ]
@@ -1057,7 +1092,7 @@
             "TxtVisor",
             "Text",
             "=",
-            "\"cGFydGUxPW5leHVz\" + NewLine() + NewLine() + \"Anotação do analista: texto sem espaços, só letras e números, sem sentido algum. Isso é criptografia ou outra coisa?\""
+            "\"UFWYJ ZR SJCZX\" + NewLine() + NewLine() + \"Rodapé do arquivo: k = 57 mod 26\" + NewLine() + NewLine() + \"ÍRIS: texto em César. A chave está escondida na conta do rodapé. Leve ao DECIFRADOR.\""
           ]
         }
       ]
@@ -1194,22 +1229,12 @@
           "actions": [
             {
               "type": {
-                "value": "SetStringVariable"
+                "value": "SetNumberVariable"
               },
               "parameters": [
-                "decEntrada",
+                "labAlvo",
                 "=",
-                "\"cGFydGUxPW5leHVz\""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "decModo",
-                "=",
-                "\"nenhum\""
+                "2"
               ]
             },
             {
@@ -1218,7 +1243,7 @@
               },
               "parameters": [
                 "",
-                "\"Decifrador\"",
+                "\"DecifradorCesar\"",
                 ""
               ]
             }
@@ -1234,29 +1259,19 @@
               "parameters": [
                 "sel",
                 "=",
-                "3"
+                "1"
               ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "SetStringVariable"
+                "value": "SetNumberVariable"
               },
               "parameters": [
-                "decEntrada",
+                "labAlvo",
                 "=",
-                "\"70 61 72 74 65 32 3D 32 30 31 39\""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "decModo",
-                "=",
-                "\"nenhum\""
+                "3"
               ]
             },
             {
@@ -1265,7 +1280,7 @@
               },
               "parameters": [
                 "",
-                "\"Decifrador\"",
+                "\"DecifradorCesar\"",
                 ""
               ]
             }
@@ -1488,11 +1503,21 @@
       "actions": [
         {
           "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "labAlvo",
+            "=",
+            "5"
+          ]
+        },
+        {
+          "type": {
             "value": "Scene"
           },
           "parameters": [
             "",
-            "\"RSA\"",
+            "\"LabDH\"",
             ""
           ]
         }

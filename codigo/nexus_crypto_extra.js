@@ -37,7 +37,7 @@ Object.assign(gdjs.nexus, {
     return out.join("\n");
   },
   senhaFase1: function (s) {
-    return this.limpa(s).trim().toLowerCase().replace(/\s+/g, "") === "nexus2019";
+    return this.limpa(s).trim().toLowerCase().replace(/\s+/g, "") === "nexusaurora";
   },
 
   // ---------- FASE 2 ----------

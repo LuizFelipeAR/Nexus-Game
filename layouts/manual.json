@@ -604,7 +604,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "9. RSA",
+      "string": "9. Diffie-Hellman",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 22,
@@ -627,7 +627,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "9. RSA",
+        "text": "9. Diffie-Hellman",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -648,7 +648,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "10. Chave repetida",
+      "string": "10. Logaritmo discreto",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
       "characterSize": 22,
@@ -671,7 +671,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "10. Chave repetida",
+        "text": "10. Logaritmo discreto",
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -1185,7 +1185,7 @@
             "TxtManCorpo",
             "Text",
             "=",
-            "\"RSA usa DUAS chaves. Escolhem-se dois primos secretos p e q. Publica-se n = p x q e um número e (chave pública). A chave privada d só se calcula se você conhece p e q.\" + NewLine() + \"Cifrar: c = m^e mod n.   Decifrar: m = c^d mod n.\" + NewLine() + \"Quebrar o RSA = FATORAR n. Com n pequeno é fácil; com 2048 bits é inviável.\""
+            "\"DIFFIE-HELLMAN: troca de chaves em público. Combinam-se um primo p e uma base g (públicos).\" + NewLine() + \"Cada lado guarda um segredo (a ou b) e envia A = g^a mod p ou B = g^b mod p.\" + NewLine() + \"Os dois chegam à mesma chave K = B^a mod p = A^b mod p = g^(a·b) mod p, sem nunca enviá-la.\""
           ]
         }
       ]
@@ -1223,7 +1223,7 @@
             "TxtManCorpo",
             "Text",
             "=",
-            "\"CHAVE REPETIDA: uma chave (ex.: 14032019) é somada ao texto, dígito a dígito, repetindo-se. É parecida com Vigenère.\" + NewLine() + \"NÃO é um one-time pad: o OTP real exige chave aleatória, do tamanho do texto e usada uma única vez. Chave repetida deixa padrões e pode ser quebrada.\""
+            "\"LOGARITMO DISCRETO: dado A = g^a mod p, achar o expoente a.\" + NewLine() + \"Calcular g^a mod p é rápido (multiplica e tira o mod a cada passo). Voltar de A para a exige testar expoentes.\" + NewLine() + \"Com p pequeno (23) dá para testar todos; com p de 600 dígitos é inviável. É isso que protege o Diffie-Hellman.\""
           ]
         }
       ]

@@ -1430,6 +1430,42 @@
       "persistentUuid": "f57a2ce5-1401-4f90-a901-707ed58a69f9",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "cesarEtapa",
+      "persistentUuid": "ff3501f3-7e33-4522-9c1c-6b74d9dc654b",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "labAlvo",
+      "persistentUuid": "fa9bd68c-f469-4cec-b87b-c91b77ea22ab",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "xorEtapa",
+      "persistentUuid": "c93924d8-16b0-420b-ae25-d91ac1b8d2f6",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "dhEtapa",
+      "persistentUuid": "5b7d6e1a-b43f-4869-b1e0-f4d49cedc899",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "logEtapa",
+      "persistentUuid": "96f292fe-9513-426a-aa8f-c6ac8dc9b226",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "lupaBytes",
+      "persistentUuid": "e445926c-9ede-4c3d-8a28-b1c1ad90d313",
+      "type": "string",
+      "value": ""
     }
   ],
   "layouts": [
@@ -1452,6 +1488,18 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/decifrador"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/decifradorcesar"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/labxor"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/labdh"
     },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1515,6 +1563,15 @@
       },
       {
         "itemName": "Decifrador"
+      },
+      {
+        "itemName": "DecifradorCesar"
+      },
+      {
+        "itemName": "LabXor"
+      },
+      {
+        "itemName": "LabDH"
       },
       {
         "itemName": "Mensagens"
