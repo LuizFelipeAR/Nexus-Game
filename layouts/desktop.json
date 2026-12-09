@@ -129,7 +129,6 @@
       "angle": 0,
       "customSize": true,
       "height": 42,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnTreino",
       "persistentUuid": "e6da8843-1101-4174-8317-e865674d68d1",
@@ -145,7 +144,6 @@
       "angle": 0,
       "customSize": true,
       "height": 42,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnManualD",
       "persistentUuid": "60cd2fd5-9722-42ce-8421-0ef22490177b",
@@ -430,9 +428,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -474,9 +472,9 @@
       "textAlignment": "left",
       "characterSize": 24,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,

@@ -17,14 +17,13 @@
       "angle": 0,
       "customSize": false,
       "height": 0,
-      "keepRatio": false,
       "layer": "",
       "name": "Fundo",
       "persistentUuid": "c0e2e240-cc2e-4ea5-8fb1-00ec7ce3116d",
       "width": 0,
       "x": 0,
       "y": 0,
-      "zOrder": "-10",
+      "zOrder": -10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -33,7 +32,6 @@
       "angle": 0,
       "customSize": true,
       "height": 60,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtFinalTitulo",
       "persistentUuid": "0c8673ff-d410-4f02-ad4e-65377fcc7add",
@@ -49,7 +47,6 @@
       "angle": 0,
       "customSize": true,
       "height": 44,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnPublicar",
       "persistentUuid": "9df86d53-4070-4f6a-8edd-c6237f538103",
@@ -65,7 +62,6 @@
       "angle": 0,
       "customSize": true,
       "height": 44,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnDestruir",
       "persistentUuid": "698fef5b-aadc-4d6f-ba3f-e053eda7fb7a",
@@ -81,7 +77,6 @@
       "angle": 0,
       "customSize": true,
       "height": 44,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnAssumir",
       "persistentUuid": "2deb24cb-3986-4677-a302-dd1153b7655b",
@@ -97,7 +92,6 @@
       "angle": 0,
       "customSize": true,
       "height": 260,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtFinalTexto",
       "persistentUuid": "b02e6a56-1839-4006-aca1-42d2b72f045b",
@@ -113,7 +107,6 @@
       "angle": 0,
       "customSize": true,
       "height": 42,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnReiniciar",
       "persistentUuid": "70b7be57-855b-49cc-9467-abc92d02f601",
@@ -160,9 +153,9 @@
       "textAlignment": "left",
       "characterSize": 34,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -204,9 +197,9 @@
       "textAlignment": "left",
       "characterSize": 28,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -248,9 +241,9 @@
       "textAlignment": "left",
       "characterSize": 28,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -292,9 +285,9 @@
       "textAlignment": "left",
       "characterSize": 28,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -336,9 +329,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -380,9 +373,9 @@
       "textAlignment": "left",
       "characterSize": 24,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -424,9 +417,9 @@
       "textAlignment": "left",
       "characterSize": 26,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -457,6 +450,24 @@
     "children": [
       {
         "objectName": "BtnRelatorio"
+      },
+      {
+        "objectName": "TxtFinalTitulo"
+      },
+      {
+        "objectName": "BtnPublicar"
+      },
+      {
+        "objectName": "BtnDestruir"
+      },
+      {
+        "objectName": "BtnAssumir"
+      },
+      {
+        "objectName": "TxtFinalTexto"
+      },
+      {
+        "objectName": "BtnReiniciar"
       }
     ]
   },
@@ -523,8 +534,7 @@
                 "BtnAssumir"
               ]
             }
-          ],
-          "events": []
+          ]
         }
       ]
     },
@@ -645,8 +655,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -765,8 +774,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -885,8 +893,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -923,8 +930,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",

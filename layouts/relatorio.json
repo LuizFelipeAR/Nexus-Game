@@ -43,8 +43,7 @@
       "zOrder": 0,
       "numberProperties": [],
       "stringProperties": [],
-      "initialVariables": [],
-      "keepRatio": false
+      "initialVariables": []
     },
     {
       "angle": 0,
@@ -98,7 +97,6 @@
       "angle": 0,
       "customSize": true,
       "height": 330,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtLicoes",
       "persistentUuid": "8d3f9f77-aa31-4993-9ee1-42d82e662400",
@@ -130,7 +128,6 @@
       "angle": 0,
       "customSize": true,
       "height": 170,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtTabela",
       "persistentUuid": "a2e7bc23-524a-40b6-89e5-87b8a45b8fe6",
@@ -162,7 +159,6 @@
       "angle": 0,
       "customSize": true,
       "height": 145,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtGloss",
       "persistentUuid": "45448e65-d4c9-484c-9794-62d69cd2de36",
@@ -178,7 +174,6 @@
       "angle": 0,
       "customSize": true,
       "height": 55,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtPergunta",
       "persistentUuid": "35a5ab5e-bb92-4508-8bff-3611f6d8406e",
@@ -210,7 +205,6 @@
       "angle": 0,
       "customSize": true,
       "height": 55,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtResposta",
       "persistentUuid": "47c8c297-94d9-427a-8821-5655091218d9",
@@ -258,9 +252,9 @@
       "textAlignment": "left",
       "characterSize": 28,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -302,9 +296,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 127,
+        "b": 149,
         "g": 191,
-        "b": 149
+        "r": 127
       },
       "content": {
         "bold": false,
@@ -346,9 +340,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -390,9 +384,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -434,9 +428,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -478,9 +472,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -522,9 +516,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -566,9 +560,9 @@
       "textAlignment": "left",
       "characterSize": 15,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -610,9 +604,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 255,
+        "b": 64,
         "g": 214,
-        "b": 64
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -654,9 +648,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -698,9 +692,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,

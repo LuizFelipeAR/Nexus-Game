@@ -1659,8 +1659,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "--- COFRE: checksum + XOR (guia C2 + G2.4) ---",
-      "comment2": ""
+      "comment": "--- COFRE: checksum + XOR (guia C2 + G2.4) ---"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -1857,8 +1856,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "Segurar o clique por 3 segundos",
-      "comment2": ""
+      "comment": "Segurar o clique por 3 segundos"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2119,8 +2117,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "Chave errada (penalidade)",
-      "comment2": ""
+      "comment": "Chave errada (penalidade)"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2212,8 +2209,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "Dentro do cofre",
-      "comment2": ""
+      "comment": "Dentro do cofre"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2301,8 +2297,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "TxtC3: o evento da fase 3 vem ANTES do da fase 2, senão o jogo pula a Transição",
-      "comment2": ""
+      "comment": "TxtC3: o evento da fase 3 vem ANTES do da fase 2, senão o jogo pula a Transição"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2577,8 +2572,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "--- Mentor Moura (3 níveis) ---",
-      "comment2": ""
+      "comment": "--- Mentor Moura (3 níveis) ---"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",

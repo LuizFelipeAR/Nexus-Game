@@ -1504,8 +1504,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "--- LUPA: esteganografia na ponte (guia C3 + G2.5) ---",
-      "comment2": ""
+      "comment": "--- LUPA: esteganografia na ponte (guia C3 + G2.5) ---"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2346,8 +2345,7 @@
         "textG": 0,
         "textR": 0
       },
-      "comment": "--- Mentor Moura (3 níveis) ---",
-      "comment2": ""
+      "comment": "--- Mentor Moura (3 níveis) ---"
     },
     {
       "type": "BuiltinCommonInstructions::Standard",

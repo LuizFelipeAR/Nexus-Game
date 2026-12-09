@@ -1091,9 +1091,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1135,9 +1135,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1179,9 +1179,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,

@@ -9,7 +9,24 @@
   "stopSoundsOnStartup": true,
   "title": "",
   "v": 249,
-  "uiSettings": {},
+  "uiSettings": {
+    "grid": false,
+    "gridType": "rectangular",
+    "gridWidth": 32,
+    "gridHeight": 32,
+    "gridDepth": 32,
+    "gridOffsetX": 0,
+    "gridOffsetY": 0,
+    "gridOffsetZ": 0,
+    "gridColor": 10401023,
+    "gridAlpha": 0.8,
+    "snap": false,
+    "zoomFactor": 0.546875,
+    "windowMask": false,
+    "selectedLayer": "",
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
+  },
   "objectsGroups": [],
   "variables": [
     {
@@ -30,14 +47,13 @@
       "angle": 0,
       "customSize": false,
       "height": 0,
-      "keepRatio": false,
       "layer": "",
       "name": "Fundo",
       "persistentUuid": "08c89b7e-ef09-4182-a0bf-db5a9585b402",
       "width": 0,
       "x": 0,
       "y": 0,
-      "zOrder": "-10",
+      "zOrder": -10,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -46,7 +62,6 @@
       "angle": 0,
       "customSize": true,
       "height": 440,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtTerm",
       "persistentUuid": "d7b6caaf-4df5-4378-a493-145d679cc821",
@@ -62,7 +77,6 @@
       "angle": 0,
       "customSize": true,
       "height": 360,
-      "keepRatio": false,
       "layer": "",
       "name": "ImgAvatar",
       "persistentUuid": "a4faa1c6-75e1-42cd-82ca-de151bd0eb35",
@@ -78,7 +92,6 @@
       "angle": 0,
       "customSize": true,
       "height": 76,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRev1",
       "persistentUuid": "0e4358c5-d5b0-4bc0-9635-4cb4c42540b6",
@@ -94,7 +107,6 @@
       "angle": 0,
       "customSize": true,
       "height": 76,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRev2",
       "persistentUuid": "500d307f-7470-45c9-a7ad-0b89bbdf1ea5",
@@ -110,7 +122,6 @@
       "angle": 0,
       "customSize": true,
       "height": 76,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRev3",
       "persistentUuid": "30f6d4ce-a86c-477a-ba34-051c237fbf1a",
@@ -126,7 +137,6 @@
       "angle": 0,
       "customSize": true,
       "height": 76,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRev4",
       "persistentUuid": "08a70444-0511-4caf-a643-3d9fc273e719",
@@ -142,7 +152,6 @@
       "angle": 0,
       "customSize": true,
       "height": 42,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnFinal",
       "persistentUuid": "6cc1915b-c220-4404-8434-e23129662b29",
@@ -173,9 +182,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -278,9 +287,9 @@
       "textAlignment": "left",
       "characterSize": 21,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -322,9 +331,9 @@
       "textAlignment": "left",
       "characterSize": 21,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -366,9 +375,9 @@
       "textAlignment": "left",
       "characterSize": 21,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -410,9 +419,9 @@
       "textAlignment": "left",
       "characterSize": 21,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -454,9 +463,9 @@
       "textAlignment": "left",
       "characterSize": 28,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -483,7 +492,30 @@
     }
   ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "TxtTerm"
+      },
+      {
+        "objectName": "ImgAvatar"
+      },
+      {
+        "objectName": "TxtRev1"
+      },
+      {
+        "objectName": "TxtRev2"
+      },
+      {
+        "objectName": "TxtRev3"
+      },
+      {
+        "objectName": "TxtRev4"
+      },
+      {
+        "objectName": "BtnFinal"
+      }
+    ]
   },
   "events": [
     {
@@ -566,8 +598,7 @@
             "BtnFinal"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -584,8 +615,7 @@
             "SubStr(GlobalVariableString(logFinal), 0, floor(TimerElapsedTime(\"r\") * 30))"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -652,8 +682,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -680,8 +709,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -708,8 +736,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -736,8 +763,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -764,8 +790,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -792,8 +817,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -830,8 +854,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     }
   ],
   "layers": [

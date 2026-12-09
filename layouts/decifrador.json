@@ -501,7 +501,6 @@
       "angle": 0,
       "customSize": true,
       "height": 64,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtConceito",
       "persistentUuid": "3161e125-5461-4960-8038-b0c249e8fe5f",
@@ -1575,9 +1574,9 @@
       "textAlignment": "left",
       "characterSize": 14,
       "color": {
-        "r": 127,
+        "b": 149,
         "g": 191,
-        "b": 149
+        "r": 127
       },
       "content": {
         "bold": false,

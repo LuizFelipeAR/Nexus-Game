@@ -9,7 +9,24 @@
   "stopSoundsOnStartup": true,
   "title": "",
   "v": 249,
-  "uiSettings": {},
+  "uiSettings": {
+    "grid": false,
+    "gridType": "rectangular",
+    "gridWidth": 32,
+    "gridHeight": 32,
+    "gridDepth": 32,
+    "gridOffsetX": 0,
+    "gridOffsetY": 0,
+    "gridOffsetZ": 0,
+    "gridColor": 10401023,
+    "gridAlpha": 0.8,
+    "snap": false,
+    "zoomFactor": 0.546875,
+    "windowMask": false,
+    "selectedLayer": "",
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
+  },
   "objectsGroups": [],
   "variables": [
     {
@@ -174,7 +191,6 @@
       "angle": 0,
       "customSize": true,
       "height": 640,
-      "keepRatio": false,
       "layer": "",
       "name": "JanRSA",
       "persistentUuid": "bb769b9e-00bf-41fc-bf95-5c467b65e4cc",
@@ -190,7 +206,6 @@
       "angle": 0,
       "customSize": true,
       "height": 32,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRsaTitulo",
       "persistentUuid": "a3c430a7-a47e-4cc0-8d81-24d49d8610f3",
@@ -206,7 +221,6 @@
       "angle": 0,
       "customSize": true,
       "height": 48,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRsaInfo",
       "persistentUuid": "dceca2b4-e96c-4595-927a-4420debd2e6a",
@@ -222,7 +236,6 @@
       "angle": 0,
       "customSize": true,
       "height": 46,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtNota",
       "persistentUuid": "34cfb6e2-d20e-40b8-8bbb-7a8a3f04a8d2",
@@ -238,7 +251,6 @@
       "angle": 0,
       "customSize": true,
       "height": 28,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtFatTit",
       "persistentUuid": "a372c159-475e-4cbe-ac5f-ddf40b33aef7",
@@ -254,7 +266,6 @@
       "angle": 0,
       "customSize": true,
       "height": 32,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnDiv",
       "persistentUuid": "af259185-6574-4662-82f4-91c0db0c9183",
@@ -270,7 +281,6 @@
       "angle": 0,
       "customSize": true,
       "height": 32,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnFatores",
       "persistentUuid": "183cf08d-185b-421f-b0a0-b4340477c6a7",
@@ -286,7 +296,6 @@
       "angle": 0,
       "customSize": true,
       "height": 108,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtFatRes",
       "persistentUuid": "b0fbf027-40ee-4803-88f8-ffd25dc5468f",
@@ -302,7 +311,6 @@
       "angle": 0,
       "customSize": true,
       "height": 28,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtPQTit",
       "persistentUuid": "69c6de2e-cfd9-42da-b2a1-620b629deb27",
@@ -318,7 +326,6 @@
       "angle": 0,
       "customSize": true,
       "height": 30,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtD",
       "persistentUuid": "81ef233c-570b-4be9-ba07-708c0615f021",
@@ -334,7 +341,6 @@
       "angle": 0,
       "customSize": true,
       "height": 32,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnChute",
       "persistentUuid": "f2e1986a-afb4-46de-a13a-c520f170c0c5",
@@ -350,7 +356,6 @@
       "angle": 0,
       "customSize": true,
       "height": 32,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnMentor",
       "persistentUuid": "8619d4a2-8cdb-4520-b3e5-f4a32194755a",
@@ -366,7 +371,6 @@
       "angle": 0,
       "customSize": true,
       "height": 68,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtMentor",
       "persistentUuid": "eaba5f7c-9e55-4d56-8f90-61b598c91e9a",
@@ -382,7 +386,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnBloco1",
       "persistentUuid": "409d34cb-0940-445f-a7df-599d4d948ba7",
@@ -398,7 +401,6 @@
       "angle": 0,
       "customSize": true,
       "height": 44,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtBloco1",
       "persistentUuid": "1d712b87-e552-4fb0-93dd-56e3e3526eb2",
@@ -414,7 +416,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnRsa",
       "persistentUuid": "ce1ef3b2-589e-43ec-9e78-a86df8111e0d",
@@ -430,7 +431,6 @@
       "angle": 0,
       "customSize": true,
       "height": 88,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtMeio",
       "persistentUuid": "a5e66cfc-3d44-4835-8826-a7818dbd9cec",
@@ -446,7 +446,6 @@
       "angle": 0,
       "customSize": true,
       "height": 62,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtRsaMsg",
       "persistentUuid": "c5d59739-f952-4b97-9510-d108f400efdc",
@@ -462,7 +461,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnVoltaR",
       "persistentUuid": "fa75b2c5-3d08-41eb-8859-8adbf105e270",
@@ -478,7 +476,6 @@
       "angle": 0,
       "customSize": true,
       "height": 28,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtOtpRot",
       "persistentUuid": "9697c06f-75c4-4361-8329-4c9f8e31d564",
@@ -494,7 +491,6 @@
       "angle": 0,
       "customSize": true,
       "height": 32,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnOtp",
       "persistentUuid": "8745bd52-e142-4b06-bbf4-9d37ea931672",
@@ -510,7 +506,6 @@
       "angle": 0,
       "customSize": true,
       "height": 52,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtOtpLab",
       "persistentUuid": "dca85c25-271e-4176-aace-713447af20d5",
@@ -526,7 +521,6 @@
       "angle": 0,
       "customSize": true,
       "height": 38,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtContagem",
       "persistentUuid": "41e8dad4-c83e-4750-918e-4ae2716327f6",
@@ -542,7 +536,6 @@
       "angle": 0,
       "customSize": true,
       "height": 38,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtLicaoTit",
       "persistentUuid": "39f130ea-69eb-495c-a54f-70c21c42b008",
@@ -558,7 +551,6 @@
       "angle": 0,
       "customSize": true,
       "height": 200,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtLicao",
       "persistentUuid": "31a34914-ab01-486d-a7eb-530791a7de74",
@@ -574,7 +566,6 @@
       "angle": 0,
       "customSize": true,
       "height": 38,
-      "keepRatio": false,
       "layer": "",
       "name": "BtnFecharLicao",
       "persistentUuid": "9943999b-519e-4263-9cce-b2e269c8f1da",
@@ -590,7 +581,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "CampoDiv",
       "persistentUuid": "d2b1f265-161e-43a9-a6c5-b975fd8180d2",
@@ -606,7 +596,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "CampoP",
       "persistentUuid": "ca4e31b9-704b-451e-9fa3-a26352b28a09",
@@ -622,7 +611,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "CampoQ",
       "persistentUuid": "3e4a63d3-3766-4e74-81af-46a526935039",
@@ -638,7 +626,6 @@
       "angle": 0,
       "customSize": true,
       "height": 34,
-      "keepRatio": false,
       "layer": "",
       "name": "CampoOtp",
       "persistentUuid": "9c6e795b-e0b5-4fa7-b7ec-ef1af666b840",
@@ -654,7 +641,6 @@
       "angle": 0,
       "customSize": true,
       "height": 390,
-      "keepRatio": false,
       "layer": "",
       "name": "JanLicao",
       "persistentUuid": "26463952-c057-4805-86e2-deb20ebec186",
@@ -702,9 +688,9 @@
       "textAlignment": "left",
       "characterSize": 26,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -746,9 +732,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -790,9 +776,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 255,
+        "b": 64,
         "g": 214,
-        "b": 64
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -834,9 +820,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -878,9 +864,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -922,9 +908,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -966,9 +952,9 @@
       "textAlignment": "left",
       "characterSize": 14,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1010,9 +996,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1054,9 +1040,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1098,9 +1084,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1142,9 +1128,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1186,9 +1172,9 @@
       "textAlignment": "left",
       "characterSize": 14,
       "color": {
-        "r": 255,
+        "b": 64,
         "g": 214,
-        "b": 64
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1230,9 +1216,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1274,9 +1260,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1318,9 +1304,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1362,9 +1348,9 @@
       "textAlignment": "left",
       "characterSize": 14,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1406,9 +1392,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 255,
+        "b": 64,
         "g": 214,
-        "b": 64
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1450,9 +1436,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1494,9 +1480,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1538,9 +1524,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1582,9 +1568,9 @@
       "textAlignment": "left",
       "characterSize": 12,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1626,9 +1612,9 @@
       "textAlignment": "left",
       "characterSize": 26,
       "color": {
-        "r": 255,
+        "b": 64,
         "g": 64,
-        "b": 64
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1670,9 +1656,9 @@
       "textAlignment": "left",
       "characterSize": 22,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1714,9 +1700,9 @@
       "textAlignment": "left",
       "characterSize": 16,
       "color": {
-        "r": 255,
+        "b": 255,
         "g": 255,
-        "b": 255
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -1758,9 +1744,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -1920,7 +1906,102 @@
     }
   ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "JanRSA"
+      },
+      {
+        "objectName": "TxtRsaTitulo"
+      },
+      {
+        "objectName": "TxtRsaInfo"
+      },
+      {
+        "objectName": "TxtNota"
+      },
+      {
+        "objectName": "TxtFatTit"
+      },
+      {
+        "objectName": "BtnDiv"
+      },
+      {
+        "objectName": "BtnFatores"
+      },
+      {
+        "objectName": "TxtFatRes"
+      },
+      {
+        "objectName": "TxtPQTit"
+      },
+      {
+        "objectName": "TxtD"
+      },
+      {
+        "objectName": "BtnChute"
+      },
+      {
+        "objectName": "BtnMentor"
+      },
+      {
+        "objectName": "TxtMentor"
+      },
+      {
+        "objectName": "BtnBloco1"
+      },
+      {
+        "objectName": "TxtBloco1"
+      },
+      {
+        "objectName": "BtnRsa"
+      },
+      {
+        "objectName": "TxtMeio"
+      },
+      {
+        "objectName": "TxtRsaMsg"
+      },
+      {
+        "objectName": "BtnVoltaR"
+      },
+      {
+        "objectName": "TxtOtpRot"
+      },
+      {
+        "objectName": "BtnOtp"
+      },
+      {
+        "objectName": "TxtOtpLab"
+      },
+      {
+        "objectName": "TxtContagem"
+      },
+      {
+        "objectName": "TxtLicaoTit"
+      },
+      {
+        "objectName": "TxtLicao"
+      },
+      {
+        "objectName": "BtnFecharLicao"
+      },
+      {
+        "objectName": "CampoDiv"
+      },
+      {
+        "objectName": "CampoP"
+      },
+      {
+        "objectName": "CampoQ"
+      },
+      {
+        "objectName": "CampoOtp"
+      },
+      {
+        "objectName": "JanLicao"
+      }
+    ]
   },
   "events": [
     {
@@ -2332,8 +2413,7 @@
                 "\"\""
               ]
             }
-          ],
-          "events": []
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -2402,8 +2482,7 @@
                 "\"NOTA DO OPERADOR: depois do RSA, o texto recebe uma segunda cifra de chave repetida. A chave é a data em que tudo começou (8 dígitos, DDMMAAAA).\""
               ]
             }
-          ],
-          "events": []
+          ]
         }
       ]
     },
@@ -2448,8 +2527,7 @@
             "ToNumber(CampoDiv.Text())"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::JsCode",
@@ -2520,8 +2598,7 @@
             "VariableString(otpLab)"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2575,8 +2652,7 @@
             "BtnChute"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2629,8 +2705,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2669,8 +2744,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2719,8 +2793,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2800,8 +2873,7 @@
             "\"p x q é diferente de n. TRACE +8%. Teste outros divisores.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2871,8 +2943,7 @@
             "\"p x q não deu 33. Use LISTAR FATORES para achar o par.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2932,8 +3003,7 @@
             "\"Chave privada calculada. Agora decifre o primeiro bloco.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -2992,8 +3062,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3135,8 +3204,7 @@
             "\"Primeiro bloco decifrado. Continue com a mensagem.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3191,8 +3259,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3259,8 +3326,7 @@
             "1"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3329,8 +3395,7 @@
             "BtnFecharLicao"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3377,8 +3442,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3487,8 +3551,7 @@
             "\"ATENÇÃO: rastreamento ativo. Você tem 60 segundos.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3582,8 +3645,7 @@
             "GlobalVariable(trace) + 0.6 * TimeDelta()"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3631,8 +3693,7 @@
             "100"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3689,8 +3750,7 @@
             "0"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3877,8 +3937,7 @@
             "\"- Chave repetida (não é OTP)\" + NewLine()"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -3959,8 +4018,7 @@
             "0"
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4008,8 +4066,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4068,8 +4125,7 @@
             ""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4107,8 +4163,7 @@
             "\"Moura: n = 33 é o produto de dois primos secretos. Teste divisores: resto zero indica um fator.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4146,8 +4201,7 @@
             "\"Moura: n = 3233 é o produto de dois primos. Teste divisores; se ainda não fez, conclua a missão RSA em miniatura no Desktop.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4185,8 +4239,7 @@
             "\"Moura: use LISTAR FATORES e procure o par de primos cujo produto é n.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4224,8 +4277,7 @@
             "\"Moura: LISTAR FATORES mostra os pares. Escolha os dois primos cujo produto é n.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4263,8 +4315,7 @@
             "\"Moura: digite os fatores em p e q. A ferramenta calcula d; depois decifre c = 31.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4302,8 +4353,7 @@
             "\"Moura: depois do RSA, o texto continua cifrado por uma chave numérica repetida. Releia a nota do operador: há uma data.\""
           ]
         }
-      ],
-      "events": []
+      ]
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
@@ -4351,8 +4401,7 @@
             "\"Chave privada calculada. Agora decifre o primeiro bloco.\""
           ]
         }
-      ],
-      "events": []
+      ]
     }
   ],
   "layers": [

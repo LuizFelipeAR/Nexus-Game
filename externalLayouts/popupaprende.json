@@ -16,8 +16,7 @@
       "zOrder": 100,
       "numberProperties": [],
       "stringProperties": [],
-      "initialVariables": [],
-      "keepRatio": false
+      "initialVariables": []
     },
     {
       "angle": 0,
@@ -39,7 +38,6 @@
       "angle": 0,
       "customSize": true,
       "height": 110,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtAprendeu",
       "persistentUuid": "39d3073b-a407-4104-97af-e81eef6f13e6",

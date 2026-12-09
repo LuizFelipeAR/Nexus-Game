@@ -24,7 +24,8 @@
     "zoomFactor": 0.546875,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor"
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
   },
   "objectsGroups": [],
   "variables": [],
@@ -97,7 +98,6 @@
       "angle": 0,
       "customSize": true,
       "height": 28,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtPistas2",
       "persistentUuid": "903147b2-9453-4b51-bd2e-be1db5216e6a",
@@ -113,7 +113,6 @@
       "angle": 0,
       "customSize": true,
       "height": 30,
-      "keepRatio": false,
       "layer": "",
       "name": "TxtPistas3",
       "persistentUuid": "29b0bfff-f40c-4629-81a9-ef9760d6bf86",
@@ -293,9 +292,9 @@
       "textAlignment": "left",
       "characterSize": 20,
       "color": {
-        "r": 57,
+        "b": 122,
         "g": 255,
-        "b": 122
+        "r": 57
       },
       "content": {
         "bold": false,
@@ -337,9 +336,9 @@
       "textAlignment": "left",
       "characterSize": 18,
       "color": {
-        "r": 255,
+        "b": 64,
         "g": 214,
-        "b": 64
+        "r": 255
       },
       "content": {
         "bold": false,
