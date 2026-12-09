@@ -400,7 +400,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Bilhete achado no notebook",
+      "string": "Dica da ÍRIS",
       "font": "",
       "textAlignment": "left",
       "characterSize": 14,
@@ -423,7 +423,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Bilhete achado no notebook",
+        "text": "Dica da ÍRIS",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -618,7 +618,11 @@
       "type": "BuiltinCommonInstructions::JsCode",
       "inlineCode": [
         "const v = runtimeScene.getVariables();",
-        "  v.get(\"ok\").setNumber(gdjs.nexus.senhaFase1(v.get(\"senhaDig\").getAsString()) ? 1 : 0);"
+        "const gv = runtimeScene.getGame().getVariables();",
+        "// sem as 3 partes decifradas o login não aceita (ok = -1), mesmo com a senha certa",
+        "const pistas = gv.get(\"p_cesar\").getAsNumber() + gv.get(\"p_b64\").getAsNumber() + gv.get(\"p_hex\").getAsNumber();",
+        "if (pistas < 3) v.get(\"ok\").setNumber(-1);",
+        "else v.get(\"ok\").setNumber(gdjs.nexus.senhaFase1(v.get(\"senhaDig\").getAsString()) ? 1 : 0);"
       ],
       "parameterObjects": "",
       "useStrict": true,
@@ -657,38 +661,7 @@
             "TxtDicaCont",
             "Text",
             "=",
-            "\"Bilhete: MXQWH DV SDUWHV VHP HVSDFR\""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decEntrada",
-            "=",
-            "\"MXQWH DV SDUWHV VHP HVSDFR\""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decModo",
-            "=",
-            "\"nenhum\""
-          ]
-        },
-        {
-          "type": {
-            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-          },
-          "parameters": [
-            "TxtLoginMsg",
-            "Text",
-            "=",
-            "\"(Bilhete copiado para o Decifrador)\""
+            "\"ÍRIS: a senha é a união das partes que você decifrou, sem espaço. Veja o DOSSIÊ.\""
           ]
         },
         {
@@ -898,6 +871,85 @@
           "parameters": [
             "TxtLoginMsg",
             "\"255;64;64\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnEntrar",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "ok",
+            "=",
+            "-1"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "entrou",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/erro.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtLoginMsg",
+            "Text",
+            "=",
+            "\"FALTAM PISTAS: decifre o bilhete, o lembrete e as notas no DECIFRADOR (veja o DOSSIÊ).\""
+          ]
+        },
+        {
+          "type": {
+            "value": "TextObject::ChangeColor"
+          },
+          "parameters": [
+            "TxtLoginMsg",
+            "\"255;210;80\""
           ]
         }
       ]

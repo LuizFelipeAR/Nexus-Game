@@ -848,6 +848,14 @@
             "=",
             "\"Selecione um arquivo na lista.\""
           ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "TxtArq3"
+          ]
         }
       ],
       "events": [
@@ -956,10 +964,11 @@
         },
         {
           "type": {
-            "value": "Hide"
+            "value": "Show"
           },
           "parameters": [
-            "BtnEnviar"
+            "BtnEnviar",
+            ""
           ]
         },
         {
@@ -981,7 +990,7 @@
             "TxtVisor",
             "Text",
             "=",
-            "\"Leite, pão, café, ovos.\" + NewLine() + \"Pagar a luz até dia 10.\" + NewLine() + \"Terça: dentista 14h.\""
+            "\"ITKMX WHBL TNKHKT\" + NewLine() + NewLine() + \"Rodapé do arquivo: k = (3 - 10) mod 26\" + NewLine() + NewLine() + \"ÍRIS: mais uma mensagem em César, com outra chave. Leve ao DECIFRADOR.\""
           ]
         }
       ]
@@ -1057,7 +1066,7 @@
             "TxtVisor",
             "Text",
             "=",
-            "\"cGFydGUxPW5leHVz\" + NewLine() + NewLine() + \"Anotação do analista: texto sem espaços, só letras e números, sem sentido algum. Isso é criptografia ou outra coisa?\""
+            "\"UFWYJ ZR SJCZX\" + NewLine() + NewLine() + \"Rodapé do arquivo: k = 57 mod 26\" + NewLine() + NewLine() + \"ÍRIS: texto em César. A chave está escondida na conta do rodapé. Leve ao DECIFRADOR.\""
           ]
         }
       ]
@@ -1194,22 +1203,12 @@
           "actions": [
             {
               "type": {
-                "value": "SetStringVariable"
+                "value": "SetNumberVariable"
               },
               "parameters": [
-                "decEntrada",
+                "labAlvo",
                 "=",
-                "\"cGFydGUxPW5leHVz\""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "decModo",
-                "=",
-                "\"nenhum\""
+                "2"
               ]
             },
             {
@@ -1218,7 +1217,7 @@
               },
               "parameters": [
                 "",
-                "\"Decifrador\"",
+                "\"DecifradorCesar\"",
                 ""
               ]
             }
@@ -1234,29 +1233,19 @@
               "parameters": [
                 "sel",
                 "=",
-                "3"
+                "1"
               ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "SetStringVariable"
+                "value": "SetNumberVariable"
               },
               "parameters": [
-                "decEntrada",
+                "labAlvo",
                 "=",
-                "\"70 61 72 74 65 32 3D 32 30 31 39\""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "decModo",
-                "=",
-                "\"nenhum\""
+                "3"
               ]
             },
             {
@@ -1265,7 +1254,7 @@
               },
               "parameters": [
                 "",
-                "\"Decifrador\"",
+                "\"DecifradorCesar\"",
                 ""
               ]
             }

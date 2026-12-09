@@ -1430,6 +1430,18 @@
       "persistentUuid": "f57a2ce5-1401-4f90-a901-707ed58a69f9",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "cesarEtapa",
+      "persistentUuid": "ff3501f3-7e33-4522-9c1c-6b74d9dc654b",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "labAlvo",
+      "persistentUuid": "fa9bd68c-f469-4cec-b87b-c91b77ea22ab",
+      "type": "number",
+      "value": 0
     }
   ],
   "layouts": [
@@ -1452,6 +1464,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/decifrador"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/decifradorcesar"
     },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1515,6 +1531,9 @@
       },
       {
         "itemName": "Decifrador"
+      },
+      {
+        "itemName": "DecifradorCesar"
       },
       {
         "itemName": "Mensagens"

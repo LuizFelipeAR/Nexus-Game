@@ -49,7 +49,7 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 25,
+      "height": 70,
       "layer": "",
       "name": "TxtMoura",
       "persistentUuid": "6ad23651-6e9f-41ae-b200-8c5ed373197a",
@@ -590,7 +590,7 @@
                 "BtnTreino",
                 "Text",
                 "=",
-                "\"[ MISSÃO 0: TREINAMENTO ]\""
+                "\"[ MISSÃO 1: AULA DE CÉSAR (ÍRIS) ]\""
               ]
             }
           ]
@@ -738,7 +738,29 @@
                 "txtobjetivo",
                 "Text",
                 "=",
-                "\"OBJETIVO: 1) Faça o TREINAMENTO para aprender a decifrar. 2) Analise as EVIDÊNCIAS (cada mensagem usa um método diferente). 3) Descubra a senha e abra o notebook.\""
+                "\"OBJETIVO: 1) Aprenda a cifra de César com a ÍRIS no DECIFRADOR. 2) Decifre o bilhete, o lembrete e as notas. 3) Junte as partes e abra o notebook.\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtMoura",
+                "Text",
+                "=",
+                "\"ÍRIS (IA forense): \\\"Olá, analista. Sou a ÍRIS e vou te guiar no caso. Missão 1: aprender a cifra de César e decifrar as pistas do notebook.\\\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "BtnOkMoura",
+                "Text",
+                "=",
+                "\"[ COMEÇAR MISSÃO 1 ]\""
               ]
             }
           ]
@@ -888,6 +910,45 @@
             ""
           ]
         }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "fase",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "labAlvo",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"DecifradorCesar\"",
+                ""
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -991,39 +1052,9 @@
             "value": "SetNumberVariable"
           },
           "parameters": [
-            "treino",
+            "labAlvo",
             "=",
-            "1"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "treinoOk",
-            "=",
-            "0"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decEntrada",
-            "=",
-            "\"CFN WJOEP\""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "decModo",
-            "=",
-            "\"nenhum\""
+            "-1"
           ]
         },
         {
@@ -1032,7 +1063,7 @@
           },
           "parameters": [
             "",
-            "\"Decifrador\"",
+            "\"DecifradorCesar\"",
             ""
           ]
         }
