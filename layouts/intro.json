@@ -936,6 +936,16 @@
             "=",
             "0"
           ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "xorEtapa",
+            "=",
+            "0"
+          ]
         }
       ]
     },

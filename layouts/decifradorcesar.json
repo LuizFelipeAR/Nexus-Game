@@ -190,7 +190,7 @@
       "persistentUuid": "979b8c70-0768-43ac-9c28-a5bef5574db1",
       "width": 0,
       "x": 1000,
-      "y": 84,
+      "y": 86,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -200,14 +200,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 130,
+      "height": 180,
       "keepRatio": true,
       "layer": "",
       "name": "TxtIris",
       "persistentUuid": "d9d9da93-0d72-4ef8-847c-3385030dae9c",
-      "width": 1100,
+      "width": 1110,
       "x": 136,
-      "y": 122,
+      "y": 124,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -224,7 +224,7 @@
       "persistentUuid": "1f06b1ec-23a8-45d1-9706-17cd1a7cafba",
       "width": 0,
       "x": 136,
-      "y": 262,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -240,8 +240,8 @@
       "name": "BtnProximo",
       "persistentUuid": "4c5f9a2e-dee5-4ef4-b659-ac4b5a837b14",
       "width": 0,
-      "x": 330,
-      "y": 262,
+      "x": 340,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -258,7 +258,7 @@
       "persistentUuid": "072b9eeb-a9c8-4aeb-8b87-6616dab4b718",
       "width": 0,
       "x": 560,
-      "y": 262,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -274,8 +274,8 @@
       "name": "BtnRever",
       "persistentUuid": "811108a2-cc21-4a46-810a-8ec5ea5a6b58",
       "width": 0,
-      "x": 860,
-      "y": 262,
+      "x": 880,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -292,7 +292,7 @@
       "persistentUuid": "8d9c00c4-bf90-4dcb-9c91-055ad5b427ea",
       "width": 0,
       "x": 1060,
-      "y": 262,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -309,7 +309,7 @@
       "persistentUuid": "8b4faf68-f221-4234-a1a4-85701e89a979",
       "width": 0,
       "x": 136,
-      "y": 304,
+      "y": 356,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -325,8 +325,8 @@
       "name": "BtnMenos",
       "persistentUuid": "8de57b1f-99fb-4c20-b91f-586c9275f43b",
       "width": 0,
-      "x": 400,
-      "y": 298,
+      "x": 440,
+      "y": 350,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -342,8 +342,8 @@
       "name": "TxtK",
       "persistentUuid": "c8d3c470-1598-495e-a6ea-6b304ff67e90",
       "width": 0,
-      "x": 480,
-      "y": 298,
+      "x": 520,
+      "y": 350,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -359,8 +359,8 @@
       "name": "BtnMais",
       "persistentUuid": "ec24610e-9a16-4b63-aa56-01da509bcb5b",
       "width": 0,
-      "x": 530,
-      "y": 298,
+      "x": 570,
+      "y": 350,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -370,14 +370,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 80,
+      "height": 92,
       "keepRatio": true,
       "layer": "",
       "name": "TxtRoda",
       "persistentUuid": "f8dc3d45-421f-4ced-bdac-543faca401ea",
-      "width": 1100,
+      "width": 1110,
       "x": 136,
-      "y": 340,
+      "y": 392,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -394,7 +394,7 @@
       "persistentUuid": "284948fc-240c-4d1d-9b33-27027b714667",
       "width": 0,
       "x": 136,
-      "y": 432,
+      "y": 496,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -404,14 +404,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 38,
+      "height": 44,
       "keepRatio": true,
       "layer": "",
       "name": "CampoTeste",
       "persistentUuid": "ec8d34b8-ced5-48f2-ad73-7c4800bf6b40",
       "width": 340,
       "x": 136,
-      "y": 458,
+      "y": 522,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -421,14 +421,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 110,
+      "height": 140,
       "keepRatio": true,
       "layer": "",
       "name": "TxtTeste",
       "persistentUuid": "54c95023-b176-44bb-a259-1a4fc4beeb6c",
-      "width": 700,
+      "width": 720,
       "x": 520,
-      "y": 432,
+      "y": 496,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -438,14 +438,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 56,
+      "height": 60,
       "keepRatio": true,
       "layer": "",
       "name": "TxtDesafio",
       "persistentUuid": "71782a67-3359-46e6-aebf-880ab465ea95",
-      "width": 1100,
+      "width": 1110,
       "x": 136,
-      "y": 432,
+      "y": 492,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -462,7 +462,7 @@
       "persistentUuid": "e0c748ce-3cbd-4874-b9c1-25d1670797da",
       "width": 0,
       "x": 136,
-      "y": 494,
+      "y": 556,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -472,14 +472,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 40,
+      "height": 44,
       "keepRatio": true,
       "layer": "",
       "name": "CampoResposta",
       "persistentUuid": "dffc7d97-fa6a-428b-ab25-69f3ae781d45",
-      "width": 740,
+      "width": 480,
       "x": 136,
-      "y": 516,
+      "y": 580,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -495,8 +495,8 @@
       "name": "BtnConferir",
       "persistentUuid": "49fe570c-9a98-4a4e-9497-3ca8c514541c",
       "width": 0,
-      "x": 900,
-      "y": 518,
+      "x": 640,
+      "y": 584,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -506,14 +506,14 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 64,
+      "height": 46,
       "keepRatio": true,
       "layer": "",
       "name": "TxtFeedback",
       "persistentUuid": "53ab8bad-d7e3-404d-881f-882252122c67",
-      "width": 1100,
+      "width": 1110,
       "x": 136,
-      "y": 568,
+      "y": 632,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -523,14 +523,31 @@
       "angle": 0,
       "customSize": true,
       "depth": 0,
-      "height": 50,
+      "height": 130,
       "keepRatio": true,
       "layer": "",
-      "name": "TxtDica",
+      "name": "TxtDicaIris",
       "persistentUuid": "c22ba170-da18-4966-bf42-0a143b10fc1e",
-      "width": 1100,
-      "x": 136,
-      "y": 640,
+      "width": 390,
+      "x": 860,
+      "y": 492,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnDicaAnt",
+      "persistentUuid": "236a41da-3b3d-4981-bc8d-775f029bbe55",
+      "width": 0,
+      "x": 880,
+      "y": 310,
       "zOrder": 10,
       "numberProperties": [],
       "stringProperties": [],
@@ -614,7 +631,7 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 18,
+      "characterSize": 20,
       "color": {
         "r": 57,
         "g": 255,
@@ -638,7 +655,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 18,
+        "characterSize": 20,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -658,7 +675,7 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 20,
       "color": {
         "r": 255,
         "g": 255,
@@ -682,7 +699,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 20,
         "lineHeight": 0,
         "color": "255;255;255"
       }
@@ -702,7 +719,7 @@
       "string": "[ < ANTERIOR ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 22,
       "color": {
         "r": 57,
         "g": 255,
@@ -726,7 +743,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 22,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -746,7 +763,7 @@
       "string": "[ PRÓXIMO > ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 22,
       "color": {
         "r": 57,
         "g": 255,
@@ -770,7 +787,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 22,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -790,7 +807,7 @@
       "string": "[ IR PARA EVIDÊNCIAS ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 22,
       "color": {
         "r": 57,
         "g": 255,
@@ -814,7 +831,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 22,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -834,7 +851,7 @@
       "string": "[ REVER AULA ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 22,
       "color": {
         "r": 57,
         "g": 255,
@@ -858,7 +875,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 22,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -878,7 +895,7 @@
       "string": "[ DICA ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 22,
       "color": {
         "r": 57,
         "g": 255,
@@ -902,7 +919,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 22,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -922,7 +939,7 @@
       "string": "DISCO DE CÉSAR      k =",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 22,
       "color": {
         "r": 57,
         "g": 255,
@@ -946,7 +963,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 22,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -1098,7 +1115,7 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 18,
       "color": {
         "r": 255,
         "g": 255,
@@ -1122,7 +1139,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 18,
         "lineHeight": 0,
         "color": "255;255;255"
       }
@@ -1142,7 +1159,7 @@
       "string": "TESTE LIVRE (escreva uma palavra):",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 18,
       "color": {
         "r": 127,
         "g": 191,
@@ -1166,7 +1183,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 18,
         "lineHeight": 0,
         "color": "127;191;149"
       }
@@ -1183,7 +1200,7 @@
         "initialValue": "",
         "placeholder": "ex.: SOL",
         "fontResourceName": "",
-        "fontSize": 20,
+        "fontSize": 22,
         "inputType": "text",
         "textColor": "57;255;122",
         "fillColor": "0;0;0",
@@ -1215,7 +1232,7 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 20,
       "color": {
         "r": 255,
         "g": 255,
@@ -1239,7 +1256,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 20,
         "lineHeight": 0,
         "color": "255;255;255"
       }
@@ -1259,7 +1276,7 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 24,
       "color": {
         "r": 57,
         "g": 255,
@@ -1283,7 +1300,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 24,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -1303,7 +1320,7 @@
       "string": "SUA RESPOSTA (texto claro):",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 18,
       "color": {
         "r": 127,
         "g": 191,
@@ -1327,7 +1344,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 18,
         "lineHeight": 0,
         "color": "127;191;149"
       }
@@ -1344,7 +1361,7 @@
         "initialValue": "",
         "placeholder": "escreva aqui a mensagem decifrada",
         "fontResourceName": "",
-        "fontSize": 20,
+        "fontSize": 22,
         "inputType": "text",
         "textColor": "57;255;122",
         "fillColor": "0;0;0",
@@ -1376,7 +1393,7 @@
       "string": "[ CONFERIR ]",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 22,
+      "characterSize": 24,
       "color": {
         "r": 57,
         "g": 255,
@@ -1400,7 +1417,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 22,
+        "characterSize": 24,
         "lineHeight": 0,
         "color": "57;255;122"
       }
@@ -1420,7 +1437,7 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 18,
       "color": {
         "r": 255,
         "g": 255,
@@ -1444,7 +1461,7 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 18,
         "lineHeight": 0,
         "color": "255;255;255"
       }
@@ -1453,7 +1470,7 @@
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "TxtDica",
+      "name": "TxtDicaIris",
       "persistentUuid": "f4267379-697f-4864-a6e0-3b335a090d6b",
       "smoothed": true,
       "type": "TextObject::Text",
@@ -1464,11 +1481,11 @@
       "string": "",
       "font": "assets/fontes/ShareTechMono-Regular.ttf",
       "textAlignment": "left",
-      "characterSize": 16,
+      "characterSize": 17,
       "color": {
-        "r": 127,
-        "g": 191,
-        "b": 149
+        "r": 255,
+        "g": 210,
+        "b": 80
       },
       "content": {
         "bold": false,
@@ -1488,9 +1505,53 @@
         "font": "assets/fontes/ShareTechMono-Regular.ttf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 16,
+        "characterSize": 17,
         "lineHeight": 0,
-        "color": "127;191;149"
+        "color": "255;210;80"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnDicaAnt",
+      "persistentUuid": "d034a4be-6c93-4f72-a2e1-832826f51b70",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ < DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ < DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
       }
     }
   ],
@@ -1564,7 +1625,10 @@
         "objectName": "TxtFeedback"
       },
       {
-        "objectName": "TxtDica"
+        "objectName": "TxtDicaIris"
+      },
+      {
+        "objectName": "BtnDicaAnt"
       }
     ]
   },
@@ -2035,6 +2099,61 @@
             "value": "IsCursorOnObject"
           },
           "parameters": [
+            "BtnDicaAnt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnDicaAnt"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"dicaAnt\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
             "BtnRever",
             "",
             "",
@@ -2219,6 +2338,7 @@
         "}",
         "if (acao === \"ant\" && etapa >= 2 && etapa <= 4) { irPara(etapa - 1); v.get(\"som\").setString(\"clique\"); }",
         "if (acao === \"rever\" && etapa === 8) { irPara(1); v.get(\"feedback\").setString(\"\"); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"dicaAnt\" && N(\"nivel\") > 1) { v.get(\"nivel\").setNumber(N(\"nivel\") - 1); v.get(\"som\").setString(\"clique\"); }",
         "if (acao === \"dica\" && D[etapa] && N(\"nivel\") < 3) { v.get(\"nivel\").setNumber(N(\"nivel\") + 1); v.get(\"som\").setString(\"clique\"); }",
         "",
         "// lembrete/notas ja decifrados: volta ao painel",
@@ -2337,7 +2457,8 @@
         "  13: [\"3 - 10 = -7. Negativo: some 26.\", \"Coloque esse k no disco.\", \"A primeira palavra é a mesma do lembrete.txt.\"]",
         "};",
         "const nv = N(\"nivel\");",
-        "v.get(\"tDica\").setString(D[etapa] && nv > 0 ? \"DICA \" + nv + \"/3: \" + DICA[etapa][nv - 1] : \"\");",
+        "const wrapD = (t) => { const out = []; let cur = \"\"; String(t).split(\" \").forEach((w) => { if (cur.length && (cur + \" \" + w).length > 38) { out.push(cur); cur = w; } else cur = cur.length ? cur + \" \" + w : w; }); out.push(cur); return out.join(\"\\n\"); };",
+        "v.get(\"tDica\").setString(D[etapa] && nv > 0 ? \"DICA \" + nv + \" de 3\\n\" + wrapD(DICA[etapa][nv - 1]) : \"\");",
         "",
         "// ---------- o que aparece em cada etapa ----------",
         "const aula = etapa >= 1 && etapa <= 4;",
@@ -2346,10 +2467,17 @@
         "vis(\"BtnProximo\", aula);",
         "vis(\"BtnEvid\", etapa === 8);",
         "vis(\"BtnRever\", etapa === 8);",
-        "vis(\"BtnDica\", resolve);",
-        "vis(\"TxtDica\", resolve);",
+        "vis(\"BtnDica\", resolve && N(\"nivel\") < 3);",
+        "vis(\"BtnDicaAnt\", resolve && N(\"nivel\") > 1);",
+        "runtimeScene.getObjects(\"BtnDica\").forEach((o) => o.setString(N(\"nivel\") === 0 ? \"[ DICA ]\" : \"[ DICA > ]\"));",
+        "vis(\"TxtDicaIris\", resolve);",
         "[\"TxtRotTeste\", \"CampoTeste\", \"TxtTeste\"].forEach((n) => vis(n, aula));",
         "[\"TxtDesafio\", \"TxtRotResp\", \"CampoResposta\", \"BtnConferir\"].forEach((n) => vis(n, resolve));",
+        "",
+        "// ---------- quebra de linha (textos maiores) ----------",
+        "const wrap = (t, n) => String(t).split(\"\\n\").map((l) => { const out = []; let cur = \"\"; l.split(\" \").forEach((w) => { if (cur.length && (cur + \" \" + w).length > n) { out.push(cur); cur = w; } else cur = cur.length ? cur + \" \" + w : w; }); out.push(cur); return out.join(\"\\n\"); }).join(\"\\n\");",
+        "v.get(\"tIris\").setString(wrap(S(\"tIris\"), 88));",
+        "v.get(\"feedback\").setString(wrap(S(\"feedback\"), 105));",
         ""
       ],
       "parameterObjects": "",
@@ -2455,7 +2583,7 @@
             "value": "TextContainerCapability::TextContainerBehavior::SetValue"
           },
           "parameters": [
-            "TxtDica",
+            "TxtDicaIris",
             "Text",
             "=",
             "VariableString(tDica)"

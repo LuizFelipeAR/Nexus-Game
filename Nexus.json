@@ -1442,6 +1442,18 @@
       "persistentUuid": "fa9bd68c-f469-4cec-b87b-c91b77ea22ab",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "xorEtapa",
+      "persistentUuid": "c93924d8-16b0-420b-ae25-d91ac1b8d2f6",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "lupaBytes",
+      "persistentUuid": "e445926c-9ede-4c3d-8a28-b1c1ad90d313",
+      "type": "string",
+      "value": ""
     }
   ],
   "layouts": [
@@ -1468,6 +1480,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/decifradorcesar"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/labxor"
     },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1534,6 +1550,9 @@
       },
       {
         "itemName": "DecifradorCesar"
+      },
+      {
+        "itemName": "LabXor"
       },
       {
         "itemName": "Mensagens"

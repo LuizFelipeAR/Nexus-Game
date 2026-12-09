@@ -1,0 +1,3381 @@
+{
+  "b": 255,
+  "disableInputWhenNotFocused": true,
+  "mangledName": "LabXor",
+  "name": "LabXor",
+  "r": 247,
+  "renderer3DWorldScale": 100,
+  "standardSortMethod": true,
+  "stopSoundsOnStartup": true,
+  "title": "",
+  "v": 249,
+  "uiSettings": {
+    "grid": false,
+    "gridType": "rectangular",
+    "gridWidth": 32,
+    "gridHeight": 32,
+    "gridDepth": 32,
+    "gridOffsetX": 0,
+    "gridOffsetY": 0,
+    "gridOffsetZ": 0,
+    "gridColor": 10401023,
+    "gridAlpha": 0.8,
+    "snap": false,
+    "zoomFactor": 0.44819780454103597,
+    "windowMask": false,
+    "selectedLayer": "",
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
+  },
+  "objectsGroups": [],
+  "variables": [
+    {
+      "name": "etapa",
+      "persistentUuid": "c9c2fda7-f3e5-4466-b44f-a3b4c766e213",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "nivel",
+      "persistentUuid": "4bff3d55-e50f-4ec6-b633-03cb167dc2f5",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "iniciado",
+      "persistentUuid": "620280b5-93a5-46f2-becc-a66d87029473",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "limpar",
+      "persistentUuid": "c05d420f-8a5a-41ff-86c0-97afe10ead1b",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "bitX",
+      "persistentUuid": "61ce6f53-7c56-4924-8f3e-c122b438ed97",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "acao",
+      "persistentUuid": "ddc0a705-e174-4cc6-b8ec-4a751688d69e",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "som",
+      "persistentUuid": "f23f26f2-069d-42b4-b9df-9dcff7c219fb",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "teste",
+      "persistentUuid": "67ffcb45-6e33-405d-8d80-07b23f4cef51",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "resposta",
+      "persistentUuid": "ad90a99a-aac1-451d-9aa3-b016e996dd34",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "rbits",
+      "persistentUuid": "91685786-6a31-4a1d-8e80-82e5b6b20118",
+      "type": "string",
+      "value": "00000000"
+    },
+    {
+      "name": "feedback",
+      "persistentUuid": "a9bc413c-6a6a-430b-bf7f-140bd23348a3",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tIris",
+      "persistentUuid": "5dc20503-56f0-44e6-b736-528569a58c4d",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tEtapa",
+      "persistentUuid": "5b6ed18a-498e-4a50-b856-c45b3ee90c17",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tTeste",
+      "persistentUuid": "399ac10c-3504-4375-afa8-0062acc083e5",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tDesafio",
+      "persistentUuid": "c2f76fbf-9e65-4746-8326-4865c68c8347",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "tDica",
+      "persistentUuid": "daf02252-c191-4a03-9efe-bfe64283b3dd",
+      "type": "string",
+      "value": ""
+    }
+  ],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 640,
+      "keepRatio": true,
+      "layer": "",
+      "name": "JanLab",
+      "persistentUuid": "4a495ff3-b943-4ee2-8909-87a97e7f9374",
+      "width": 1152,
+      "x": 112,
+      "y": 64,
+      "zOrder": 0,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtLabTitulo",
+      "persistentUuid": "6741a057-a834-41f7-83f3-7b69044b782a",
+      "width": 0,
+      "x": 136,
+      "y": 78,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtEtapa",
+      "persistentUuid": "d2d559b6-2cfb-499a-ae29-4d802a9d983d",
+      "width": 0,
+      "x": 1000,
+      "y": 86,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 180,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtIris",
+      "persistentUuid": "ae6b24b4-f95e-4c7d-836a-7d95dfdbad81",
+      "width": 1110,
+      "x": 136,
+      "y": 124,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnAnterior",
+      "persistentUuid": "7828d090-f6dd-4132-bfa4-b01719d18ad3",
+      "width": 0,
+      "x": 136,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnProximo",
+      "persistentUuid": "1bbaf22a-696f-4034-abc1-116bb6080292",
+      "width": 0,
+      "x": 340,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnEvid",
+      "persistentUuid": "ee5c8a88-e70d-4325-9637-8055c1849847",
+      "width": 0,
+      "x": 560,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnRever",
+      "persistentUuid": "34fe1aad-3a6a-425e-98b4-7185f236c6ef",
+      "width": 0,
+      "x": 880,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnDica",
+      "persistentUuid": "90d15ce9-17b5-4010-909e-a819da70cd9f",
+      "width": 0,
+      "x": 1060,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotTeste",
+      "persistentUuid": "ee3b5abb-adb9-45ed-9dac-988e77f81fe4",
+      "width": 0,
+      "x": 136,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 44,
+      "keepRatio": true,
+      "layer": "",
+      "name": "CampoTeste",
+      "persistentUuid": "4bba5eb7-6b4c-4c09-a102-6d639987f671",
+      "width": 180,
+      "x": 136,
+      "y": 388,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 130,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtTeste",
+      "persistentUuid": "47fe5e83-fb9a-4637-a6bd-836d9bdca21a",
+      "width": 860,
+      "x": 380,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotC",
+      "persistentUuid": "68e571c6-1266-4691-9178-53ae15e9ffb2",
+      "width": 0,
+      "x": 136,
+      "y": 392,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotK",
+      "persistentUuid": "23edb0a1-36d2-4100-bb5b-5753476ec47b",
+      "width": 0,
+      "x": 136,
+      "y": 442,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotR",
+      "persistentUuid": "35849dcf-9b38-4a84-8b23-b82b1d9bda89",
+      "width": 0,
+      "x": 136,
+      "y": 492,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 80,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtDesafio",
+      "persistentUuid": "d3c38069-3a1c-4102-95f3-5a37aff5a388",
+      "width": 740,
+      "x": 136,
+      "y": 364,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtRotResp",
+      "persistentUuid": "c4314c39-2c26-4f5a-aecc-fe53fadabee5",
+      "width": 0,
+      "x": 136,
+      "y": 458,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 44,
+      "keepRatio": true,
+      "layer": "",
+      "name": "CampoResposta",
+      "persistentUuid": "ddca497f-4058-46c1-840c-986d90f4b909",
+      "width": 300,
+      "x": 136,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnConferir",
+      "persistentUuid": "2eadd313-ce00-4ba0-bc1f-a836c07033ba",
+      "width": 0,
+      "x": 136,
+      "y": 548,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 80,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtFeedback",
+      "persistentUuid": "7c6affac-5387-41b2-bbfd-09f583f3ae55",
+      "width": 740,
+      "x": 136,
+      "y": 596,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 150,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtDicaIris",
+      "persistentUuid": "890ee3b0-7951-46fe-914d-4829fa8b963d",
+      "width": 350,
+      "x": 900,
+      "y": 548,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "337fe6de-19db-4824-a6d3-568dddb95b4e",
+      "width": 0,
+      "x": 322,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "1c6248a5-fde8-407f-8e2a-67c4e1c2b139",
+      "width": 0,
+      "x": 388,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "c593a717-2d0c-44ed-9b40-6307d0d4ec0e",
+      "width": 0,
+      "x": 454,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "da3932c9-a846-4267-bc4c-8f7228206244",
+      "width": 0,
+      "x": 520,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "fe4a31df-45ce-4b4a-aaa2-a2de2b4dc8db",
+      "width": 0,
+      "x": 586,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "e82468ef-17ad-4306-baa5-97fe63fcf280",
+      "width": 0,
+      "x": 652,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "2a031d24-0181-4f85-ab07-70724212b5b2",
+      "width": 0,
+      "x": 718,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtPeso",
+      "persistentUuid": "44a6bdd8-be74-4468-bf1c-6d590a98ff60",
+      "width": 0,
+      "x": 784,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "3828ec06-5be3-484f-97a9-4ed13f47c48d",
+      "width": 0,
+      "x": 320,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "5ca06906-6de1-401b-bc86-c472895ee8e1",
+      "width": 0,
+      "x": 386,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "e3153b79-867d-499a-bfdd-99b79dc23dc1",
+      "width": 0,
+      "x": 452,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "c84b37ef-4004-4317-98a9-3e18e1747037",
+      "width": 0,
+      "x": 518,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "72005263-5d9e-4611-869d-97b811f2a364",
+      "width": 0,
+      "x": 584,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "4761d50d-2c70-40c2-a91b-6f88e6e6b8e5",
+      "width": 0,
+      "x": 650,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "d591de12-fde5-4e4c-b208-e15875172ccd",
+      "width": 0,
+      "x": 716,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitC",
+      "persistentUuid": "b54dab26-f442-40c3-8317-3d988a7d4dd3",
+      "width": 0,
+      "x": 782,
+      "y": 384,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "1055b5bd-7e5a-4f39-b131-2be84502d726",
+      "width": 0,
+      "x": 320,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "40bf1e38-04f7-4541-a8b6-93221df3255c",
+      "width": 0,
+      "x": 386,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "9ae7fb14-a165-48c7-a140-a159b5705994",
+      "width": 0,
+      "x": 452,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "29e34288-b0b5-45fc-9666-20757fc24525",
+      "width": 0,
+      "x": 518,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "49200920-1194-420f-8e2b-467ed371770d",
+      "width": 0,
+      "x": 584,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "feba3544-83e6-47bf-b8b0-5f026dc9da88",
+      "width": 0,
+      "x": 650,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "dbf989c1-551d-45a9-932d-ed914d1cc526",
+      "width": 0,
+      "x": 716,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitK",
+      "persistentUuid": "92b7a0f3-7148-4d98-994f-388629fb3c22",
+      "width": 0,
+      "x": 782,
+      "y": 434,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "5becccb7-9352-4fba-af9c-891b132b9db1",
+      "width": 0,
+      "x": 320,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "376de754-e73a-4964-85c6-f03e2c8e36ab",
+      "width": 0,
+      "x": 386,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "868b7546-07ad-4b10-97cb-ee7941dfab6d",
+      "width": 0,
+      "x": 452,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "f516ccc1-9630-4919-aa2d-865d507147e6",
+      "width": 0,
+      "x": 518,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "aae22bb7-1f28-4e3a-a3b5-147f2b968185",
+      "width": 0,
+      "x": 584,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "d7038bfc-b25d-4192-a409-7f052b1544b0",
+      "width": 0,
+      "x": 650,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "c3421eb0-51f2-45cd-86b5-8759f151d90e",
+      "width": 0,
+      "x": 716,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BitR",
+      "persistentUuid": "360dbade-227f-4b27-847c-81fccb273b20",
+      "width": 0,
+      "x": 782,
+      "y": 484,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "TxtAlfabeto",
+      "persistentUuid": "2d35c78c-0a00-49b8-9eb1-a84b60334f3f",
+      "width": 0,
+      "x": 900,
+      "y": 360,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "depth": 0,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "BtnDicaAnt",
+      "persistentUuid": "dda591dd-295d-4c3a-a196-69013ebba972",
+      "width": 0,
+      "x": 880,
+      "y": 310,
+      "zOrder": 10,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
+  "objects": [
+    {
+      "assetStoreId": "",
+      "bottomMargin": 6,
+      "height": 32,
+      "leftMargin": 6,
+      "name": "JanLab",
+      "persistentUuid": "55caf3ba-0120-4340-a761-55bf76e8fcdc",
+      "rightMargin": 6,
+      "texture": "assets/imagens/painel.png",
+      "tiled": false,
+      "topMargin": 6,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 32,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtLabTitulo",
+      "persistentUuid": "47743c69-a353-4b8e-a841-9a326a24b291",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "DECIFRADOR  |  LABORATÓRIO XOR",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 26,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "DECIFRADOR  |  LABORATÓRIO XOR",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 26,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtEtapa",
+      "persistentUuid": "504dd459-670e-48b2-bf21-004309ce0bcb",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtIris",
+      "persistentUuid": "5c6327f6-b5cf-4ba8-a434-37bc294aa64a",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnAnterior",
+      "persistentUuid": "67f5e872-def2-48d0-ab3a-ce166d8a433b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ < ANTERIOR ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ < ANTERIOR ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnProximo",
+      "persistentUuid": "715e4b0f-48a6-4d76-a049-7474c03c0458",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ PRÓXIMO > ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ PRÓXIMO > ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnEvid",
+      "persistentUuid": "912761ee-f4f5-455b-aff7-4ae02d51ec6e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ IR PARA EVIDÊNCIAS ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ IR PARA EVIDÊNCIAS ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnRever",
+      "persistentUuid": "5dd8956d-0c9d-4281-93d3-81281b828504",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ REVER AULA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ REVER AULA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnDica",
+      "persistentUuid": "3b824e92-9cea-4cc1-b947-336c40d4b72e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotTeste",
+      "persistentUuid": "2b5df97e-bc2d-4f36-aef4-eec3bccad2a9",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "TESTE LIVRE (2 letras):",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "TESTE LIVRE (2 letras):",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoTeste",
+      "persistentUuid": "ca167ba4-1ece-441c-b447-f31e52491ee8",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "ex.: AK",
+        "fontResourceName": "",
+        "fontSize": 22,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": "2"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtTeste",
+      "persistentUuid": "72b5e9b3-5434-4bdf-a9c4-6cc29f73b371",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtPeso",
+      "persistentUuid": "467e9f77-d22e-48bc-94c3-37159fee9521",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 15,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 15,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotC",
+      "persistentUuid": "081d9588-a9ae-49fe-a8cc-fd802ab374ea",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "CIFRADO",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "CIFRADO",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotK",
+      "persistentUuid": "46875ae5-3fce-4c26-8b36-ef28a2ff717b",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "CHAVE (K)",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "CHAVE (K)",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotR",
+      "persistentUuid": "8c39fd04-f700-4c68-88b8-1f1e0a5f5e6e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "XOR (clique)",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "XOR (clique)",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BitC",
+      "persistentUuid": "b2865056-60b2-4b2d-adfb-25a8209512ab",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "0",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 34,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "0",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 34,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BitK",
+      "persistentUuid": "acabc446-a8a5-4792-a0d4-2b042b7ef93e",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "0",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 34,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "0",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 34,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BitR",
+      "persistentUuid": "9226fc1a-8bcf-494e-82c0-acce07c8dfcd",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "0",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 34,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "0",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 34,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtDesafio",
+      "persistentUuid": "8d4bd7a5-74da-448b-b797-0775cf448586",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 28,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 28,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtRotResp",
+      "persistentUuid": "a0ee69a3-fe9b-4ebd-b87d-c15fc86aac3c",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "SUA RESPOSTA (letra):",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 127,
+        "g": 191,
+        "b": 149
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "SUA RESPOSTA (letra):",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "127;191;149"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "name": "CampoResposta",
+      "persistentUuid": "2313677a-bfef-4b58-a539-e2cdfbcdd369",
+      "type": "TextInput::TextInputObject",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "initialValue": "",
+        "placeholder": "letra",
+        "fontResourceName": "",
+        "fontSize": 22,
+        "inputType": "text",
+        "textColor": "57;255;122",
+        "fillColor": "0;0;0",
+        "fillOpacity": 255,
+        "borderColor": "57;255;122",
+        "borderOpacity": 255,
+        "borderWidth": 2,
+        "readOnly": false,
+        "disabled": false,
+        "spellCheck": false,
+        "paddingX": 2,
+        "paddingY": 1,
+        "textAlign": "left",
+        "maxLength": "10"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnConferir",
+      "persistentUuid": "e60347e6-c914-45ec-8c71-e8e46e1da7a3",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ CONFERIR ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 24,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ CONFERIR ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 24,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtFeedback",
+      "persistentUuid": "8e0f8bc6-1bd7-4209-87cc-994cdbd44e73",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtDicaIris",
+      "persistentUuid": "68e3d713-cd2b-4a48-94de-e7552351bf82",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 17,
+      "color": {
+        "r": 255,
+        "g": 210,
+        "b": 80
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 17,
+        "lineHeight": 0,
+        "color": "255;210;80"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TxtAlfabeto",
+      "persistentUuid": "2c7fbfa2-087d-4391-b410-749f8359ffeb",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "TABELA (A = 65 ... Z = 90)\nA 65  B 66  C 67  D 68  E 69\nF 70  G 71  H 72  I 73  J 74\nK 75  L 76  M 77  N 78  O 79\nP 80  Q 81  R 82  S 83  T 84\nU 85  V 86  W 87  X 88  Y 89\nZ 90",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 210,
+        "b": 80
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "TABELA (A = 65 ... Z = 90)\nA 65  B 66  C 67  D 68  E 69\nF 70  G 71  H 72  I 73  J 74\nK 75  L 76  M 77  N 78  O 79\nP 80  Q 81  R 82  S 83  T 84\nU 85  V 86  W 87  X 88  Y 89\nZ 90",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;210;80"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "BtnDicaAnt",
+      "persistentUuid": "b118675f-ad71-41e2-91d8-ddbfc740ff89",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "[ < DICA ]",
+      "font": "assets/fontes/ShareTechMono-Regular.ttf",
+      "textAlignment": "left",
+      "characterSize": 22,
+      "color": {
+        "r": 57,
+        "g": 255,
+        "b": 122
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "[ < DICA ]",
+        "font": "assets/fontes/ShareTechMono-Regular.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 22,
+        "lineHeight": 0,
+        "color": "57;255;122"
+      }
+    }
+  ],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "JanLab"
+      },
+      {
+        "objectName": "TxtLabTitulo"
+      },
+      {
+        "objectName": "TxtEtapa"
+      },
+      {
+        "objectName": "TxtIris"
+      },
+      {
+        "objectName": "BtnAnterior"
+      },
+      {
+        "objectName": "BtnProximo"
+      },
+      {
+        "objectName": "BtnEvid"
+      },
+      {
+        "objectName": "BtnRever"
+      },
+      {
+        "objectName": "BtnDica"
+      },
+      {
+        "objectName": "TxtRotTeste"
+      },
+      {
+        "objectName": "CampoTeste"
+      },
+      {
+        "objectName": "TxtTeste"
+      },
+      {
+        "objectName": "TxtPeso"
+      },
+      {
+        "objectName": "TxtRotC"
+      },
+      {
+        "objectName": "TxtRotK"
+      },
+      {
+        "objectName": "TxtRotR"
+      },
+      {
+        "objectName": "BitC"
+      },
+      {
+        "objectName": "BitK"
+      },
+      {
+        "objectName": "BitR"
+      },
+      {
+        "objectName": "TxtDesafio"
+      },
+      {
+        "objectName": "TxtRotResp"
+      },
+      {
+        "objectName": "CampoResposta"
+      },
+      {
+        "objectName": "BtnConferir"
+      },
+      {
+        "objectName": "TxtFeedback"
+      },
+      {
+        "objectName": "TxtDicaIris"
+      },
+      {
+        "objectName": "TxtAlfabeto"
+      },
+      {
+        "objectName": "BtnDicaAnt"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "LABORATÓRIO XOR (Fase 2 nova): aula -> teste livre -> prática (clicar bits) -> binário em letra. Lógica no JavaScript abaixo.",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"BarraNexus\"",
+            "0",
+            "0",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+          },
+          "parameters": [
+            "",
+            "\"PopupAprende\"",
+            "0",
+            "0",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "iniciado",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Barra"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Link",
+      "include": {
+        "includeConfig": 0
+      },
+      "target": "NAV_Popup"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "teste",
+            "=",
+            "CampoTeste.Text()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "resposta",
+            "=",
+            "CampoResposta.Text()"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "Cliques: cada botão só avisa a ação; o JavaScript decide o que fazer",
+      "comment2": ""
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnProximo",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnProximo"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"prox\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnAnterior",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnAnterior"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"ant\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnConferir",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnConferir"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"conferir\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnDica",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnDica"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"dica\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnDicaAnt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnDicaAnt"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"dicaAnt\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnRever",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnRever"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"rever\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BitR",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BitR"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "bitX",
+            "=",
+            "BitR.X()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "acao",
+            "=",
+            "\"bit\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "IsCursorOnObject"
+          },
+          "parameters": [
+            "BtnEvid",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Visible"
+          },
+          "parameters": [
+            "BtnEvid"
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "popupAtivo",
+            "=",
+            "0"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Scene"
+          },
+          "parameters": [
+            "",
+            "\"Evidencias\"",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::JsCode",
+      "inlineCode": [
+        "const v = runtimeScene.getVariables();",
+        "const gv = runtimeScene.getGame().getVariables();",
+        "const S = (n) => v.get(n).getAsString();",
+        "const N = (n) => v.get(n).getAsNumber();",
+        "const GN = (n) => gv.get(n).getAsNumber();",
+        "const bin8 = (n) => { let s = (n & 255).toString(2); while (s.length < 8) s = \"0\" + s; return s; };",
+        "const vis = (nome, on) => runtimeScene.getObjects(nome).forEach((o) => o.hide(!on));",
+        "const porX = (nome) => runtimeScene.getObjects(nome).slice().sort((a, b) => a.getX() - b.getX());",
+        "const avancaGlobal = (e) => { if (GN(\"xorEtapa\") < e) gv.get(\"xorEtapa\").setNumber(e); };",
+        "const irPara = (e) => { v.get(\"etapa\").setNumber(e); v.get(\"nivel\").setNumber(0); v.get(\"limpar\").setNumber(1); v.get(\"rbits\").setString(\"00000000\"); };",
+        "",
+        "// Praticas: 5 = XOR de 1 byte (bits), 6 = binario -> letra (digitar)",
+        "const P = {",
+        "  5: { c: 0x07, k: \"K\" },     // 00000111 XOR 01001011 = 01001100 = 76 = L",
+        "  6: { bin: \"01010011\", letra: \"S\" }  // 64 + 16 + 2 + 1 = 83 = S",
+        "};",
+        "",
+        "if (N(\"iniciado\") === 0) {",
+        "  v.get(\"iniciado\").setNumber(1);",
+        "  if (GN(\"xorEtapa\") < 1) gv.get(\"xorEtapa\").setNumber(1);",
+        "  let e = GN(\"xorEtapa\");",
+        "  if (GN(\"labAlvo\") === -1) e = 1;",
+        "  if (GN(\"labAlvo\") === 4) e = GN(\"p_steg\") === 1 ? 8 : 20;  // bytes trazidos da Lupa",
+        "  gv.get(\"labAlvo\").setNumber(0);",
+        "  irPara(e);",
+        "  v.get(\"feedback\").setString(\"\");",
+        "}",
+        "",
+        "let etapa = N(\"etapa\");",
+        "const acao = S(\"acao\");",
+        "v.get(\"acao\").setString(\"\");",
+        "",
+        "if (acao === \"prox\" && etapa >= 1 && etapa <= 4) {",
+        "  let e = etapa + 1;",
+        "  if (etapa === 4 && GN(\"xorEtapa\") >= 8) e = 8;",
+        "  avancaGlobal(Math.min(e, 5));",
+        "  irPara(e); v.get(\"feedback\").setString(\"\"); v.get(\"som\").setString(\"clique\");",
+        "}",
+        "if (acao === \"ant\" && etapa >= 2 && etapa <= 4) { irPara(etapa - 1); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"rever\" && etapa === 8) { irPara(1); v.get(\"feedback\").setString(\"\"); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"dicaAnt\" && N(\"nivel\") > 1) { v.get(\"nivel\").setNumber(N(\"nivel\") - 1); v.get(\"som\").setString(\"clique\"); }",
+        "if (acao === \"dica\" && (P[etapa] || etapa === 20) && N(\"nivel\") < 3) { v.get(\"nivel\").setNumber(N(\"nivel\") + 1); v.get(\"som\").setString(\"clique\"); }",
+        "",
+        "// clique num bit do resultado (o evento guarda o X do bit clicado)",
+        "if (acao === \"bit\" && etapa === 5) {",
+        "  const xs = porX(\"BitR\").map((o) => o.getX());",
+        "  const i = xs.indexOf(N(\"bitX\"));",
+        "  if (i >= 0) {",
+        "    const b = S(\"rbits\").split(\"\");",
+        "    b[i] = b[i] === \"1\" ? \"0\" : \"1\";",
+        "    v.get(\"rbits\").setString(b.join(\"\"));",
+        "    v.get(\"som\").setString(\"clique\");",
+        "  }",
+        "}",
+        "",
+        "if (acao === \"conferir\" && etapa === 5) {",
+        "  const p = P[5];",
+        "  const certo = bin8(p.c ^ p.k.charCodeAt(0));",
+        "  const r = S(\"rbits\");",
+        "  if (r === certo) {",
+        "    v.get(\"som\").setString(\"ok\");",
+        "    v.get(\"feedback\").setString(\"CORRETO! 00000111 XOR 01001011 = 01001100 = 64 + 8 + 4 = 76 = L. Agora converta binário em letra sozinho.\");",
+        "    avancaGlobal(6); irPara(6);",
+        "  } else {",
+        "    v.get(\"som\").setString(\"erro\");",
+        "    let i = 0; while (r[i] === certo[i]) i++;",
+        "    const pesos = [128, 64, 32, 16, 8, 4, 2, 1];",
+        "    const c = bin8(p.c)[i], k = bin8(p.k.charCodeAt(0))[i];",
+        "    let errados = 0; for (let j = 0; j < 8; j++) if (r[j] !== certo[j]) errados++;",
+        "    v.get(\"feedback\").setString(errados + \" bit(s) errado(s). Veja a coluna \" + (i + 1) + \" (vale \" + pesos[i] + \"): cifrado \" + c + \" e chave \" + k + \". Eles são iguais ou diferentes?\");",
+        "  }",
+        "}",
+        "if (acao === \"conferir\" && etapa === 6) {",
+        "  const resp = S(\"resposta\").toUpperCase().replace(/[^A-Z]/g, \"\");",
+        "  if (!resp.length) v.get(\"feedback\").setString(\"Escreva a letra no campo RESPOSTA.\");",
+        "  else if (resp === P[6].letra) {",
+        "    v.get(\"som\").setString(\"ok\");",
+        "    gv.get(\"popupTitulo\").setString(\"XOR = soma mod 2\");",
+        "    gv.get(\"popupTexto\").setString(\"XOR é a soma bit a bit em mod 2: 1 + 1 = 2, e 2 mod 2 = 0. Como (A XOR K) XOR K = A, a MESMA chave cifra e decifra: é uma cifra SIMÉTRICA. Quem tem a chave lê tudo; sem ela, os bytes não viram palavra.\");",
+        "    gv.get(\"popupAtivo\").setNumber(1);",
+        "    gv.get(\"licoes\").setString(gv.get(\"licoes\").getAsString() + \"- XOR: soma mod 2, chave simétrica\\n\");",
+        "    v.get(\"feedback\").setString(\"CORRETO! 01010011 = 64 + 16 + 2 + 1 = 83 = S. Treino concluído.\");",
+        "    avancaGlobal(8); irPara(8);",
+        "  } else {",
+        "    v.get(\"som\").setString(\"erro\");",
+        "    v.get(\"feedback\").setString(\"Ainda não. Some só os pesos onde o bit é 1 (128 64 32 16 8 4 2 1) e depois ache a letra: A = 65, B = 66 ... Z = 90.\");",
+        "  }",
+        "}",
+        "if (acao === \"conferir\" && etapa === 20) {",
+        "  const resp = S(\"resposta\").toUpperCase().replace(/[^A-Z]/g, \"\");",
+        "  const certo = \"HELIOS\";",
+        "  if (!resp.length) v.get(\"feedback\").setString(\"Escreva a palavra de 6 letras no campo RESPOSTA.\");",
+        "  else if (resp === certo) {",
+        "    v.get(\"som\").setString(\"ok\");",
+        "    if (GN(\"p_steg\") === 0) {",
+        "      gv.get(\"p_steg\").setNumber(1);",
+        "      gv.get(\"dossieTexto\").setString(gv.get(\"dossieTexto\").getAsString() + \"- ponte.png (esteganografia): HELIOS\\n\");",
+        "      gv.get(\"popupTitulo\").setString(\"Esteganografia\");",
+        "      gv.get(\"popupTexto\").setString(\"Esconde a EXISTÊNCIA da mensagem (aqui, em pixels da imagem). Criptografia esconde o CONTEÚDO. O ideal é combinar as duas.\");",
+        "      gv.get(\"popupAtivo\").setNumber(1);",
+        "      gv.get(\"licoes\").setString(gv.get(\"licoes\").getAsString() + \"- Esteganografia\\n\");",
+        "    }",
+        "    v.get(\"feedback\").setString(\"CORRETO! Os bytes formam HELIOS. Salvo no DOSSIÊ.\");",
+        "    irPara(8);",
+        "  } else {",
+        "    v.get(\"som\").setString(\"erro\");",
+        "    let ok = 0; for (let i = 0; i < Math.min(resp.length, 6); i++) if (resp[i] === certo[i]) ok++;",
+        "    gv.get(\"trace\").setNumber(GN(\"trace\") + 5);",
+        "    v.get(\"feedback\").setString(ok + \" de 6 letras certas. Confira a conversão de cada byte. TRACE +5%.\");",
+        "  }",
+        "}",
+        "etapa = N(\"etapa\");",
+        "",
+        "// ---------- linhas de bits ----------",
+        "let linhaC = \"\", linhaK = \"\";",
+        "if (etapa === 5) { linhaC = bin8(P[5].c); linhaK = bin8(P[5].k.charCodeAt(0)); }",
+        "const preenche = (nome, bits, cor) => porX(nome).forEach((o, i) => { o.setString(bits ? bits[i] : \"\"); if (cor) o.setColor(cor); });",
+        "preenche(\"BitC\", linhaC);",
+        "preenche(\"BitK\", linhaK);",
+        "porX(\"TxtPeso\").forEach((o, i) => o.setString(String([128, 64, 32, 16, 8, 4, 2, 1][i])));",
+        "preenche(\"BitR\", etapa === 5 ? S(\"rbits\") : \"\", \"57;255;122\");",
+        "",
+        "// ---------- teste livre ----------",
+        "const t2 = S(\"teste\").toUpperCase().replace(/[^A-Z]/g, \"\").slice(0, 2);",
+        "if (t2.length === 2) {",
+        "  const a = t2.charCodeAt(0), b = t2.charCodeAt(1), r = a ^ b;",
+        "  v.get(\"tTeste\").setString(t2[0] + \" = \" + a + \" = \" + bin8(a) + \"\\n\" + t2[1] + \" = \" + b + \" = \" + bin8(b) + \"\\nXOR   = \" + r + \" = \" + bin8(r) + \"\\nE de novo XOR \" + t2[1] + \": \" + bin8(r ^ b) + \" = \" + (r ^ b) + \" = \" + String.fromCharCode(r ^ b) + \"  (voltou!)\");",
+        "} else v.get(\"tTeste\").setString(\"Escreva 2 letras (ex.: AK): a primeira é o texto, a segunda é a chave.\");",
+        "",
+        "// ---------- textos da IRIS ----------",
+        "const T = {",
+        "  1: [\"AULA 1/4\", \"ÍRIS: Missão 2 é o XOR, a cifra que protege o cofre. Primeiro, como o computador guarda letras.\\nCada letra é um NÚMERO (código ASCII): A = 65, B = 66, ..., Z = 90 (a n-ésima letra vale 64 + n).\\nEsse número é escrito em BINÁRIO com 8 bits. Cada posição vale:  128  64  32  16  8  4  2  1.\\nExemplo: H = 72 = 64 + 8  ->  0 1 0 0 1 0 0 0.\"],",
+        "  2: [\"AULA 2/4\", \"ÍRIS: o XOR compara dois bits:   0 XOR 0 = 0     0 XOR 1 = 1     1 XOR 0 = 1     1 XOR 1 = 0\\nRegra: dá 1 quando os bits são DIFERENTES.\\nIsso é aritmética modular de novo: a XOR b = (a + b) mod 2. Ex.: 1 + 1 = 2, e 2 mod 2 = 0.\\nPara cifrar um byte, faça o XOR coluna por coluna com o byte da chave.\"],",
+        "  3: [\"AULA 3/4\", \"ÍRIS: exemplo resolvido. Cifrar a letra A com a chave K:\\n   A = 65 = 01000001\\n   K = 75 = 01001011\\n XOR       = 00001010  (= 10)      Para decifrar: 00001010 XOR 01001011 = 01000001 = A.\\n(A XOR K) XOR K = A: a mesma chave cifra e decifra. Com chave de várias letras, cada byte usa a letra seguinte da chave.\"],",
+        "  4: [\"AULA 4/4\", \"ÍRIS: teste você. Escreva 2 letras no TESTE LIVRE: a primeira é o texto, a segunda a chave.\\nVeja o código de cada uma, os bits, o XOR e o XOR de novo voltando à letra original.\\nQuando estiver pronto, clique em PRÓXIMO para praticar.\"],",
+        "  5: [\"PRÁTICA 1/2\", \"ÍRIS: decifre 1 byte. Para cada coluna, compare o bit CIFRADO com o bit da CHAVE (letra K).\\nClique nos bits da linha XOR para trocar entre 0 e 1 e depois clique em CONFERIR. Na prática, errar NÃO custa TRACE.\"],",
+        "  20: [\"BYTES DA LUPA\", \"ÍRIS: estes são os 6 bytes escondidos na ponte.png. Converta cada um: some os pesos dos bits 1 (128 64 32 16 8 4 2 1)\\ne procure o número na TABELA. Junte as 6 letras e escreva a palavra. Cada resposta errada soma +5% de TRACE.\"],",
+        "  6: [\"PRÁTICA 2/2\", \"ÍRIS: agora o caminho de volta, binário -> letra. Você vai precisar disso na Lupa.\\nSome os pesos dos bits que valem 1 (128 64 32 16 8 4 2 1) e ache a letra (A = 65 ... Z = 90).\"]",
+        "};",
+        "if (etapa === 8) {",
+        "  let t = \"ÍRIS: treino de XOR concluído! Situação:  ponte.png (Lupa) \" + (GN(\"p_steg\") ? \"OK\" : \"falta\") + \"  |  aurora.vault \" + (GN(\"vaultAberto\") ? \"aberto\" : \"trancado\") + \"\\n\";",
+        "  if (!GN(\"p_steg\")) t += \"PRÓXIMO PASSO: EVIDÊNCIAS > ponte.png. Na Lupa, cada quadrado verde esconde 1 byte em binário. Converta para letras.\";",
+        "  else if (!GN(\"vaultAberto\")) t += \"PRÓXIMO PASSO: EVIDÊNCIAS > aurora.vault. Digite a chave e decifre a amostra com XOR, byte por byte.\";",
+        "  else t += \"PRÓXIMO PASSO: o cofre está aberto. Veja o que tem dentro.\";",
+        "  v.get(\"tEtapa\").setString(\"PAINEL\"); v.get(\"tIris\").setString(t);",
+        "} else if (T[etapa]) { v.get(\"tEtapa\").setString(T[etapa][0]); v.get(\"tIris\").setString(T[etapa][1]); }",
+        "",
+        "const lb = gv.get(\"lupaBytes\").getAsString().split(\" \");",
+        "if (etapa === 20) v.get(\"tDesafio\").setString(lb.slice(0, 3).join(\"   \") + \"\\n\" + lb.slice(3, 6).join(\"   \"));",
+        "else v.get(\"tDesafio\").setString(etapa === 6 ? \"BYTE ESCONDIDO:   \" + P[6].bin + \"\\nQual letra é essa?\" : \"\");",
+        "const DICA = {",
+        "  5: [\"Coluna 1: 0 e 0 são iguais, então dá 0.\", \"Onde um é 0 e o outro é 1, o XOR dá 1.\", \"O resultado é a letra L = 76. Confira se seus bits somam 76.\"],",
+        "  20: [\"1º byte: 01001000. Os bits 1 estão nas posições que valem 64 e 8.\", \"64 + 8 = 72. Procure 72 na TABELA.\", \"Faça o mesmo com os outros 5 bytes, um de cada vez.\"],",
+        "  6: [\"Os bits 1 estão nas posições que valem 64, 16, 2 e 1.\", \"64 + 16 + 2 + 1 = ?\", \"83 - 64 = 19: é a 19ª letra do alfabeto.\"]",
+        "};",
+        "const nv = N(\"nivel\");",
+        "const wrapD = (t) => { const out = []; let cur = \"\"; String(t).split(\" \").forEach((w) => { if (cur.length && (cur + \" \" + w).length > 36) { out.push(cur); cur = w; } else cur = cur.length ? cur + \" \" + w : w; }); out.push(cur); return out.join(\"\\n\"); };",
+        "v.get(\"tDica\").setString((P[etapa] || etapa === 20) && nv > 0 ? \"DICA \" + nv + \" de 3\\n\" + wrapD(DICA[etapa][nv - 1]) : \"\");",
+        "",
+        "// ---------- visibilidade ----------",
+        "const aula = etapa >= 1 && etapa <= 4;",
+        "vis(\"BtnAnterior\", etapa >= 2 && etapa <= 4);",
+        "vis(\"BtnProximo\", aula);",
+        "vis(\"BtnEvid\", etapa === 8);",
+        "vis(\"BtnRever\", etapa === 8);",
+        "const temDica = !!P[etapa] || etapa === 20;",
+        "vis(\"BtnDica\", temDica && N(\"nivel\") < 3);",
+        "vis(\"BtnDicaAnt\", temDica && N(\"nivel\") > 1);",
+        "runtimeScene.getObjects(\"BtnDica\").forEach((o) => o.setString(N(\"nivel\") === 0 ? \"[ DICA ]\" : \"[ DICA > ]\"));",
+        "vis(\"TxtDicaIris\", temDica);",
+        "[\"TxtRotTeste\", \"CampoTeste\", \"TxtTeste\"].forEach((n) => vis(n, aula));",
+        "[\"BitC\", \"BitK\", \"BitR\", \"TxtRotC\", \"TxtRotK\", \"TxtRotR\", \"TxtPeso\"].forEach((n) => vis(n, etapa === 5));",
+        "vis(\"BtnConferir\", etapa === 5 || etapa === 6 || etapa === 20);",
+        "vis(\"TxtAlfabeto\", etapa === 5 || etapa === 6 || etapa === 20);",
+        "runtimeScene.getObjects(\"TxtRotResp\").forEach((o) => o.setString(etapa === 20 ? \"SUA RESPOSTA (palavra de 6 letras):\" : \"SUA RESPOSTA (letra):\"));",
+        "[\"TxtDesafio\", \"TxtRotResp\", \"CampoResposta\"].forEach((n) => vis(n, etapa === 6 || etapa === 20));",
+        "",
+        "// ---------- quebra de linha (textos maiores) ----------",
+        "const wrap = (t, n) => String(t).split(\"\\n\").map((l) => { const out = []; let cur = \"\"; l.split(\" \").forEach((w) => { if (cur.length && (cur + \" \" + w).length > n) { out.push(cur); cur = w; } else cur = cur.length ? cur + \" \" + w : w; }); out.push(cur); return out.join(\"\\n\"); }).join(\"\\n\");",
+        "v.get(\"tIris\").setString(wrap(S(\"tIris\"), 88));",
+        "v.get(\"feedback\").setString(wrap(S(\"feedback\"), 72));",
+        ""
+      ],
+      "parameterObjects": "",
+      "useStrict": true,
+      "eventsSheetExpanded": false
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtIris",
+            "Text",
+            "=",
+            "VariableString(tIris)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtEtapa",
+            "Text",
+            "=",
+            "VariableString(tEtapa)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtTeste",
+            "Text",
+            "=",
+            "VariableString(tTeste)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtDesafio",
+            "Text",
+            "=",
+            "VariableString(tDesafio)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtFeedback",
+            "Text",
+            "=",
+            "VariableString(feedback)"
+          ]
+        },
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "TxtDicaIris",
+            "Text",
+            "=",
+            "VariableString(tDica)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberVariable"
+          },
+          "parameters": [
+            "limpar",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+          },
+          "parameters": [
+            "CampoResposta",
+            "Text",
+            "=",
+            "\"\""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "limpar",
+            "=",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"clique\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/clique.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"ok\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/ok.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"erro\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets/audio/erro.wav",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetStringVariable"
+          },
+          "parameters": [
+            "som",
+            "=",
+            "\"\""
+          ]
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "ambientLightColorB": 200,
+      "ambientLightColorG": 200,
+      "ambientLightColorR": 200,
+      "camera2DPlaneMaxDrawingDistance": 5000,
+      "camera3DFarPlaneDistance": 10000,
+      "camera3DFieldOfView": 45,
+      "camera3DNearPlaneDistance": 3,
+      "cameraType": "",
+      "followBaseLayerCamera": false,
+      "isLightingLayer": false,
+      "isLocked": false,
+      "name": "",
+      "renderingType": "",
+      "visibility": true,
+      "cameras": [
+        {
+          "defaultSize": true,
+          "defaultViewport": true,
+          "height": 0,
+          "viewportBottom": 1,
+          "viewportLeft": 0,
+          "viewportRight": 1,
+          "viewportTop": 0,
+          "width": 0
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "Scene3D::HemisphereLight",
+          "name": "3D Ambient Hemisphere Light",
+          "doubleParameters": {
+            "elevation": 40,
+            "intensity": 0.33,
+            "rotation": 300
+          },
+          "stringParameters": {
+            "groundColor": "127;127;127",
+            "skyColor": "255;255;255",
+            "top": "Z+"
+          },
+          "booleanParameters": {}
+        },
+        {
+          "effectType": "Scene3D::DirectionalLight",
+          "name": "3D Sun Light",
+          "doubleParameters": {
+            "distanceFromCamera": 1500,
+            "elevation": 40,
+            "frustumSize": 4000,
+            "intensity": 0.75,
+            "minimumShadowBias": 0,
+            "rotation": 300,
+            "shadowDistance": 2000,
+            "shadowNormalBias": 1
+          },
+          "stringParameters": {
+            "color": "255;255;255",
+            "shadowQuality": "medium",
+            "shadowRenderingMode": "fittedToCameraView",
+            "top": "Z+"
+          },
+          "booleanParameters": {
+            "isCastingShadow": true
+          }
+        }
+      ]
+    }
+  ],
+  "behaviorsSharedData": [
+    {
+      "name": "Animation",
+      "type": "AnimatableCapability::AnimatableBehavior"
+    },
+    {
+      "name": "Effect",
+      "type": "EffectCapability::EffectBehavior"
+    },
+    {
+      "name": "Flippable",
+      "type": "FlippableCapability::FlippableBehavior"
+    },
+    {
+      "name": "Opacity",
+      "type": "OpacityCapability::OpacityBehavior"
+    },
+    {
+      "name": "Resizable",
+      "type": "ResizableCapability::ResizableBehavior"
+    },
+    {
+      "name": "Scale",
+      "type": "ScalableCapability::ScalableBehavior"
+    },
+    {
+      "name": "Text",
+      "type": "TextContainerCapability::TextContainerBehavior"
+    }
+  ]
+}
